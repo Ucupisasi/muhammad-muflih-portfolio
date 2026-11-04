@@ -1,0 +1,5121 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#071518" name="theme-color"/>
+<meta content="Professional portfolio of Muhammad Muflih Nasaruddin, S.M. — Business Operations, Administration, Business Analysis, Data Analytics, Research, and Project Coordination." name="description"/>
+<title>Muhammad Muflih Nasaruddin, S.M. | Professional Portfolio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --bg:#071518;
+  --dark:#0B1E22;
+  --panel:#0E2429;
+  --panel2:#14353C;
+  --petrol:#1C4449;
+  --petrol2:#23575D;
+  --mint:#2DD4BF;
+  --hover:#14B8A6;
+  --text:#F0FAF8;
+  --muted:#A4B8B8;
+  --border:rgba(45,212,191,.2);
+  --shadow:0 24px 65px rgba(0,0,0,.3);
+}
+
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:14px/1.8 "Plus Jakarta Sans",Arial,sans-serif;
+  overflow-x:hidden;
+}
+
+button,input,select { font:inherit; }
+button { cursor:pointer; }
+a { color:inherit;text-decoration:none; }
+img { max-width:100%; }
+[hidden] { display:none!important; }
+
+:focus-visible {
+  outline:2px solid var(--mint);
+  outline-offset:3px;
+}
+
+::selection {
+  background:var(--mint);
+  color:var(--bg);
+}
+
+#network {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:none;
+}
+
+main,footer {
+  position:relative;
+  z-index:1;
+}
+
+.wrap {
+  width:min(1180px,calc(100% - 40px));
+  margin:auto;
+}
+
+.section { padding:90px 0; }
+.muted { color:var(--muted); }
+.mint { color:var(--mint); }
+
+.mono,.eyebrow {
+  font-family:"JetBrains Mono",monospace;
+}
+
+.eyebrow {
+  color:var(--mint);
+  font-size:11px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  font-weight:700;
+}
+
+.eyebrow::before {
+  content:"";
+  display:inline-block;
+  width:18px;
+  height:1px;
+  background:var(--mint);
+  vertical-align:middle;
+  margin-right:10px;
+}
+
+h1,h2,h3 {
+  line-height:1.2;
+  letter-spacing:-.05em;
+}
+
+h1 {
+  font-size:clamp(2.7rem,5.8vw,5.7rem);
+  letter-spacing:-.07em;
+  margin:19px 0;
+}
+
+h2 {
+  font-size:clamp(2rem,4vw,3.5rem);
+  margin:12px 0 17px;
+}
+
+h3 { font-size:18px; }
+p { margin-top:0; }
+
+.head {
+  max-width:780px;
+  margin-bottom:31px;
+}
+
+.head p { color:var(--muted); }
+
+.panel {
+  background:rgba(11,30,34,.89);
+  border:1px solid var(--border);
+  border-radius:22px;
+  backdrop-filter:blur(12px);
+}
+
+#progress {
+  position:fixed;
+  top:0;
+  left:0;
+  height:3px;
+  width:0;
+  background:var(--mint);
+  z-index:200;
+}
+
+/* NAVIGATION */
+
+.top {
+  position:fixed;
+  z-index:99;
+  top:0;
+  left:0;
+  right:0;
+  height:76px;
+  background:rgba(7,21,24,.91);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(17px);
+}
+
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  height:100%;
+}
+
+.brand {
+  font-size:22px;
+  font-weight:800;
+  letter-spacing:-.08em;
+  white-space:nowrap;
+}
+
+.brand b { color:var(--mint); }
+
+.nav-links {
+  display:flex;
+  gap:3px;
+  align-items:center;
+  padding:5px;
+  background:rgba(14,36,41,.55);
+  border:1px solid var(--border);
+  border-radius:14px;
+}
+
+.nav-links a {
+  padding:8px 10px;
+  font-size:11px;
+  font-weight:700;
+  color:#BAD1CC;
+  border-radius:9px;
+  transition:.2s;
+  white-space:nowrap;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background:rgba(45,212,191,.11);
+  color:var(--mint);
+  transform:translateY(-2px);
+}
+
+.nav-right {
+  display:flex;
+  gap:8px;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.langs {
+  display:flex;
+  gap:2px;
+  padding:3px;
+  border:1px solid var(--border);
+  border-radius:20px;
+}
+
+.langs button {
+  background:transparent;
+  color:var(--muted);
+  border:0;
+  border-radius:16px;
+  padding:6px 9px;
+  font-size:11px;
+  font-weight:800;
+}
+
+.langs button.active {
+  color:var(--bg);
+  background:var(--mint);
+}
+
+/* BUTTONS */
+
+.btn,.filter,.story-tab,.about-tab,.tool {
+  transition:
+    transform .22s,
+    border-color .22s,
+    box-shadow .22s,
+    background .22s;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  min-height:43px;
+  padding:11px 16px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+  font-size:12px;
+  font-weight:800;
+  color:var(--text);
+  position:relative;
+  overflow:hidden;
+}
+
+.btn.primary {
+  background:var(--mint);
+  color:var(--bg);
+  border-color:var(--mint);
+}
+
+.btn:hover,.filter:hover,.about-tab:hover {
+  transform:perspective(700px) translateY(-3px) rotateX(4deg);
+  border-color:var(--mint);
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+
+.btn.primary:hover { background:#70E6D7; }
+.btn:active,.filter:active { transform:scale(.97); }
+
+.icon-btn {
+  min-width:39px;
+  min-height:39px;
+  padding:6px 9px;
+}
+
+.menu { display:none; }
+
+.filters {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:15px 0;
+}
+
+.filter,.about-tab {
+  border:1px solid var(--border);
+  border-radius:99px;
+  padding:9px 13px;
+  background:var(--panel);
+  color:#CEE1DC;
+  font-size:11px;
+  font-weight:800;
+}
+
+.filter.active,.about-tab.active {
+  background:rgba(45,212,191,.12);
+  border-color:var(--mint);
+  color:var(--mint);
+}
+
+/* HERO */
+
+.hero {
+  padding:140px 0 86px;
+  min-height:92svh;
+  display:flex;
+  align-items:center;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.13fr .87fr;
+  gap:48px;
+  align-items:center;
+}
+
+.name-line {
+  display:block;
+  color:var(--text);
+  animation:rise .7s both;
+}
+
+.name-line:nth-child(2) { animation-delay:.11s; }
+.name-line:nth-child(3) { animation-delay:.22s; }
+
+.degree {
+  display:inline;
+  color:var(--mint);
+  font-size:.4em;
+  letter-spacing:0;
+  white-space:nowrap;
+}
+
+@keyframes rise {
+  from {
+    opacity:0;
+    transform:translateY(16px);
+    filter:blur(5px);
+  }
+  to {
+    opacity:1;
+    transform:none;
+    filter:none;
+  }
+}
+
+.tagline {
+  color:#D7EAE6;
+  font-weight:600;
+  font-size:14px;
+  max-width:650px;
+}
+
+.intro {
+  min-height:197px;
+  margin:19px 0;
+  padding:19px 21px 14px;
+  background:linear-gradient(
+    135deg,
+    rgba(20,53,60,.77),
+    rgba(11,30,34,.8)
+  );
+  border-radius:17px;
+  border:1px solid var(--border);
+}
+
+.intro-label {
+  color:var(--mint);
+  font:700 10px "JetBrains Mono",monospace;
+  text-transform:uppercase;
+}
+
+.intro-slide p {
+  font-size:13px;
+  color:#CBDDD8;
+  margin:12px 0 0;
+}
+
+.intro-slide.active {
+  animation:rise .5s ease both;
+}
+
+.intro-controls {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:16px;
+}
+
+.dots { display:flex;gap:8px; }
+
+.dotbtn {
+  height:8px;
+  width:9px;
+  border:0;
+  border-radius:99px;
+  padding:0;
+  background:var(--petrol2);
+  transition:width .25s;
+}
+
+.dotbtn.active {
+  width:27px;
+  background:var(--mint);
+}
+
+.next {
+  background:transparent;
+  border:0;
+  color:var(--mint);
+  font-size:12px;
+  font-weight:800;
+}
+
+.actions,.hero-meta,.contact-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+
+.hero-meta {
+  margin-top:21px;
+  font-size:11px;
+  color:var(--muted);
+}
+
+.status {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.status i {
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--mint);
+  box-shadow:0 0 0 5px rgba(45,212,191,.1);
+}
+
+.location {
+  border:1px solid var(--border);
+  padding:6px 11px;
+  border-radius:99px;
+  color:#D0E2DE;
+}
+
+/* HERO IMAGE */
+
+.hero-art {
+  min-height:535px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  perspective:900px;
+  isolation:isolate;
+}
+
+.orbit {
+  position:absolute;
+  top:4%;
+  width:390px;
+  height:390px;
+  border:1px solid rgba(45,212,191,.17);
+  border-radius:50%;
+  transform:rotateX(67deg);
+  animation:spin 26s linear infinite;
+  z-index:-1;
+  pointer-events:none;
+}
+
+.orbit.two {
+  width:450px;
+  height:450px;
+  animation-direction:reverse;
+  opacity:.5;
+}
+
+@keyframes spin {
+  to { transform:rotateX(67deg) rotate(360deg); }
+}
+
+.portrait {
+  width:min(320px,85%);
+  aspect-ratio:4/4.6;
+  padding:10px;
+  border:1px solid rgba(45,212,191,.37);
+  border-radius:30px;
+  background:linear-gradient(
+    145deg,
+    var(--petrol2),
+    var(--panel)
+  );
+  box-shadow:var(--shadow);
+  transition:transform .13s;
+}
+
+.portrait-inner {
+  position:relative;
+  height:100%;
+  border-radius:22px;
+  overflow:hidden;
+  display:grid;
+  place-items:center;
+  background:var(--panel2);
+}
+
+.portrait img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center top;
+}
+
+.monogram {
+  font-size:77px;
+  font-weight:800;
+  color:rgba(45,212,191,.38);
+}
+
+.floating {
+  position:absolute;
+  left:0;
+  top:11%;
+  font-size:12px;
+  padding:10px 13px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:rgba(11,30,34,.94);
+  box-shadow:0 15px 29px rgba(0,0,0,.3);
+}
+
+.floating b { color:var(--mint); }
+
+.hero-media {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  width:100%;
+  z-index:2;
+}
+
+.media-link {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-height:103px;
+  padding:12px 13px;
+  text-align:left;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:rgba(11,30,34,.95);
+  color:var(--text);
+  transition:.24s;
+}
+
+.media-link:hover {
+  transform:translateY(-5px);
+  border-color:var(--mint);
+  box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.media-link b {
+  display:block;
+  font-size:11px;
+}
+
+.media-link small {
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.5;
+}
+
+.media-link em {
+  display:block;
+  font-size:10px;
+  font-style:normal;
+  color:var(--mint);
+}
+
+.media-symbol {
+  width:34px;
+  height:34px;
+  flex:none;
+  border-radius:10px;
+  border:1px solid var(--border);
+  display:grid;
+  place-items:center;
+  color:var(--mint);
+  font-weight:800;
+}
+
+/* MOVING RIBBON */
+
+.ticker {
+  overflow:hidden;
+  border-block:1px solid var(--border);
+  background:rgba(14,36,41,.55);
+  padding:14px 0;
+}
+
+.ticker div {
+  display:flex;
+  gap:35px;
+  width:max-content;
+  animation:marquee 29s linear infinite;
+  white-space:nowrap;
+  color:#B8D0CB;
+  font:700 12px "JetBrains Mono",monospace;
+}
+
+.ticker span::after {
+  content:"✦";
+  color:var(--mint);
+  margin-left:35px;
+}
+
+@keyframes marquee {
+  to { transform:translateX(-50%); }
+}
+
+/* ABOUT */
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1.13fr .87fr;
+  gap:17px;
+}
+
+.about-card {
+  padding:29px;
+  transition:.25s;
+}
+
+.about-card:hover {
+  transform:translateY(-4px);
+  border-color:rgba(45,212,191,.55);
+}
+
+.about-card p { color:var(--muted); }
+.about-card strong { color:var(--text); }
+
+.pills {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.pill {
+  padding:7px 10px;
+  background:rgba(45,212,191,.07);
+  border:1px solid var(--border);
+  border-radius:9px;
+  font-size:11px;
+  color:#CDE1DC;
+}
+
+.about-insight {
+  min-height:75px;
+  margin-top:13px;
+  padding:14px;
+  border-left:2px solid var(--mint);
+  border-radius:10px;
+  background:rgba(45,212,191,.06);
+  color:#CDE0DB;
+  font-size:12px;
+}
+
+.about-stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:9px;
+  margin:23px 0;
+}
+
+.about-stats div {
+  padding:12px 8px;
+  text-align:center;
+  border-radius:13px;
+  background:rgba(45,212,191,.05);
+  border:1px solid var(--border);
+}
+
+.about-stats b {
+  display:block;
+  color:var(--mint);
+  font-size:17px;
+}
+
+.about-stats small {
+  color:var(--muted);
+  font-size:10px;
+}
+
+/* DATA STORIES */
+
+.story-layout {
+  display:grid;
+  grid-template-columns:238px 1fr;
+  gap:17px;
+}
+
+.story-menu {
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+}
+
+.story-tab {
+  background:var(--panel);
+  border:1px solid var(--border);
+  color:var(--text);
+  text-align:left;
+  padding:14px;
+  border-radius:13px;
+}
+
+.story-tab b {
+  display:block;
+  font-size:12px;
+}
+
+.story-tab small { color:var(--muted); }
+
+.story-tab.active,.story-tab:hover {
+  background:var(--panel2);
+  border-color:var(--mint);
+  transform:translateX(4px);
+}
+
+.story-view {
+  min-height:435px;
+  padding:25px;
+}
+
+.story-view h3 {
+  font-size:25px;
+  margin:10px 0;
+}
+
+.story-view p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.kpis {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+  margin:21px 0;
+}
+
+.kpi {
+  border:1px solid var(--border);
+  background:rgba(7,21,24,.55);
+  padding:14px;
+  border-radius:13px;
+}
+
+.kpi b {
+  display:block;
+  color:var(--mint);
+  font-size:clamp(16px,2vw,24px);
+  overflow-wrap:anywhere;
+}
+
+.kpi small {
+  color:var(--muted);
+  font-size:10px;
+}
+
+/* DONUT CHART */
+
+.donut-wrap {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:29px;
+  flex-wrap:wrap;
+  margin:23px 0;
+}
+
+.donut {
+  width:205px;
+  height:205px;
+  border-radius:50%;
+  position:relative;
+  display:grid;
+  place-items:center;
+  box-shadow:0 16px 30px rgba(0,0,0,.25);
+}
+
+.donut::before {
+  content:"";
+  position:absolute;
+  inset:35px;
+  background:var(--panel);
+  border-radius:50%;
+}
+
+.donut-value {
+  position:relative;
+  font-size:26px;
+  font-weight:800;
+  text-align:center;
+}
+
+.donut-value small {
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+  font-weight:400;
+}
+
+.legend { font-size:12px; }
+.legend p { margin-bottom:5px; }
+
+.legend i {
+  display:inline-block;
+  width:10px;
+  height:10px;
+  border-radius:3px;
+  margin-right:7px;
+}
+
+/* DOT MATRIX */
+
+.matrix {
+  display:grid;
+  grid-template-columns:repeat(10,1fr);
+  gap:6px;
+  max-width:360px;
+  margin:23px auto;
+}
+
+.matrix span {
+  aspect-ratio:1;
+  border-radius:4px;
+}
+
+/* BAR CHART */
+
+.bars {
+  display:grid;
+  gap:15px;
+  margin:23px 0;
+}
+
+.bar {
+  display:grid;
+  grid-template-columns:82px 1fr 94px;
+  gap:10px;
+  align-items:center;
+  font-size:11px;
+}
+
+.track {
+  height:20px;
+  border-radius:5px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  overflow:hidden;
+}
+
+.fill {
+  height:100%;
+  background:linear-gradient(
+    90deg,
+    var(--petrol2),
+    var(--mint)
+  );
+}
+
+.bar strong { text-align:right; }
+
+/* FLOW DIAGRAMS */
+
+.flow {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin:22px 0;
+}
+
+.flow div {
+  background:rgba(7,21,24,.55);
+  border:1px solid var(--border);
+  padding:15px;
+  border-radius:12px;
+  font-size:12px;
+}
+
+.flow b {
+  color:var(--mint);
+  margin-right:9px;
+}
+
+/* TIMELINE */
+
+.timeline {
+  display:grid;
+  gap:10px;
+  border-left:2px solid var(--petrol2);
+  padding-left:20px;
+  margin:24px 0;
+}
+
+.timeline div {
+  position:relative;
+  background:rgba(7,21,24,.6);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:11px;
+  font-size:12px;
+}
+
+.timeline div::before {
+  content:"";
+  position:absolute;
+  left:-27px;
+  top:17px;
+  width:11px;
+  height:11px;
+  border-radius:50%;
+  background:var(--mint);
+}
+
+.timeline b {
+  color:var(--mint);
+  margin-right:10px;
+}
+
+.note {
+  background:rgba(45,212,191,.06);
+  border-left:2px solid var(--mint);
+  padding:12px 14px;
+  font-size:11px!important;
+}
+
+/* TOOLS */
+
+.tools-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+}
+
+.tool {
+  --rx:0deg;
+  --ry:0deg;
+  position:relative;
+  text-align:left;
+  min-height:215px;
+  padding:20px;
+  color:var(--text);
+  background:linear-gradient(
+    140deg,
+    var(--panel2),
+    var(--dark)
+  );
+  border:1px solid var(--border);
+  border-radius:19px;
+  transform:perspective(840px)
+            rotateX(var(--rx))
+            rotateY(var(--ry));
+  transform-style:preserve-3d;
+}
+
+.tool:hover {
+  border-color:var(--mint);
+  box-shadow:0 20px 40px rgba(0,0,0,.28);
+}
+
+.tool-icon {
+  display:grid;
+  place-items:center;
+  width:65px;
+  height:65px;
+  margin-bottom:14px;
+  border-radius:17px;
+  background:linear-gradient(
+    140deg,
+    var(--petrol2),
+    var(--panel)
+  );
+  border:1px solid var(--border);
+  transform:translateZ(27px) rotate(-4deg);
+  color:var(--mint);
+  font-weight:800;
+  transition:transform .25s;
+}
+
+.tool:hover .tool-icon {
+  transform:translateZ(35px) rotate(4deg);
+}
+
+.tool-icon img {
+  width:42px;
+  height:42px;
+  object-fit:contain;
+  background:var(--text);
+  padding:5px;
+  border-radius:9px;
+}
+
+.tool h3 {
+  font-size:14px;
+  margin:5px 0;
+}
+
+.tool small {
+  font-size:10px;
+  color:var(--mint);
+}
+
+.tool p {
+  font-size:11px;
+  color:var(--muted);
+  margin:7px 0;
+}
+
+.tool .arrow {
+  position:absolute;
+  right:15px;
+  top:11px;
+  color:var(--mint);
+}
+
+/* EXPERIENCE */
+
+.toolbar {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.search,.sort {
+  padding:12px 13px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+  color:var(--text);
+}
+
+.search { width:min(410px,100%); }
+
+.count {
+  font-size:11px;
+  color:var(--muted);
+}
+
+.experience-grid,
+.credentials,
+.references {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.exp-card {
+  display:flex;
+  flex-direction:column;
+  min-height:260px;
+  padding:20px;
+  text-align:left;
+  background:var(--panel);
+  color:var(--text);
+  border:1px solid var(--border);
+  border-radius:19px;
+  transition:.24s;
+}
+
+.exp-card:hover,
+.project:hover,
+.ref:hover {
+  border-color:var(--mint);
+  transform:translateY(-5px);
+  box-shadow:0 17px 35px rgba(0,0,0,.25);
+}
+
+.exp-top {
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  color:var(--mint);
+  font-size:10px;
+}
+
+.exp-card h3 {
+  font-size:16px;
+  margin:16px 0 8px;
+}
+
+.exp-org {
+  font-size:11px;
+  font-weight:700;
+  color:#C8DCD6;
+}
+
+.exp-card p {
+  flex:1;
+  font-size:11px;
+  color:var(--muted);
+  margin:11px 0;
+}
+
+.exp-end {
+  display:flex;
+  justify-content:space-between;
+  border-top:1px solid var(--border);
+  padding-top:10px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.exp-end b { color:var(--mint); }
+
+/* PROJECTS */
+
+.projects {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.project,.edu,.credential,.ref {
+  padding:24px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:19px;
+  transition:.24s;
+}
+
+.project h3 { font-size:19px; }
+
+.project p,
+.edu p,
+.credential p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* EDUCATION */
+
+.education {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:16px;
+}
+
+.edu b { color:var(--mint); }
+
+/* REFERENCES */
+
+.ref {
+  display:flex;
+  flex-direction:column;
+  min-height:143px;
+}
+
+.ref small { color:var(--mint); }
+
+.ref strong {
+  font-size:13px;
+  margin:12px 0;
+}
+
+.ref span {
+  margin-top:auto;
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* CONTACT */
+
+.contact {
+  padding:52px 25px;
+  text-align:center;
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(45,212,191,.13),
+      transparent 55%
+    ),
+    var(--panel);
+}
+
+.contact p {
+  max-width:650px;
+  color:var(--muted);
+  margin:0 auto 25px;
+}
+
+.contact-actions { justify-content:center; }
+
+.footer {
+  border-top:1px solid var(--border);
+  padding:24px 0;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.footer .wrap {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.back {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:80;
+  width:43px;
+  height:43px;
+  border:1px solid var(--mint);
+  border-radius:12px;
+  color:var(--mint);
+  background:var(--panel);
+  opacity:0;
+  pointer-events:none;
+  transition:.2s;
+}
+
+.back.visible {
+  opacity:1;
+  pointer-events:auto;
+}
+
+/* MODAL */
+
+dialog {
+  width:min(730px,calc(100% - 24px));
+  max-height:85vh;
+  padding:0;
+  background:var(--dark);
+  color:var(--text);
+  border:1px solid rgba(45,212,191,.4);
+  border-radius:21px;
+  box-shadow:0 30px 100px rgba(0,0,0,.65);
+}
+
+dialog::backdrop {
+  background:rgba(0,8,10,.81);
+  backdrop-filter:blur(7px);
+}
+
+.modal-header {
+  position:sticky;
+  top:0;
+  padding:20px 24px;
+  background:var(--dark);
+  border-bottom:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:start;
+}
+
+.modal-header h2 {
+  font-size:22px;
+  margin:7px 0;
+}
+
+.modal-body { padding:22px 24px; }
+
+.modal-body p,.modal-body li {
+  font-size:12px;
+  color:#C9DCD7;
+}
+
+.modal-body li { margin-bottom:8px; }
+
+.modal-links {
+  display:grid;
+  gap:8px;
+  margin-top:20px;
+}
+
+.modal-links a {
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:10px 12px;
+  color:var(--mint);
+  overflow-wrap:anywhere;
+  font-size:12px;
+}
+
+.toast {
+  position:fixed;
+  left:50%;
+  bottom:23px;
+  z-index:150;
+  transform:translate(-50%,20px);
+  opacity:0;
+  pointer-events:none;
+  padding:11px 15px;
+  border:1px solid var(--mint);
+  border-radius:12px;
+  background:var(--panel2);
+  transition:.25s;
+  font-size:11px;
+}
+
+.toast.visible {
+  opacity:1;
+  transform:translate(-50%,0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px) {
+  .tools-grid {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .experience-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .nav-links a { padding:7px; }
+}
+
+@media(max-width:900px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    right:0;
+    padding:17px;
+    flex-direction:column;
+    align-items:stretch;
+    background:var(--dark);
+    border-radius:0;
+  }
+
+  .nav-links.open { display:flex; }
+  .nav-links a { padding:12px; }
+  .menu { display:inline-flex; }
+
+  .hero-grid,
+  .about-grid,
+  .education {
+    grid-template-columns:1fr;
+  }
+
+  .hero {
+    min-height:0;
+    padding:132px 0 70px;
+  }
+
+  .hero-art {
+    width:min(100%,540px);
+    margin:auto;
+  }
+
+  .story-layout {
+    grid-template-columns:1fr;
+  }
+
+  .story-menu {
+    flex-direction:row;
+    overflow-x:auto;
+    padding-bottom:8px;
+  }
+
+  .story-tab {
+    min-width:166px;
+    flex:none;
+  }
+}
+
+@media(max-width:600px) {
+  .wrap { width:calc(100% - 30px); }
+  .section { padding:67px 0; }
+
+  .hero h1 {
+    font-size:clamp(2.5rem,10.9vw,4.2rem);
+  }
+
+  .hero-art {
+    min-height:470px;
+    overflow:hidden;
+  }
+
+  .portrait { width:min(270px,78%); }
+  .floating { left:0; }
+  .hero-media { gap:7px; }
+
+  .media-link {
+    padding:10px 8px;
+    gap:7px;
+    min-height:98px;
+  }
+
+  .media-symbol {
+    width:25px;
+    height:25px;
+    font-size:13px;
+  }
+
+  .media-link b,
+  .media-link small,
+  .media-link em {
+    font-size:9px;
+  }
+
+  .tools-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .tool {
+    padding:14px;
+    min-height:208px;
+  }
+
+  .tool h3 { font-size:13px; }
+  .tool p { font-size:10px; }
+
+  .experience-grid,
+  .credentials,
+  .references,
+  .projects {
+    grid-template-columns:1fr;
+  }
+
+  .kpis {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .flow { grid-template-columns:1fr; }
+  .story-view { padding:19px; }
+
+  .bar {
+    grid-template-columns:65px 1fr 79px;
+    gap:6px;
+    font-size:10px;
+  }
+
+  .intro {
+    min-height:225px;
+    padding:17px;
+  }
+
+  .nav-right { gap:4px; }
+  .nav-right .btn { font-size:11px;padding:6px 8px; }
+  .about-stats b { font-size:15px; }
+}
+
+@media(hover:none) {
+  .tool { transform:none!important; }
+  .btn:hover,.exp-card:hover { transform:none; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+
+
+/* FINAL PORTFOLIO INTEGRATION */
+.nav-links {flex:1;min-width:0;max-width:910px;overflow-x:auto;scrollbar-width:none;gap:1px;padding:3px}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{font-size:9.4px;padding:8px 7px;letter-spacing:-.02em}
+.hero-grid{grid-template-columns:1.08fr .92fr;gap:30px}
+.hero-art{min-height:auto;gap:12px;overflow:visible}
+.portrait{width:min(335px,88%);aspect-ratio:4/5.0}
+.hero .portrait img{display:block;object-fit:cover;object-position:center top}
+.expertise-box{display:flex;align-items:baseline;gap:12px;min-height:38px;margin:12px 0}
+.expertise-box b{font:700 11px "JetBrains Mono",monospace;color:var(--mint);letter-spacing:.06em}
+#typewriter{font:600 12px "JetBrains Mono",monospace;color:#D6EAE5;min-height:20px}
+#typewriter:after{content:"";height:14px;width:2px;background:var(--mint);display:inline-block;vertical-align:middle;margin-left:5px;animation:caret 650ms steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.quick-contact{position:absolute;z-index:20;max-width:390px;width:calc(100% - 26px);padding:16px;margin-top:10px;box-shadow:var(--shadow);border-radius:16px;border:1px solid var(--mint);background:var(--dark)}
+.hero-copy{position:relative}
+.quick-contact p{font-size:11px;color:var(--muted);margin-bottom:12px}
+.quick-contact-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quick-contact-links .btn{font-size:10px;padding:8px;min-height:36px}
+.academic-carousel{width:min(395px,100%);padding:15px 17px;background:linear-gradient(130deg,var(--panel2),var(--dark));min-height:166px}
+.academic-slide-row{display:grid;grid-template-columns:90px 1fr;align-items:center;gap:14px;min-height:100px}
+.academic-slide-row img{width:90px;height:94px;border-radius:9px;object-fit:cover;border:1px solid var(--border)}
+.academic-slide-row h3{margin:6px 0;font-size:18px}
+.academic-slide-row p{font-size:10px;color:var(--muted);line-height:1.5;margin:6px 0}
+.academic-slide-row strong{color:var(--mint);font-size:21px}
+.academic-controls{display:flex;justify-content:space-between;margin-top:9px;align-items:center}
+.major-button{width:min(395px,100%);justify-content:space-between;text-align:left;background:var(--panel2)}
+.major-button span{display:block}.major-button small{display:block;font-weight:500;color:var(--muted);font-size:10px}
+.hero-meta .location{display:inline-flex;align-items:center;gap:7px}
+.ticker{padding:13px 0}.ticker .ticker-track{display:flex;gap:13px;animation:marquee 41s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker .ticker-track .ticker-metric{display:flex;gap:12px;align-items:center;padding:10px 16px;background:var(--dark);border:1px solid var(--border);border-radius:13px;white-space:nowrap}
+.ticker .ticker-track .ticker-metric strong{font-size:20px;color:var(--mint)}
+.ticker .ticker-track .ticker-metric span{font-size:11px;color:#D0E4DD}
+.ticker span::after{content:none}
+.experience-grid .exp-card{min-height:365px}
+.exp-card{cursor:default}
+.exp-card h3{margin:12px 0 8px}
+.exp-card ul{padding-left:18px;margin:12px 0 9px;flex:1}
+.exp-card li{font-size:11px;color:var(--muted);margin-bottom:7px;line-height:1.65}
+.exp-end{align-items:center;justify-content:flex-end}
+.exp-end .btn{font-size:10px;min-height:34px;padding:6px 11px}
+.project-image{height:172px;border-radius:12px;overflow:hidden;position:relative;background:var(--panel2);border:1px solid var(--border);margin-bottom:17px}
+.project-image img{width:100%;height:100%;object-fit:cover;display:block}
+.project-image .project-status{position:absolute;left:12px;top:12px;padding:5px 9px;background:rgba(7,21,24,.91);border:1px solid var(--border);border-radius:20px;font-size:9px;color:var(--mint)}
+.project .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.project .links .btn{font-size:10px;min-height:34px;padding:7px 10px}
+.award-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.award-box{padding:23px;transition:.23s}
+.award-box:hover{transform:translateY(-4px);border-color:var(--mint)}
+.award-box .award-number{font-size:31px;font-weight:800;color:var(--mint);letter-spacing:-.06em}
+.award-box small{font-size:10px;color:var(--mint)}
+.award-box h3{font-size:16px;margin:10px 0}
+.award-box p{font-size:11px;color:var(--muted)}
+.credential{display:flex;flex-direction:column;gap:8px;min-height:250px}
+.credential .preview{height:126px;border-radius:12px;overflow:hidden;border:1px solid var(--border);margin:-6px -6px 8px}
+.credential .preview img{width:100%;height:100%;object-fit:cover}
+.credential .actions{margin-top:auto}
+.credential .actions .btn{font-size:10px;min-height:32px;padding:7px 10px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.photo-card{border:1px solid var(--border);border-radius:19px;overflow:hidden;background:var(--panel);transition:.24s;display:flex;flex-direction:column}
+.photo-card:hover{border-color:var(--mint);transform:translateY(-4px);box-shadow:var(--shadow)}
+.photo-card .photo{aspect-ratio:1.32;overflow:hidden;background:var(--panel2)}
+.photo-card .photo img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.photo-card:hover .photo img{transform:scale(1.055)}
+.photo-card .content{padding:17px;flex:1;display:flex;flex-direction:column}
+.photo-card h3{font-size:15px;margin:8px 0}
+.photo-card p{font-size:11px;color:var(--muted);flex:1}
+.photo-card .btn{font-size:10px;min-height:34px;padding:7px 12px}
+.modal-evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.modal-evidence button{border:1px solid var(--border);border-radius:10px;background:var(--panel2);padding:6px;color:var(--text);text-align:left;cursor:pointer}
+.modal-evidence img{width:100%;height:105px;object-fit:cover;border-radius:7px}
+.modal-evidence small{font-size:10px;display:block;padding:6px}
+.modal-image{display:block;max-height:50vh;max-width:100%;margin:10px auto 18px;border-radius:13px;border:1px solid var(--border)}
+.note-privacy{padding:12px 14px;background:rgba(45,212,191,.07);border-left:2px solid var(--mint);border-radius:7px;color:#BCD6D0;font-size:11px;margin-top:17px}
+.impact-visual-note{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:18px 0}
+.impact-visual-note > div{padding:14px;border:1px solid var(--border);background:var(--panel2);border-radius:11px;font-size:11px}
+.impact-visual-note b{display:block;color:var(--mint);font-size:15px}
+.year-track{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}
+.year-track div{border-radius:11px;border:1px solid var(--border);background:var(--panel2);padding:15px 8px;text-align:center}
+.year-track b{color:var(--mint);font-size:20px;display:block}
+.year-track small{display:block;color:var(--muted);font-size:9px}
+@media(max-width:1150px){.nav-links a{font-size:9px;padding:7px 5px}}
+@media(max-width:900px){.nav-links{max-height:72vh;overflow-y:auto}.hero-grid{grid-template-columns:1fr}.award-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}.quick-contact{position:absolute}.hero-art{width:100%}}
+@media(max-width:600px){.award-grid,.gallery-grid{grid-template-columns:1fr}.academic-carousel,.major-button{width:min(370px,100%)}.hero-art{overflow:visible}.year-track{grid-template-columns:repeat(2,1fr)}.intro{min-height:205px}.quick-contact{width:min(365px,calc(100vw - 40px))}.academic-slide-row{grid-template-columns:75px 1fr}.academic-slide-row img{width:75px;height:86px}.exp-card{min-height:0}.gallery-grid .photo-card{max-width:470px}}
+@media(prefers-reduced-motion:reduce){.ticker .ticker-track{animation:none}.photo-card:hover .photo img{transform:none}}
+
+@media(max-width:600px){.hero-art .orbit{display:none}}
+
+@media(max-width:600px){.hero-art .orbit{display:none}.expertise-box{gap:10px;flex-wrap:wrap}#typewriter{margin-left:0}}
+
+/* November 2026: unified hero credentials, responsive navigation, evidence visuals */
+.top nav.wrap{max-width:1480px;width:calc(100% - 30px);gap:12px}
+.nav-links{min-width:0;max-width:calc(100vw - 295px);overflow-x:auto;scrollbar-width:thin;scrollbar-color:rgba(45,212,191,.35) transparent;scroll-behavior:smooth;border-radius:999px;padding:6px}
+.nav-links a{padding:10px 13px;border-radius:999px;font-size:11px;transition:background .2s,color .2s,box-shadow .2s}
+.nav-links a:hover,.nav-links a.active{background:var(--mint);color:#071518;box-shadow:0 4px 14px rgba(45,212,191,.18);transform:none}
+.nav-right{gap:7px}
+.academic-unified{display:flex;flex-direction:column;gap:10px;padding:13px 16px;width:min(395px,100%);min-height:0}
+.academic-unified .major-button{width:100%;min-height:56px;margin:0;padding:9px 12px;border-color:rgba(45,212,191,.22);background:rgba(45,212,191,.07)}
+.academic-evidence-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.academic-evidence-strip button{padding:0;background:#10262b;border:1px solid rgba(45,212,191,.24);border-radius:10px;overflow:hidden;cursor:pointer;height:74px}
+.academic-evidence-strip button:hover,.academic-evidence-strip button:focus-visible{border-color:var(--mint);transform:translateY(-2px)}
+.academic-evidence-strip img{width:100%;height:100%;object-fit:cover;display:block}
+.academic-unified .academic-slide-row{grid-template-columns:76px 1fr;min-height:94px}
+.academic-unified .academic-slide-row img{width:76px;height:85px}
+.academic-unified .academic-slide-row h3{font-size:15px}
+.portfolio-visuals{margin-top:52px}
+.visuals-intro{margin-bottom:20px}.visuals-intro h3{font-size:clamp(22px,3vw,32px);margin:7px 0}.visuals-intro p{color:var(--muted);font-size:13px;max-width:760px;line-height:1.7}
+.visuals-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.visual-card{min-width:0;padding:22px;border-radius:22px;border:1px solid var(--border);background:linear-gradient(145deg,rgba(20,53,60,.82),rgba(11,30,34,.94));box-shadow:0 16px 32px rgba(0,0,0,.13)}
+.visual-card-head{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:18px}
+.visual-kicker{font-size:10px;color:var(--mint);font-weight:800;letter-spacing:.13em}
+.visual-card h4{font-size:18px;margin:7px 0 0;line-height:1.35}
+.visual-footnote{color:var(--muted);font-size:11px;line-height:1.65;margin-top:14px}
+.chart-switch{display:flex;gap:4px;border:1px solid var(--border);border-radius:999px;padding:3px}
+.chart-switch button{border:0;background:transparent;color:var(--muted);padding:6px 9px;border-radius:999px;font-size:11px;cursor:pointer}
+.chart-switch button.selected{background:var(--mint);color:var(--bg);font-weight:800}
+.kbms-chart{width:100%;min-height:205px}
+.kbms-chart svg{display:block;width:100%;height:auto;max-height:235px}
+.kbms-chart text{fill:#b5d1d0;font:12px 'Plus Jakarta Sans',Arial,sans-serif}
+.kbms-chart .value{fill:#e8fffb;font-weight:800}
+.evidence-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.evidence-metrics div{background:rgba(45,212,191,.055);border:1px solid rgba(45,212,191,.13);border-radius:13px;padding:15px;min-height:95px}
+.evidence-metrics strong{display:block;font-size:28px;color:var(--mint);margin-bottom:6px}
+.evidence-metrics span{display:block;color:#d4e6e4;font-size:11px;line-height:1.5}
+.workflow-visual{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:28px 0}
+.workflow-visual div{flex:1 1 82px;min-height:93px;padding:13px 9px;background:rgba(45,212,191,.055);border:1px solid rgba(45,212,191,.2);border-radius:12px}
+.workflow-visual b{display:block;color:var(--mint);font-size:13px;margin-bottom:10px}
+.workflow-visual span{font-size:11px;line-height:1.5;color:#e2efed}.workflow-visual i{color:var(--mint);font-style:normal}
+.domain-map{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;min-height:165px}
+.domain-map .domain-core{background:var(--mint);color:var(--bg);font-size:13px;font-weight:800;border-radius:16px;padding:18px 21px;text-align:center}
+.domain-map span{border:1px solid rgba(45,212,191,.25);background:rgba(45,212,191,.07);color:#dcf3f0;border-radius:999px;padding:9px 13px;font-size:11px}
+@media(max-width:1050px){.top nav.wrap{width:calc(100% - 20px)}.nav-links{max-width:calc(100vw - 260px)}.nav-links a{padding:9px 11px}}
+@media(max-width:900px){.nav-links{max-width:100%;border-radius:14px}.visuals-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.visual-card{padding:15px}.workflow-visual{gap:5px}.workflow-visual div{flex-basis:100px}.workflow-visual i{display:none}.academic-unified{width:min(370px,100%)}}
+@media(prefers-reduced-motion:reduce){.academic-evidence-strip button{transition:none}}
+
+</style>
+</head>
+<body>
+<canvas aria-hidden="true" id="network"></canvas>
+<div id="progress"></div>
+<header class="top">
+<nav aria-label="Main navigation" class="wrap">
+<a class="brand" href="#home">MM<b>.</b>N</a>
+<div class="nav-links" id="navLinks"><a data-i="navAbout" href="#about">About</a><a data-i="navEducation" href="#education">Education</a><a data-i="navExperience" href="#experience">Experience</a><a data-i="navImpact" href="#impact">Impact</a><a data-i="navProjects" href="#projects">Projects</a><a data-i="navAwards" href="#awards">Awards</a><a data-i="navTools" href="#tools">Tools</a><a data-i="navCredentials" href="#credentials">Certifications</a><a data-i="navCommittee" href="#committee">Committee</a><a data-i="navGallery" href="#gallery">Gallery</a><a data-i="navContact" href="#contact">Contact</a></div>
+<div class="nav-right">
+<div aria-label="Language" class="langs" role="group">
+<button aria-pressed="true" class="active" data-lang="en" type="button">EN</button>
+<button aria-pressed="false" data-lang="id" type="button">ID</button>
+</div>
+<button aria-label="Turn on optional sound" aria-pressed="false" class="btn icon-btn" id="sound" type="button">
+        ♫
+      </button>
+<button aria-expanded="false" aria-label="Toggle navigation" class="btn icon-btn menu" id="menu" type="button">
+        ☰
+      </button>
+</div>
+</nav>
+</header>
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<span class="eyebrow" data-i="portfolio">
+        Professional Portfolio · 2026
+      </span>
+<h1>
+<span class="name-line">Muhammad</span>
+<span class="name-line">Muflih</span>
+<span class="name-line">
+          Nasaruddin<span class="degree">, S.M.</span>
+</span>
+</h1>
+<p class="tagline" data-i="headline">
+        Business Management Graduate |
+        Business Operations &amp; Administration |
+        Business Analysis | Data Analytics |
+        Project Coordination
+      </p>
+<div class="expertise-box"><b data-i="expertiseLabel">EXPERTISE</b><span aria-live="off" id="typewriter">Business Operations</span></div><div class="intro" id="intro">
+<div class="intro-slide active" data-slide="0">
+<span class="intro-label" data-i="intro1name">
+            01 / About Me
+          </span>
+<p data-i="intro1">
+            I am a cum laude Business Management graduate from
+            Telkom University, with a GPA of 3.78/4.00.
+            My experience spans business administration,
+            data analysis, academic research,
+            and organizational leadership.
+          </p>
+</div>
+<div class="intro-slide" data-slide="1" hidden="">
+<span class="intro-label" data-i="intro2name">
+            02 / How I Work
+          </span>
+<p data-i="intro2">
+            Combining administrative precision,
+            analytical thinking, academic research,
+            and organizational coordination.
+            Former Tax Administration Intern at
+            the West Jakarta Regional Tax Office.
+          </p>
+</div>
+<div class="intro-controls">
+<div class="dots">
+<button aria-label="First slide" class="dotbtn active" data-slidebtn="0" type="button"></button>
+<button aria-label="Second slide" class="dotbtn" data-slidebtn="1" type="button"></button>
+</div>
+<button class="next" data-i="next" id="introNext" type="button">Next →</button>
+</div>
+</div>
+<div class="actions hero-actions" id="heroActions">
+<button aria-controls="quickContact" aria-expanded="false" class="btn primary" data-i="ctaContact" id="quickContactToggle" type="button">Connect With Me ↗</button>
+<a class="btn" data-i="ctaData" href="#impact">Explore My Impact ↗</a>
+</div>
+<div class="quick-contact" hidden="" id="quickContact">
+<p data-i="contactChoose">Choose a contact channel:</p><div class="quick-contact-links" id="heroContactLinks"></div>
+</div>
+<div class="hero-meta">
+<div class="status">
+<i aria-hidden="true"></i>
+<span data-i="available">
+            Open to relevant early-career opportunities
+          </span>
+</div>
+<span class="location"><svg aria-hidden="true" fill="none" height="15" stroke="#2DD4BF" stroke-width="2" viewbox="0 0 24 24" width="15"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span data-i="location">Based in Bandung, West Java, Indonesia</span></span>
+</div>
+</div>
+<div class="hero-art" id="heroArt">
+<div class="orbit"></div>
+<div class="orbit two"></div>
+
+<div class="portrait" id="portrait">
+<div class="portrait-inner">
+<span class="monogram" id="monogram">MN</span>
+<img alt="Portrait of Muhammad Muflih Nasaruddin" hidden="" id="photo" src="assets/portrait.webp"/>
+</div>
+</div>
+<div class="academic-carousel panel academic-unified" id="academicCarousel" aria-label="Academic credentials and evidence">
+  <button class="btn major-button" id="study" type="button">
+    <span>🎓 <span data-i="study">Business Management</span><small data-i="major">Telecommunications &amp; Informatics</small></span><b aria-hidden="true">↗</b>
+  </button>
+  <div class="academic-evidence-strip" aria-label="Academic document previews">
+    <button type="button" data-academic-detail="gpa" aria-label="View GPA transcript preview"><img src="assets/academic_transcript.webp" alt="Redacted transcript preview" loading="lazy"></button>
+    <button type="button" data-academic-detail="diploma" aria-label="View diploma preview"><img src="assets/academic_diploma.webp" alt="Redacted diploma preview" loading="lazy"></button>
+    <button type="button" data-academic-detail="paper" aria-label="View publication preview"><img src="assets/project_ieee_paper.webp" alt="IEEE publication preview" loading="lazy"></button>
+  </div>
+  <div aria-live="polite" id="academicSlide"></div>
+  <div class="academic-controls"><div class="dots" id="academicDots"></div><button class="next" id="academicNext" type="button">Next →</button></div>
+</div>
+</div>
+</div>
+</section>
+<!-- MOVING RIBBON -->
+<div class="ticker" id="metrics"><div class="ticker-track" id="metricTickerTrack"></div></div>
+<!-- ABOUT -->
+
+<!-- DATA STORIES -->
+
+<!-- TOOLS -->
+
+<!-- EXPERIENCE -->
+
+<!-- PROJECTS -->
+
+<!-- EDUCATION -->
+
+<!-- CERTIFICATIONS -->
+
+<!-- EVIDENCE -->
+
+<!-- CONTACT -->
+
+<section class="section" id="about">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="aboutNum">01 / ABOUT</span>
+<h2>
+<span data-i="aboutHeading1">Professional work.</span>
+<span class="mint" data-i="aboutHeading2">Real context.</span>
+</h2>
+<p data-i="aboutSub">
+        A career foundation built through operational experience,
+        analytical work, research and collaboration.
+      </p>
+</div>
+<div class="about-grid">
+<article class="panel about-card">
+<span class="eyebrow" data-i="background">
+          Background &amp; Experience
+        </span>
+<h3 data-i="myBackground">My Background</h3>
+<p data-i="aboutP1">
+          I graduated cum laude from Telkom University's
+          Business Management in Telecommunications and Informatics
+          program with a GPA of 3.78/4.00.
+        </p>
+<p data-i="aboutP2">
+          My professional experience includes tax administration
+          at the West Jakarta Regional Tax Office,
+          accommodation data management at CariKosKu.Telyu,
+          and laboratory assistance in Big Data and Quantitative Methods.
+          I also contributed to VAT e-invoicing and digital governance
+          research leading to a first-authored IEEE conference publication.
+        </p>
+<p data-i="aboutP3">
+          I served as Vice Chair of Internal Affairs at KBMS,
+          Head of Internal Affairs at SCBD Laboratory,
+          and Human Resource Development Staff (PSDM)
+          at KPM Telkom University.
+          These roles developed my experience in team coordination,
+          recruitment support, administration and event operations.
+        </p>
+<b data-i="exploreAreas">Explore my experience areas</b>
+<div class="filters" id="aboutTabs"></div>
+<div aria-live="polite" class="about-insight" id="aboutInsight"></div>
+</article>
+<article class="panel about-card">
+<span class="eyebrow" data-i="identity">
+          Professional Identity
+        </span>
+<h3 data-i="focus">Professional Focus</h3>
+<p data-i="focusSub">
+          Capabilities developed through professional responsibilities,
+          research, academic learning and organizational work.
+        </p>
+<div class="pills" id="focusPills"></div>
+<div class="about-stats">
+<div>
+<b>3.78</b>
+<small data-i="gpa">GPA / 4.00</small>
+</div>
+<div>
+<b>IEEE</b>
+<small data-i="published">Published research</small>
+</div>
+<div>
+<b>2026</b>
+<small data-i="graduate">Graduation year</small>
+</div>
+</div>
+<a class="btn" data-i="seeExp" href="#experience" style="width:100%">
+          Explore My Experience ↗
+        </a>
+</article>
+</div>
+</div>
+</section><section class="section" id="education">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="eduNum">02 / EDUCATION</span>
+<h2>
+<span data-i="eduHead1">Academic</span>
+<span class="mint" data-i="eduHead2">foundation.</span>
+</h2>
+</div>
+<div class="education">
+<article class="edu panel">
+<span class="eyebrow">2022–2026</span>
+<h3>Telkom University</h3>
+<p data-i="eduTelkom">
+          Bachelor of Management (S.M.) —
+          Business Management in Telecommunications and Informatics
+        </p>
+<b data-i="eduGpa">
+          GPA 3.78/4.00 · Cum Laude
+        </b>
+</article>
+<article class="edu panel">
+<span class="eyebrow">2019–2022</span>
+<h3>SMK Telkom Makassar</h3>
+<p data-i="eduSmk">
+          Telecommunications Transmission Engineering
+        </p>
+<b data-i="eduGrade">
+          Final Grade 95.10/100
+        </b>
+</article>
+</div>
+</div>
+</section><section class="section" id="experience">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="expNum">03 / EXPERIENCE</span>
+<h2>
+<span data-i="expHead1">My professional</span>
+<span class="mint" data-i="expHead2">journey.</span>
+</h2>
+<p data-i="expSub">
+        Twenty-five roles from the finalized LinkedIn experience record,
+        spanning professional work, research, leadership,
+        events and community activities.
+      </p>
+</div>
+<div class="toolbar">
+<input aria-label="Search experiences" class="search" id="expSearch" placeholder="Search roles, organizations or skills..." type="search"/>
+<select aria-label="Sort experience" class="sort" id="expSort">
+<option data-i="featuredFirst" value="featured">
+          Featured first
+        </option>
+<option data-i="newest" value="newest">
+          Newest first
+        </option>
+<option data-i="oldest" value="oldest">
+          Oldest first
+        </option>
+</select>
+</div>
+<div class="filters" id="expFilters"></div>
+<p aria-live="polite" class="count" id="expCount"></p>
+<div class="experience-grid" id="expGrid"></div>
+</div>
+</section><section class="section" id="impact">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="dataNum">04 / IMPACT</span>
+<h2>
+<span data-i="dataHead1">Evidence with</span>
+<span class="mint" data-i="dataHead2">context.</span>
+</h2>
+<p data-i="dataSub">
+        Explore selected experience records through visualizations
+        suited to the data, with clear interpretation boundaries.
+      </p>
+</div>
+<div class="story-layout">
+<div class="story-menu" id="storyMenu"></div>
+<article aria-live="polite" class="panel story-view" id="storyView"></article>
+</div>
+<div class="portfolio-visuals" aria-label="Additional evidence-based visualizations">
+  <div class="visuals-intro"><span class="eyebrow">VISUAL EVIDENCE / 2022–2026</span>
+    <h3>Selected records, visualized responsibly.</h3>
+    <p>Charts use documented record counts. Other panels show distinct activity indicators or illustrative workflows—not comparable performance scores.</p></div>
+  <div class="visuals-grid">
+    <article class="visual-card">
+      <div class="visual-card-head"><div><span class="visual-kicker">01 / ORGANIZATION</span><h4>KBMS records · 2022–2025</h4></div><div class="chart-switch" role="group" aria-label="Chart type"><button class="selected" type="button" data-kbms-chart="bars">Bars</button><button type="button" data-kbms-chart="line">Trend</button></div></div>
+      <div id="kbmsChart" class="kbms-chart" role="img" aria-label="KBMS annual spreadsheet records: 238 in 2022, 79 in 2023, 171 in 2024 and 220 in 2025"></div>
+      <p class="visual-footnote">708 spreadsheet rows across four years; these are <strong>records, not unique people</strong>.</p>
+    </article>
+    <article class="visual-card">
+      <div class="visual-card-head"><div><span class="visual-kicker">02 / OPERATIONAL EXPERIENCE</span><h4>Selected work indicators</h4></div></div>
+      <div class="evidence-metrics">
+        <div><strong>50+</strong><span>DJP · administrative documents handled</span></div>
+        <div><strong>300+</strong><span>CariKosKu · accommodation partner records</span></div>
+        <div><strong>82</strong><span>Big Data Lab · students across two classes</span></div>
+        <div><strong>11</strong><span>Big Data Lab · practical modules</span></div>
+      </div>
+      <p class="visual-footnote">Different measures and settings; figures are shown separately rather than added together.</p>
+    </article>
+    <article class="visual-card">
+      <div class="visual-card-head"><div><span class="visual-kicker">03 / WORKFLOW</span><h4>How I structure a task</h4></div></div>
+      <div class="workflow-visual"><div><b>01</b><span>Intake &amp; verify</span></div><i>→</i><div><b>02</b><span>Organize &amp; analyze</span></div><i>→</i><div><b>03</b><span>Coordinate &amp; report</span></div><i>→</i><div><b>04</b><span>Review &amp; improve</span></div></div>
+      <p class="visual-footnote">Illustrative working approach, not a measured performance outcome.</p>
+    </article>
+    <article class="visual-card">
+      <div class="visual-card-head"><div><span class="visual-kicker">04 / EXPERIENCE FOOTPRINT</span><h4>Experience across domains</h4></div></div>
+      <div class="domain-map"><div class="domain-core">Business<br>Management</div><span>Administration</span><span>Data &amp; Analytics</span><span>Research</span><span>Project Coordination</span><span>Organizational Leadership</span></div>
+      <p class="visual-footnote">Qualitative domain map grounded in documented roles; no invented proficiency scores.</p>
+    </article>
+  </div>
+</div>
+</div>
+</section><section class="section" id="projects">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="projectsNum">05 / PROJECTS</span>
+<h2>
+<span data-i="projectsHead1">Ideas into</span>
+<span class="mint" data-i="projectsHead2">structured work.</span>
+</h2>
+<p data-i="projectsSub">
+        Published research, proposals and training projects
+        described according to their actual scope and status.
+      </p>
+</div>
+<div class="projects" id="projectGrid"></div>
+</div>
+</section><section class="section" id="awards"><div class="wrap">
+<div class="head"><span class="eyebrow">06 / AWARDS</span><h2><span data-i="awardH1">Recognition with</span> <span class="mint" data-i="awardH2">clear attribution.</span></h2>
+<p data-i="awardSub">Individual academic achievement and collective organizational recognition are distinguished.</p></div>
+<div class="award-grid" id="awardsGrid"></div></div></section><section class="section" id="tools">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="toolsNum">07 / TOOLS</span>
+<h2>
+<span data-i="toolsHead1">Tools behind</span>
+<span class="mint" data-i="toolsHead2">the work.</span>
+</h2>
+<p data-i="toolsSub">
+        Applications used across professional,
+        academic and personal activities.
+        Featured tools receive priority for career relevance.
+      </p>
+</div>
+<div class="filters" id="toolFilters"></div>
+<p class="count" id="toolCount"></p>
+<div class="tools-grid" id="toolsGrid"></div>
+</div>
+</section><section class="section" id="credentials">
+<div class="wrap">
+<div class="head">
+<span class="eyebrow" data-i="credNum">08 / CREDENTIALS</span>
+<h2>
+<span data-i="credHead1">Continuous</span>
+<span class="mint" data-i="credHead2">learning.</span>
+</h2>
+<p data-i="credSub">
+        Competence credentials, training and language testing.
+        Event certificates belong with their related experiences.
+      </p>
+</div>
+<div class="credentials" id="credGrid"></div>
+</div>
+</section><section class="section" id="committee"><div class="wrap">
+<div class="head"><span class="eyebrow">09 / COMMITTEE</span><h2><span data-i="committeeH1">Roles documented</span> <span class="mint" data-i="committeeH2">by participation.</span></h2>
+<p data-i="committeeSub">Event and committee evidence, separate from professional competency certification.</p></div>
+<div class="filters" id="committeeFilters"></div><div class="credentials" id="committeeGrid"></div></div></section><section class="section" id="gallery"><div class="wrap">
+<div class="head"><span class="eyebrow">10 / GALLERY</span><h2><span data-i="galleryH1">People, projects,</span> <span class="mint" data-i="galleryH2">and work.</span></h2>
+<p data-i="gallerySub">Actual activity photos and redacted evidence previews, with context and related experience links.</p></div>
+<div class="filters" id="galleryFilters"></div><div class="gallery-grid" id="galleryGrid"></div></div></section><section class="section" id="contact">
+<div class="wrap">
+<div class="panel contact">
+<span class="eyebrow" data-i="contactNum">
+        09 / Contact
+      </span>
+<h2>
+<span data-i="contactHead1">Let's connect</span>
+<span class="mint" data-i="contactHead2">professionally.</span>
+</h2>
+<p data-i="contactSub">
+        Open to relevant opportunities in operations,
+        administration, business analysis,
+        data analytics and project coordination.
+      </p>
+<div class="contact-actions">
+<a class="btn primary" href="https://wa.me/6282121393476" rel="noopener noreferrer" target="_blank">
+          WhatsApp ↗
+        </a>
+<a class="btn" href="mailto:muflihmuti123@gmail.com">
+          Email ↗
+        </a>
+<a class="btn" href="https://www.linkedin.com/in/muhammad-muflih-nasaruddin-1b5135193/" rel="noopener noreferrer" target="_blank">
+          LinkedIn ↗
+        </a>
+<a class="btn" href="https://www.instagram.com/_mmflh/" rel="noopener noreferrer" target="_blank">
+          Instagram ↗
+        </a>
+<a class="btn" href="https://www.researchgate.net/profile/Muhammad-Nasaruddin-4?ev=hdr_xprf" rel="noopener noreferrer" target="_blank">
+          ResearchGate ↗
+        </a>
+<button class="btn" data-i="copy" id="copy" type="button">
+          Copy Email
+        </button>
+<button class="btn" data-i="share" id="share" type="button">
+          Share Portfolio
+        </button>
+<a class="btn" href="https://ieeexplore.ieee.org/document/11605821" rel="noopener noreferrer" target="_blank">IEEE Xplore ↗</a></div>
+</div>
+</div>
+</section></main>
+<footer class="footer">
+<div class="wrap">
+<span>
+      © <span id="year"></span>
+      Muhammad Muflih Nasaruddin, S.M.
+    </span>
+<span data-i="footer">
+      Evidence-led professional portfolio.
+    </span>
+</div>
+</footer>
+<button aria-label="Back to top" class="back" id="back" type="button">↑</button>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<dialog aria-labelledby="dialogTitle" id="dialog">
+<div class="modal-header">
+<div>
+<span class="eyebrow" id="dialogLabel">Details</span>
+<h2 id="dialogTitle"></h2>
+</div>
+<button aria-label="Close details" class="btn icon-btn" id="close" type="button">✕</button>
+</div>
+<div class="modal-body" id="dialogBody"></div>
+</dialog>
+<script>
+"use strict";
+
+/* ==========================================
+   HELPERS & CONFIGURATION
+========================================== */
+
+const $ = (s,r=document) => r.querySelector(s);
+const $$ = (s,r=document) => [...r.querySelectorAll(s)];
+
+const safe = s => String(s ?? "").replace(
+  /[&<>"']/g,
+  c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]
+);
+
+const LINKEDIN =
+  "https://www.linkedin.com/in/muhammad-muflih-nasaruddin-1b5135193/";
+
+const IEEE =
+  "https://ieeexplore.ieee.org/document/11605821";
+
+const EMAIL = "muflihmuti123@gmail.com";
+
+let lang = "en";
+let toolFilter = "Featured";
+let expFilter = "All";
+let story = "bigdata";
+let chart = "donut";
+let about = "operations";
+let slide = 0;
+
+/* ==========================================
+   ENGLISH / INDONESIAN
+========================================== */
+
+const I = {
+  navAbout:["About","Tentang"],
+  navData:["Impact","Dampak"],
+  navTools:["Tools","Perangkat"],
+  navExp:["Experience","Pengalaman"],
+  navProjects:["Projects","Proyek"],
+  navEdu:["Education","Pendidikan"],
+
+  portfolio:[
+    "Professional Portfolio · 2026",
+    "Portofolio Profesional · 2026"
+  ],
+
+  headline:[
+    "Business Management Graduate | Business Operations & Administration | Business Analysis | Data Analytics | Project Coordination",
+    "Lulusan Manajemen Bisnis | Operasional & Administrasi Bisnis | Analisis Bisnis | Analisis Data | Koordinasi Proyek"
+  ],
+
+  intro1name:["01 / About Me","01 / Tentang Saya"],
+  intro2name:["02 / How I Work","02 / Cara Saya Bekerja"],
+
+  intro1:[
+    "I am a cum laude Business Management graduate from Telkom University, with a GPA of 3.78/4.00. My experience spans business administration, data analysis, academic research, and organizational leadership.",
+    "Saya lulusan Manajemen Bisnis Telkom University dengan predikat cum laude dan IPK 3,78/4,00. Pengalaman saya mencakup administrasi bisnis, analisis data, penelitian akademik, dan kepemimpinan organisasi."
+  ],
+
+  intro2:[
+    "Combining administrative precision, analytical thinking, academic research, and organizational coordination. Former Tax Administration Intern at the West Jakarta Regional Tax Office.",
+    "Menggabungkan ketelitian administrasi, pemikiran analitis, penelitian akademik, dan koordinasi organisasi. Pernah menjalani magang administrasi perpajakan di Kantor Wilayah DJP Jakarta Barat."
+  ],
+
+  next:["Next →","Berikutnya →"],
+  ctaContact:["Get in Touch ↗","Hubungi Saya ↗"],
+  ctaData:[
+    "Explore Data Stories ↗",
+    "Jelajahi Visualisasi Data ↗"
+  ],
+
+  available:[
+    "Open to relevant early-career opportunities",
+    "Terbuka untuk peluang karier awal yang relevan"
+  ],
+
+  location:[
+    "⌖ Based in Bandung, West Java, Indonesia",
+    "⌖ Saat ini berdomisili di Bandung, Jawa Barat, Indonesia"
+  ],
+
+  study:["Business Management","Manajemen Bisnis"],
+  major:[
+    "Telecommunications & Informatics",
+    "Telekomunikasi & Informatika"
+  ],
+  viewEdu:[
+    "View Credentials ↗",
+    "Lihat Informasi Akademik ↗"
+  ],
+  pub:["Published Research","Penelitian Terpublikasi"],
+  viewPub:["View Publication ↗","Lihat Publikasi ↗"],
+
+  aboutNum:["01 / About","01 / Tentang"],
+  aboutHeading1:[
+    "Professional work.",
+    "Pengalaman profesional."
+  ],
+  aboutHeading2:[
+    "Real context.",
+    "Dalam konteks nyata."
+  ],
+  aboutSub:[
+    "A career foundation built through operational experience, analytical work, research and collaboration.",
+    "Fondasi karier yang dibangun melalui pengalaman operasional, analisis, penelitian, dan kolaborasi."
+  ],
+
+  background:[
+    "Background & Experience",
+    "Latar Belakang & Pengalaman"
+  ],
+  myBackground:[
+    "My Background",
+    "Latar Belakang Saya"
+  ],
+
+  aboutP1:[
+    "I graduated cum laude from Telkom University's Business Management in Telecommunications and Informatics program with a GPA of 3.78/4.00.",
+    "Saya lulus cum laude dari program Manajemen Bisnis Telekomunikasi dan Informatika Telkom University dengan IPK 3,78/4,00."
+  ],
+
+  aboutP2:[
+    "My professional experience includes tax administration at the West Jakarta Regional Tax Office, accommodation data management at CariKosKu.Telyu, and laboratory assistance in Big Data and Quantitative Methods. I also contributed to VAT e-invoicing and digital governance research leading to a first-authored IEEE conference publication.",
+    "Pengalaman saya mencakup administrasi perpajakan di Kanwil DJP Jakarta Barat, pengelolaan data akomodasi di CariKosKu.Telyu, serta asistensi praktikum Big Data dan Metode Kuantitatif. Saya juga berkontribusi dalam penelitian e-invoicing PPN dan tata kelola digital yang menghasilkan publikasi konferensi IEEE sebagai penulis pertama."
+  ],
+
+  aboutP3:[
+    "I served as Vice Chair of Internal Affairs at KBMS, Head of Internal Affairs at SCBD Laboratory, and Human Resource Development Staff (PSDM) at KPM Telkom University. These roles developed my experience in team coordination, recruitment support, administration and event operations.",
+    "Saya menjabat sebagai Wakil Ketua Bidang Internal di KBMS, Kepala Divisi Internal di Laboratorium SCBD, dan Staf PSDM di KPM Telkom University. Pengalaman tersebut memperkuat kemampuan koordinasi tim, dukungan rekrutmen, administrasi, dan operasional kegiatan."
+  ],
+
+  exploreAreas:[
+    "Explore my experience areas",
+    "Jelajahi bidang pengalaman saya"
+  ],
+
+  identity:[
+    "Professional Identity",
+    "Identitas Profesional"
+  ],
+  focus:["Professional Focus","Fokus Profesional"],
+
+  focusSub:[
+    "Capabilities developed through professional responsibilities, research, academic learning and organizational work.",
+    "Kemampuan yang dikembangkan melalui tanggung jawab profesional, penelitian, pembelajaran akademik, dan kegiatan organisasi."
+  ],
+
+  gpa:["GPA / 4.00","IPK / 4,00"],
+  published:[
+    "Published research",
+    "Penelitian terpublikasi"
+  ],
+  graduate:["Graduation year","Tahun kelulusan"],
+
+  seeExp:[
+    "Explore My Experience ↗",
+    "Jelajahi Pengalaman Saya ↗"
+  ],
+
+  dataNum:[
+    "02 / Interactive Data Stories",
+    "02 / Visualisasi Data Interaktif"
+  ],
+  dataHead1:["Evidence with","Bukti dalam"],
+  dataHead2:["context.","konteksnya."],
+  dataSub:[
+    "Explore selected experience records through visualizations suited to the data, with clear interpretation boundaries.",
+    "Jelajahi catatan pengalaman melalui visualisasi yang sesuai dengan jenis data serta batas interpretasinya."
+  ],
+
+  toolsNum:[
+    "03 / Tools & Applications",
+    "03 / Perangkat & Aplikasi"
+  ],
+  toolsHead1:["Tools behind","Perangkat di balik"],
+  toolsHead2:["the work.","pekerjaan saya."],
+  toolsSub:[
+    "Applications used across professional, academic and personal activities. Featured tools receive priority for career relevance.",
+    "Aplikasi yang pernah digunakan dalam kegiatan profesional, akademik, dan pribadi. Perangkat unggulan diprioritaskan menurut relevansi karier."
+  ],
+
+  expNum:["04 / Experience","04 / Pengalaman"],
+  expHead1:[
+    "My professional",
+    "Perjalanan profesional"
+  ],
+  expHead2:["journey.","saya."],
+  expSub:[
+    "Twenty-five roles from the finalized LinkedIn experience record, spanning professional work, research, leadership, events and community activities.",
+    "Dua puluh lima peran sesuai pengalaman LinkedIn final yang mencakup pekerjaan profesional, penelitian, kepemimpinan, kepanitiaan, dan kegiatan sosial."
+  ],
+
+  featuredFirst:[
+    "Featured first",
+    "Unggulan terlebih dahulu"
+  ],
+  newest:[
+    "Newest first",
+    "Terbaru terlebih dahulu"
+  ],
+  oldest:[
+    "Oldest first",
+    "Terlama terlebih dahulu"
+  ],
+
+  projectsNum:[
+    "05 / Research & Projects",
+    "05 / Penelitian & Proyek"
+  ],
+  projectsHead1:["Ideas into","Gagasan menjadi"],
+  projectsHead2:[
+    "structured work.",
+    "karya terstruktur."
+  ],
+  projectsSub:[
+    "Published research, proposals and training projects described according to their actual scope and status.",
+    "Penelitian terpublikasi, proposal, dan proyek pelatihan disajikan sesuai cakupan dan status sebenarnya."
+  ],
+
+  eduNum:["06 / Education","06 / Pendidikan"],
+  eduHead1:["Academic","Fondasi"],
+  eduHead2:["foundation.","akademik."],
+
+  eduTelkom:[
+    "Bachelor of Management (S.M.) — Business Management in Telecommunications and Informatics",
+    "Sarjana Manajemen (S.M.) — Manajemen Bisnis Telekomunikasi dan Informatika"
+  ],
+  eduGpa:[
+    "GPA 3.78/4.00 · Cum Laude",
+    "IPK 3,78/4,00 · Dengan Pujian"
+  ],
+  eduSmk:[
+    "Telecommunications Transmission Engineering",
+    "Teknik Transmisi Telekomunikasi"
+  ],
+  eduGrade:[
+    "Final Grade 95.10/100",
+    "Nilai Akhir 95,10/100"
+  ],
+
+  credNum:[
+    "07 / Certifications & Training",
+    "07 / Sertifikasi & Pelatihan"
+  ],
+  credHead1:["Continuous","Terus"],
+  credHead2:["learning.","belajar."],
+  credSub:[
+    "Competence credentials, training and language testing. Event certificates belong with their related experiences.",
+    "Sertifikasi kompetensi, pelatihan, dan tes bahasa. Sertifikat kegiatan ditempatkan bersama pengalaman masing-masing."
+  ],
+
+  refsNum:[
+    "08 / Selected Evidence",
+    "08 / Bukti Terpilih"
+  ],
+  refsHead1:["Explore the","Telusuri"],
+  refsHead2:["sources.","sumbernya."],
+  refsSub:[
+    "Published research and selected event documentation. Organizational links provide context rather than individual appointment proof.",
+    "Publikasi penelitian dan dokumentasi kegiatan terpilih. Tautan organisasi memberikan konteks, bukan bukti otomatis atas jabatan individu."
+  ],
+
+  contactNum:["09 / Contact","09 / Kontak"],
+  contactHead1:[
+    "Let's connect",
+    "Mari terhubung"
+  ],
+  contactHead2:[
+    "professionally.",
+    "secara profesional."
+  ],
+  contactSub:[
+    "Open to relevant opportunities in operations, administration, business analysis, data analytics and project coordination.",
+    "Terbuka untuk peluang yang relevan di bidang operasional, administrasi, analisis bisnis, analisis data, dan koordinasi proyek."
+  ],
+
+  copy:["Copy Email","Salin Email"],
+  share:["Share Portfolio","Bagikan Portofolio"],
+  footer:[
+    "Evidence-led professional portfolio.",
+    "Portofolio profesional berbasis bukti."
+  ]
+};
+
+const tr = (en,id) => lang === "id" ? (id || en) : en;
+
+function localize() {
+  document.documentElement.lang = lang;
+
+  $$("[data-i]").forEach(element => {
+    const value = I[element.dataset.i];
+    if(value) element.textContent = tr(...value);
+  });
+
+  $$("[data-lang]").forEach(button => {
+    const active = button.dataset.lang === lang;
+    button.classList.toggle("active",active);
+    button.setAttribute("aria-pressed",String(active));
+  });
+
+  $("#expSearch").placeholder = tr(
+    "Search roles, organizations or skills...",
+    "Cari jabatan, organisasi, atau keterampilan..."
+  );
+
+  $("#sound").setAttribute(
+    "aria-label",
+    tr(
+      "Toggle optional sound",
+      "Aktifkan atau matikan suara opsional"
+    )
+  );
+}
+
+/* ==========================================
+   PROFESSIONAL FOCUS
+========================================== */
+
+const FOCUS = [
+  ["Business Operations","Operasional Bisnis"],
+  ["Office Administration","Administrasi Perkantoran"],
+  ["Business Analysis","Analisis Bisnis"],
+  ["Data Analytics","Analisis Data"],
+  ["Data Management","Pengelolaan Data"],
+  ["Document Verification","Verifikasi Dokumen"],
+  ["Project Coordination","Koordinasi Proyek"],
+  ["Stakeholder Coordination","Koordinasi Pemangku Kepentingan"],
+  ["Research","Penelitian"],
+  ["Reporting","Pelaporan"],
+  ["Team Leadership","Kepemimpinan Tim"],
+  ["Business Development","Pengembangan Bisnis"]
+];
+
+const ABOUT = {
+  operations:[
+    "Supported document verification, administrative records and accommodation database management in separate professional settings.",
+    "Mendukung verifikasi dokumen, administrasi, dan pengelolaan basis data akomodasi dalam lingkungan kerja yang berbeda."
+  ],
+  analytics:[
+    "Supported Big Data and Quantitative Methods practicums, analytical exercises, student guidance and academic reporting.",
+    "Mendukung praktikum Big Data dan Metode Kuantitatif, latihan analisis, pendampingan mahasiswa, dan pelaporan akademik."
+  ],
+  research:[
+    "Contributed to VAT e-invoicing governance research and a first-authored IEEE conference proceedings paper.",
+    "Berkontribusi dalam penelitian tata kelola e-invoicing PPN dan publikasi prosiding konferensi IEEE sebagai penulis pertama."
+  ],
+  leadership:[
+    "Held roles at KBMS, SCBD and KPM involving team coordination, recruitment and member development.",
+    "Mengemban peran di KBMS, SCBD, dan KPM dalam koordinasi tim, rekrutmen, serta pengembangan anggota."
+  ]
+};
+
+function renderAbout() {
+  const tabs = [
+    ["operations","Operations","Operasional"],
+    ["analytics","Analytics","Analitik"],
+    ["research","Research","Penelitian"],
+    ["leadership","Leadership","Kepemimpinan"]
+  ];
+
+  $("#aboutTabs").innerHTML = tabs.map(
+    ([key,en,id]) => `
+      <button
+        type="button"
+        class="about-tab ${about===key?"active":""}"
+        data-about="${key}"
+        aria-pressed="${about===key}">
+        ${safe(tr(en,id))}
+      </button>
+    `
+  ).join("");
+
+  $("#aboutInsight").textContent = tr(...ABOUT[about]);
+
+  $("#focusPills").innerHTML = FOCUS.map(item => `
+    <span class="pill">${safe(tr(...item))}</span>
+  `).join("");
+}
+
+/* ==========================================
+   TOOLS DATA
+
+   Each row:
+   name, category, icon, featured,
+   English description, Indonesian description,
+   English context, Indonesian context,
+   related experience (optional)
+========================================== */
+
+const TOOL_GROUPS = [
+  "Featured",
+  "All",
+  "Microsoft Office",
+  "Google Workspace",
+  "Analytics",
+  "Design",
+  "Digital Marketing",
+  "Research Tools",
+  "Streaming"
+];
+
+const TOOLS = [
+  [
+    "Microsoft Excel","Microsoft Office","microsoftexcel",1,
+    "Spreadsheet formulas, PivotTables and reporting.",
+    "Rumus spreadsheet, PivotTable, dan pelaporan.",
+    "Administrative work and training.",
+    "Administrasi dan pelatihan.","djp"
+  ],
+  [
+    "Microsoft Word","Microsoft Office","microsoftword",1,
+    "Documents and written reports.",
+    "Dokumen dan laporan tertulis.",
+    "Professional and academic writing.",
+    "Penulisan profesional dan akademik."
+  ],
+  [
+    "Microsoft PowerPoint","Microsoft Office","microsoftpowerpoint",1,
+    "Presentation development.",
+    "Pembuatan presentasi.",
+    "Research and organizations.",
+    "Penelitian dan organisasi."
+  ],
+  [
+    "Microsoft Teams","Microsoft Office","microsoftteams",1,
+    "Online meetings and collaboration.",
+    "Rapat daring dan kolaborasi.",
+    "Team communication.",
+    "Komunikasi tim."
+  ],
+  [
+    "Microsoft Outlook","Microsoft Office","microsoftoutlook",0,
+    "Email and calendars.",
+    "Email dan kalender.",
+    "Office productivity.",
+    "Produktivitas kantor."
+  ],
+  [
+    "Microsoft OneDrive","Microsoft Office","microsoftonedrive",0,
+    "Cloud storage and file sharing.",
+    "Penyimpanan cloud dan berbagi file.",
+    "Document management.",
+    "Pengelolaan dokumen."
+  ],
+  [
+    "Microsoft OneNote","Microsoft Office","microsoftonenote",0,
+    "Note-taking and organization.",
+    "Pencatatan dan pengorganisasian.",
+    "Personal productivity.",
+    "Produktivitas pribadi."
+  ],
+  [
+    "Google Sheets","Google Workspace","googlesheets",1,
+    "Collaborative spreadsheets.",
+    "Spreadsheet kolaboratif.",
+    "Record management.",
+    "Pengelolaan catatan."
+  ],
+  [
+    "Google Docs","Google Workspace","googledocs",1,
+    "Collaborative documents.",
+    "Dokumen kolaboratif.",
+    "Academic and office work.",
+    "Kegiatan akademik dan kantor."
+  ],
+  [
+    "Google Forms","Google Workspace","googleforms",1,
+    "Forms and information collection.",
+    "Formulir dan pengumpulan informasi.",
+    "Program administration.",
+    "Administrasi program."
+  ],
+  [
+    "Google Drive","Google Workspace","googledrive",1,
+    "Cloud file organization.",
+    "Pengelolaan file di cloud.",
+    "Project collaboration.",
+    "Kolaborasi proyek."
+  ],
+  [
+    "Google Slides","Google Workspace","googleslides",0,
+    "Collaborative slides.",
+    "Presentasi kolaboratif.",
+    "Academic work.",
+    "Kegiatan akademik."
+  ],
+  [
+    "Gmail","Google Workspace","gmail",0,
+    "Email communication.",
+    "Komunikasi email.",
+    "General productivity.",
+    "Produktivitas umum."
+  ],
+  [
+    "Google Calendar","Google Workspace","googlecalendar",0,
+    "Scheduling and calendars.",
+    "Penjadwalan dan kalender.",
+    "Coordination.",
+    "Koordinasi."
+  ],
+  [
+    "Google Meet","Google Workspace","googlemeet",0,
+    "Online meetings.",
+    "Rapat daring.",
+    "Collaborative work.",
+    "Kerja kolaboratif."
+  ],
+  [
+    "Canva","Design","canva",1,
+    "Presentation and visual design.",
+    "Desain presentasi dan visual.",
+    "Organizational projects.",
+    "Proyek organisasi."
+  ],
+  [
+    "Figma","Design","figma",1,
+    "Interface design and prototypes.",
+    "Desain antarmuka dan prototipe.",
+    "Design practice.",
+    "Latihan desain."
+  ],
+  [
+    "CapCut","Design","capcut",0,
+    "Video editing.",
+    "Penyuntingan video.",
+    "Creative activities.",
+    "Kegiatan kreatif."
+  ],
+  [
+    "Power BI","Analytics","",1,
+    "Data dashboards and visualization.",
+    "Dasbor dan visualisasi data.",
+    "Analytical practice.",
+    "Praktik analisis."
+  ],
+  [
+    "Google Colab","Analytics","googlecolab",1,
+    "Python notebooks.",
+    "Notebook Python.",
+    "Big Data laboratory.",
+    "Laboratorium Big Data.","bigdata"
+  ],
+  [
+    "Kaggle","Analytics","kaggle",0,
+    "Dataset exploration.",
+    "Eksplorasi dataset.",
+    "Data-science learning.",
+    "Pembelajaran sains data."
+  ],
+  [
+    "SPSS","Analytics","ibm",1,
+    "Statistical analysis.",
+    "Analisis statistik.",
+    "Quantitative work.",
+    "Kegiatan kuantitatif."
+  ],
+  [
+    "EViews","Analytics","",0,
+    "Econometric analysis.",
+    "Analisis ekonometrika.",
+    "Quantitative learning.",
+    "Pembelajaran kuantitatif."
+  ],
+  [
+    "SEM-PLS","Analytics","",0,
+    "Partial least squares modeling.",
+    "Pemodelan partial least squares.",
+    "Research methods.",
+    "Metode penelitian."
+  ],
+  [
+    "POM-QM","Analytics","",1,
+    "Operations research exercises.",
+    "Latihan riset operasi.",
+    "Quantitative Methods lab.",
+    "Laboratorium Metode Kuantitatif.","metkuan"
+  ],
+  [
+    "AHP / 123AHP","Analytics","",1,
+    "Multicriteria decisions.",
+    "Keputusan multikriteria.",
+    "Quantitative Methods lab.",
+    "Laboratorium Metode Kuantitatif.","metkuan"
+  ],
+  [
+    "Gephi","Analytics","gephi",1,
+    "Network visualization.",
+    "Visualisasi jaringan.",
+    "Big Data laboratory.",
+    "Laboratorium Big Data.","bigdata"
+  ],
+  [
+    "GPT4All","Analytics","",1,
+    "Local language-model exploration.",
+    "Eksplorasi model bahasa lokal.",
+    "Big Data laboratory.",
+    "Laboratorium Big Data.","bigdata"
+  ],
+  [
+    "StarUML","Analytics","staruml",0,
+    "System diagrams and modeling.",
+    "Diagram dan pemodelan sistem.",
+    "Systems learning.",
+    "Pembelajaran sistem."
+  ],
+  [
+    "Google Trends","Analytics","googletrends",0,
+    "Search and market trends.",
+    "Tren pencarian dan pasar.",
+    "Market research.",
+    "Riset pasar."
+  ],
+  [
+    "Looker Studio","Analytics","lookerstudio",1,
+    "Interactive dashboards.",
+    "Dasbor interaktif.",
+    "Analytical reporting.",
+    "Pelaporan analitis."
+  ],
+  [
+    "Meta Ads","Digital Marketing","meta",0,
+    "Digital advertising tools.",
+    "Perangkat iklan digital.",
+    "Digital marketing learning.",
+    "Pembelajaran pemasaran digital."
+  ],
+  [
+    "Google Ads","Digital Marketing","googleads",0,
+    "Advertising and campaigns.",
+    "Iklan dan kampanye.",
+    "Digital marketing learning.",
+    "Pembelajaran pemasaran digital."
+  ],
+  [
+    "Google Business Profile","Digital Marketing","google",0,
+    "Business listings.",
+    "Profil bisnis.",
+    "Digital presence.",
+    "Kehadiran digital."
+  ],
+  [
+    "Solidity","Research Tools","solidity",0,
+    "Smart-contract programming.",
+    "Pemrograman smart contract.",
+    "Research prototypes.",
+    "Prototipe penelitian.","dbe"
+  ],
+  [
+    "Remix IDE","Research Tools","",0,
+    "Smart-contract development.",
+    "Pengembangan smart contract.",
+    "Research prototypes.",
+    "Prototipe penelitian.","dbe"
+  ],
+  [
+    "Ganache","Research Tools","",0,
+    "Local blockchain testing.",
+    "Pengujian blockchain lokal.",
+    "Research prototypes.",
+    "Prototipe penelitian.","dbe"
+  ],
+  [
+    "Visual Studio Code","Research Tools","visualstudiocode",1,
+    "Code and web editing.",
+    "Penyuntingan kode dan web.",
+    "Portfolio and research.",
+    "Portofolio dan penelitian."
+  ],
+  [
+    "OBS Studio","Streaming","obsstudio",1,
+    "Streaming and online presentations.",
+    "Siaran daring dan presentasi.",
+    "Blue Eksplora 2024.",
+    "Blue Eksplora 2024.","blue"
+  ]
+];
+
+/* ==========================================
+   EXPERIENCE DATA — 25 ROLES
+
+   Columns:
+   0 id
+   1 category
+   2 start
+   3 period
+   4 English title
+   5 Indonesian title
+   6 organization
+   7 English summary
+   8 Indonesian summary
+   9 English details separated by |
+   10 Indonesian details separated by |
+   11 skills
+========================================== */
+
+const ROLES = [
+  [
+    "kbmscohort","Leadership","2022-10","Oct 2022 – Present",
+    "Vice Chair – Sulawesi 2022 Cohort",
+    "Wakil Ketua Angkatan Sulawesi 2022",
+    "KBMS",
+    "Maintained 238 cohort records and coordination through seven faculty representatives.",
+    "Mengelola 238 data anggota angkatan dan koordinasi melalui tujuh perwakilan fakultas.",
+    "Maintained student membership records|Coordinated representatives|Initiated Sulawesi Berbagi",
+    "Mengelola data keanggotaan|Mengoordinasikan perwakilan fakultas|Menginisiasi Sulawesi Berbagi",
+    "Data Management,Leadership"
+  ],
+  [
+    "kbmsvice","Leadership","2024-11","Nov 2024 – Dec 2025",
+    "Vice Chair, Internal Affairs",
+    "Wakil Ketua Bidang Internal",
+    "KBMS",
+    "Internal coordination across 34 organizational activities.",
+    "Koordinasi internal dalam 34 kegiatan organisasi.",
+    "Supported organizational administration|Coordinated activities|KBMS collectively achieved Top 8 of 57 UKM and Top 2 of 19 arts and cultural units",
+    "Mendukung administrasi organisasi|Mengoordinasikan kegiatan|KBMS secara kolektif meraih peringkat 8 dari 57 UKM dan 2 dari 19 unit seni budaya",
+    "Leadership,Project Coordination"
+  ],
+  [
+    "celebes","Events","2024-09","Sep – Oct 2024",
+    "Group Liaison Officer – Celebes Phoria 2024",
+    "Penghubung Kelompok – Celebes Phoria 2024",
+    "KBMS",
+    "Supported ten participants at a 250+ participant cultural event.",
+    "Mendampingi sepuluh anggota kelompok pada acara budaya dengan lebih dari 250 peserta.",
+    "Coordinated Group 5|Communicated schedules and instructions",
+    "Mengoordinasikan Kelompok 5|Menyampaikan jadwal dan arahan",
+    "Communication,Events"
+  ],
+  [
+    "rtc","Events","2022-11","Nov 2022 – Apr 2023",
+    "PR & Sponsorship Staff – Roadshow to Celebes 2022",
+    "Staf Humas & Sponsorship – Roadshow to Celebes 2022",
+    "KBMS",
+    "Supported school outreach and prospective partnership records.",
+    "Mendukung sosialisasi sekolah dan pencatatan calon mitra.",
+    "Maintained 145+ school records|Compiled 300+ prospective sponsor records|Supported outreach across four Sulawesi provinces",
+    "Mengelola data 145+ sekolah|Menyusun data 300+ calon sponsor|Mendukung sosialisasi di empat provinsi Sulawesi",
+    "Data Management,PR"
+  ],
+  [
+    "dance","Events","2022-10","Oct – Dec 2022",
+    "Traditional Dance Performer – Gau’Maraja 2022",
+    "Penampil Tari Tradisional – Gau’Maraja 2022",
+    "KBMS",
+    "Performed Gandrang Bulo during a cultural program.",
+    "Menampilkan tari Gandrang Bulo dalam program budaya.",
+    "Participated in rehearsals|Performed before 300+ attendees",
+    "Mengikuti latihan|Tampil di hadapan 300+ peserta",
+    "Teamwork"
+  ],
+  [
+    "scbd","Leadership","2025-06","Jun 2025 – Jul 2026",
+    "Head of Internal Affairs",
+    "Kepala Divisi Internal",
+    "SCBD Laboratory · Telkom University",
+    "Led a five-member division and supported outreach to 11 specialization classes.",
+    "Memimpin divisi beranggotakan lima orang dan mendukung sosialisasi ke 11 kelas peminatan.",
+    "Coordinated internal team|Supported recruitment administration|Organized outreach activities",
+    "Mengoordinasikan tim internal|Mendukung administrasi rekrutmen|Mengelola kegiatan sosialisasi",
+    "Leadership,Project Coordination"
+  ],
+  [
+    "dbe","Research","2025-06","Jun 2025 – Jul 2026",
+    "Research Team Member – DBE WRAP Researchship",
+    "Anggota Tim Riset – DBE WRAP Researchship",
+    "Digital Business Ecosystem Research Center",
+    "Contributed to VAT e-invoicing governance research and an IEEE publication.",
+    "Berkontribusi dalam penelitian tata kelola e-invoicing PPN dan publikasi IEEE.",
+    "Literature and process analysis|Research documentation|Presented at IMC-DBE 2025|First-authored IEEE ICOEINS 2026 paper",
+    "Kajian literatur dan proses bisnis|Dokumentasi penelitian|Presentasi pada IMC-DBE 2025|Penulis pertama paper IEEE ICOEINS 2026",
+    "Research,Business Analysis"
+  ],
+  [
+    "bigdata","Professional","2025-09","Sep 2025 – Jan 2026",
+    "Big Data & Data Analytics Laboratory Assistant",
+    "Asisten Laboratorium Big Data dan Analisis Data",
+    "Telkom University",
+    "Supported 82 students in two classes and 11 practical modules.",
+    "Mendampingi 82 mahasiswa di dua kelas dan 11 modul praktikum.",
+    "Supported MCS-02 and SSBD-01|Assisted Python, Colab, Gephi and GPT4All exercises|Maintained attendance and assessment records",
+    "Mendampingi MCS-02 dan SSBD-01|Membantu praktikum Python, Colab, Gephi, GPT4All|Mengelola data kehadiran dan penilaian",
+    "Data Analytics,Reporting"
+  ],
+  [
+    "djp","Professional","2025-06","Jun – Aug 2025",
+    "Tax Administration Intern – Objections, Appeals & Reductions",
+    "Magang Administrasi Perpajakan – Keberatan, Banding & Pengurangan",
+    "Directorate General of Taxes · West Jakarta",
+    "Supported administration and formal verification of 50+ tax-related documents.",
+    "Mendukung administrasi dan verifikasi formal 50+ dokumen perpajakan.",
+    "Processed documents under supervision|Used Coretax, LPAD and Excel|Supported formal correspondence",
+    "Mengolah dokumen di bawah supervisi|Menggunakan Coretax, LPAD, dan Excel|Mendukung korespondensi formal",
+    "Administration,Data Verification"
+  ],
+  [
+    "kpmpsdm","Leadership","2024-03","Mar 2024 – Apr 2025",
+    "Human Resource Development Staff",
+    "Staf Pengembangan SDM (PSDM)",
+    "KPM Telkom University",
+    "Supported member development and protocol training.",
+    "Mendukung pengembangan anggota dan pelatihan protokoler.",
+    "Member development activities|Recruitment support",
+    "Kegiatan pengembangan anggota|Dukungan rekrutmen",
+    "Recruitment,Coordination"
+  ],
+  [
+    "diklat","Leadership","2024-10","Oct 2024",
+    "Head of Event Division – Diklat Mula KPM 2024",
+    "Ketua Divisi Acara – Diklat Mula KPM 2024",
+    "KPM Telkom University",
+    "Coordinated scheduled new-member development activities.",
+    "Mengoordinasikan agenda pembinaan anggota baru.",
+    "Planned session flow|Coordinated committee and speakers",
+    "Menyusun rangkaian acara|Mengoordinasikan panitia dan pemateri",
+    "Event Management"
+  ],
+  [
+    "oprec","Leadership","2024-07","Jul – Oct 2024",
+    "Open Recruitment Committee Chair – KPM 2024",
+    "Ketua Panitia Open Recruitment – KPM 2024",
+    "KPM Telkom University",
+    "Chaired recruitment and screening coordination.",
+    "Memimpin koordinasi rekrutmen dan seleksi.",
+    "Registration and screening|Interview schedules|Committee records",
+    "Pendaftaran dan seleksi|Jadwal wawancara|Dokumen panitia",
+    "Recruitment,Leadership"
+  ],
+  [
+    "senate","Events","2024-09","Sep 2024",
+    "Barricade Officer – Senate Assembly 2024",
+    "Petugas Barikade – Sidang Senat 2024",
+    "KPM Telkom University",
+    "Supported ceremonial protocol and movement.",
+    "Mendukung protokoler acara dan pergerakan peserta.",
+    "Barricade and escort tasks|Ceremony coordination",
+    "Tugas barikade dan pengawalan|Koordinasi upacara",
+    "Protocol,Teamwork"
+  ],
+  [
+    "prokontra","Leadership","2024-03","Mar – May 2024",
+    "Head of Event Division – Pro Kontra x Development Course",
+    "Ketua Divisi Acara – Pro Kontra x Development Course",
+    "KPM Telkom University",
+    "Coordinated public-speaking and protocol development activities.",
+    "Mengoordinasikan pengembangan public speaking dan protokoler.",
+    "Event session planning|Participant coordination",
+    "Perencanaan sesi acara|Koordinasi peserta",
+    "Event Management"
+  ],
+  [
+    "cleanup","Community","2025-03","Mar 2025",
+    "Post-Flood Clean-Up Volunteer",
+    "Relawan Pembersihan Pascabanjir",
+    "Telkom University Student Affairs",
+    "Participated in community clean-up after flooding.",
+    "Berpartisipasi dalam pembersihan lingkungan pascabanjir.",
+    "Mud and debris removal|Student volunteer collaboration",
+    "Pembersihan lumpur dan puing|Kolaborasi relawan mahasiswa",
+    "Teamwork"
+  ],
+  [
+    "metkuan","Professional","2024-12","Dec 2024 – Jan 2025",
+    "Quantitative Methods Laboratory Assistant",
+    "Asisten Laboratorium Metode Kuantitatif",
+    "Telkom University",
+    "Supported 39 enrolled students and four decision-making topics.",
+    "Mendampingi 39 mahasiswa terdaftar dan empat materi pengambilan keputusan.",
+    "Linear Programming and Transportation|Decision Trees and AHP|POM-QM and 123AHP exercises",
+    "Program Linear dan Transportasi|Pohon Keputusan dan AHP|Latihan POM-QM dan 123AHP",
+    "Quantitative Analysis"
+  ],
+  [
+    "blue","Events","2024-05","May – Dec 2024",
+    "Competition Management Staff – Blue Eksplora 2024",
+    "Staf Manajemen Kompetisi – Blue Eksplora 2024",
+    "HIMA MBTI",
+    "Supported competition operations and 10+ mentoring sessions.",
+    "Mendukung operasional kompetisi dan 10+ sesi mentoring.",
+    "Scheduling and mentoring coordination|OBS event support",
+    "Penjadwalan dan koordinasi mentoring|Dukungan acara dengan OBS",
+    "Project Coordination"
+  ],
+  [
+    "lapor","Events","2024-07","Jul 2024",
+    "Documentation & Liaison – LAPOR 2024",
+    "Dokumentasi & Liaison – LAPOR 2024",
+    "KPM / West Java Provincial Protocol",
+    "Supported event documentation and liaison.",
+    "Mendukung dokumentasi kegiatan dan peran penghubung.",
+    "Event documentation|Participant coordination",
+    "Dokumentasi acara|Koordinasi peserta",
+    "Communication"
+  ],
+  [
+    "carikosku","Professional","2023-10","Oct 2023 – Mar 2024",
+    "Accommodation Database Searcher – CariKosKu.Telyu",
+    "Pengelola Basis Data Akomodasi – CariKosKu.Telyu",
+    "CariKosKu.Telyu",
+    "Maintained 300+ partner accommodation records and survey support.",
+    "Mengelola 300+ data mitra akomodasi dan mendukung survei.",
+    "Accommodation surveys|Partner database maintenance|Owner communication",
+    "Survei akomodasi|Pemeliharaan basis data mitra|Komunikasi pemilik",
+    "Data Management"
+  ],
+  [
+    "graduation","Events","2023-11","Nov 2023",
+    "Graduation Protocol Staff – Barricade Team",
+    "Staf Protokoler Wisuda – Tim Barikade",
+    "KPM Telkom University",
+    "Supported university graduation protocol.",
+    "Mendukung protokoler wisuda universitas.",
+    "Barricade team duties|Ceremony coordination",
+    "Tugas tim barikade|Koordinasi prosesi",
+    "Protocol,Teamwork"
+  ],
+  [
+    "hajatan","Events","2023-05","May – Nov 2023",
+    "Decoration Staff – MBTI Hajatan 2023",
+    "Staf Dekorasi – MBTI Hajatan 2023",
+    "HIMA MBTI",
+    "Supported event decoration and venue preparation.",
+    "Mendukung dekorasi dan persiapan tempat acara.",
+    "Stage preparation|Decoration teamwork",
+    "Persiapan panggung|Kerja sama dekorasi",
+    "Events"
+  ],
+  [
+    "sudut","Community","2023-05","May – Nov 2023",
+    "Logistics Staff – Sudut Berbagi 2023",
+    "Staf Logistik – Sudut Berbagi 2023",
+    "HIMA MBTI",
+    "Supported logistics for three community programs.",
+    "Mendukung logistik tiga kegiatan sosial.",
+    "Cheerful|Blood Donation|Year-End Charity",
+    "Cheerful|Donor Darah|Year-End Charity",
+    "Logistics,Administration"
+  ],
+  [
+    "matcha","Leadership","2023-04","Apr – Oct 2023",
+    "Fundraising Division Head – MBTI Art Challenge 2023",
+    "Ketua Divisi Dana Usaha – MBTI Art Challenge 2023",
+    "HIMA MBTI",
+    "Coordinated fundraising records and served as MC during two auditions.",
+    "Mengoordinasikan pencatatan dana usaha dan menjadi MC dalam dua audisi.",
+    "Recorded IDR 17,467,000 in inflows and IDR 5,816,260 in expenses|Coordinated fundraising|Hosted two audition sessions",
+    "Mencatat pemasukan Rp17.467.000 dan pengeluaran Rp5.816.260|Mengoordinasikan dana usaha|Menjadi MC dua sesi audisi",
+    "Leadership,Reporting"
+  ],
+  [
+    "dtechtion","Events","2023-05","May – Sep 2023",
+    "Sponsorship Staff – D-Techtion 2023",
+    "Staf Sponsorship – D-Techtion 2023",
+    "HIMA MBTI",
+    "Supported sponsor outreach and seminar preparation.",
+    "Mendukung komunikasi sponsor dan persiapan seminar.",
+    "Sponsor outreach|Coordination involving invited speakers",
+    "Komunikasi sponsor|Koordinasi dengan pemateri",
+    "Partnerships"
+  ],
+  [
+    "telkomkti","Professional","2021-03","Mar – May 2021",
+    "Industry Practice – Regional Operation Center Makassar",
+    "Praktik Kerja Industri – Regional Operation Center Makassar",
+    "Telkom KTI",
+    "Supported telecommunications network monitoring during vocational placement.",
+    "Mendukung pemantauan jaringan telekomunikasi selama praktik industri.",
+    "Network observation|Technical team support",
+    "Pengamatan jaringan|Dukungan tim teknis",
+    "Technical Coordination"
+  ]
+];
+
+/* ==========================================
+   PROJECTS, CERTIFICATIONS, REFERENCES
+========================================== */
+
+const PROJECTS = [
+  [
+    "IEEE ICOEINS 2026 — Published Research",
+    "IEEE ICOEINS 2026 — Penelitian Terpublikasi",
+    "Published Research",
+    "Penelitian Terpublikasi",
+    "A Compliance-by-Design Supervisory Ledger for VAT e-Invoicing on Permissioned Blockchains. First-authored conference proceedings paper.",
+    "Paper prosiding konferensi mengenai supervisi e-invoicing PPN; penulis pertama.",
+    IEEE
+  ],
+  [
+    "DBE WRAP Researchship",
+    "DBE WRAP Researchship",
+    "Academic Research",
+    "Penelitian Akademik",
+    "Research on VAT e-invoicing and digital governance. Not a production deployment.",
+    "Penelitian e-invoicing PPN dan tata kelola digital; bukan penerapan sistem produksi.",
+    IEEE
+  ],
+  [
+    "EasyCheck — PKM-GFT",
+    "EasyCheck — PKM-GFT",
+    "Conceptual Proposal",
+    "Proposal Konseptual",
+    "AI/IoT food-stock monitoring concept. No deployed product is claimed.",
+    "Konsep pemantauan stok pangan berbasis AI/IoT. Belum diklaim sebagai produk yang diterapkan.",
+    ""
+  ],
+  [
+    "Rumah Sampah Digital — PPK Ormawa",
+    "Rumah Sampah Digital — PPK Ormawa",
+    "Community Proposal",
+    "Proposal Pengabdian",
+    "Waste-management development proposal for Sukapura Village; not deployed.",
+    "Proposal pengelolaan sampah untuk Sukapura; bukan sistem yang telah diterapkan.",
+    ""
+  ],
+  [
+    "Excel Administrative Projects",
+    "Proyek Administrasi Excel",
+    "Practical Training",
+    "Pelatihan Praktik",
+    "Spreadsheet exercises for administration, formulas and reporting.",
+    "Latihan spreadsheet untuk administrasi, rumus, dan pelaporan.",
+    ""
+  ]
+];
+
+const CREDS = [
+  [
+    "Digital Marketing — Certificate of Competence",
+    "Digital Marketing — Sertifikat Kompetensi",
+    "LSP DITEKINDO · BNSP",
+    "March 2025",""
+  ],
+  [
+    "Digital Marketing Training",
+    "Pelatihan Digital Marketing",
+    "Sinergi Solusi Academy · 32 hours",
+    "March 2025",""
+  ],
+  [
+    "English Proficiency Test (EPrT)",
+    "Tes Kemampuan Bahasa Inggris (EPrT)",
+    "Telkom University · Score 450",
+    "May 2026",""
+  ],
+  [
+    "Excel Fast Track Batch 12",
+    "Excel Fast Track Batch 12",
+    "Talentiv Academy · 16 hours",
+    "October 2026",""
+  ],
+  [
+    "Microsoft Excel for Office Administration",
+    "Microsoft Excel untuk Administrasi Perkantoran",
+    "YEC · 9 hours",
+    "November 2026",""
+  ]
+];
+
+const REFS = [
+  [
+    "IEEE Xplore — Published Research",
+    "IEEE Xplore — Publikasi",
+    "Research Publication",
+    "Publikasi Penelitian",
+    IEEE
+  ],
+  [
+    "Blue Eksplora 2024 — Event Post 1",
+    "Blue Eksplora 2024 — Postingan 1",
+    "Event Documentation",
+    "Dokumentasi Kegiatan",
+    "https://www.instagram.com/p/C9Si6Mqyhal/"
+  ],
+  [
+    "Blue Eksplora 2024 — Event Post 2",
+    "Blue Eksplora 2024 — Postingan 2",
+    "Event Documentation",
+    "Dokumentasi Kegiatan",
+    "https://www.instagram.com/p/DDtJAvGy4mN/"
+  ],
+  [
+    "Telkom University Flood Relief",
+    "Relawan Pascabanjir Telkom University",
+    "Community Documentation",
+    "Dokumentasi Sosial",
+    "https://www.instagram.com/reel/DHSosGINQE4/"
+  ],
+  [
+    "ResearchGate Profile",
+    "Profil ResearchGate",
+    "Academic Profile",
+    "Profil Akademik",
+    "https://www.researchgate.net/profile/Muhammad-Nasaruddin-4?ev=hdr_xprf"
+  ]
+];
+
+const ROLE_LINKS = {
+  dbe:[REFS[0]],
+  blue:[REFS[1],REFS[2]],
+  cleanup:[REFS[3]]
+};
+
+/*
+  Evidence lokal hanya boleh menggunakan salinan
+  foto dan dokumen yang aman untuk publik.
+
+  Contoh konfigurasi setelah path sudah diverifikasi:
+
+  const PUBLIC_EVIDENCE = {
+    matcha: [
+      {
+        title:"MATCHA Documentation",
+        path:"Pengalaman Organisasi/NAMA FOLDER/NAMA FOTO.jpeg"
+      }
+    ]
+  };
+
+  Jangan langsung mempublikasikan dokumen internal,
+  data mahasiswa, dokumen perpajakan, atau transkrip asli.
+*/
+
+const PUBLIC_EVIDENCE = {};
+
+/* ==========================================
+   DATA STORIES
+========================================== */
+
+const STORY_TABS = [
+  [
+    "bigdata","Big Data","Big Data",
+    "Class distribution","Distribusi kelas"
+  ],
+  [
+    "matcha","MATCHA","MATCHA",
+    "Financial records","Catatan keuangan"
+  ],
+  [
+    "kbms","KBMS","KBMS",
+    "Leadership","Kepemimpinan"
+  ],
+  [
+    "metkuan","Quantitative Methods","Metode Kuantitatif",
+    "Practicum topics","Materi praktikum"
+  ],
+  [
+    "scbd","SCBD","SCBD",
+    "Team and outreach","Tim dan sosialisasi"
+  ],
+  [
+    "career","Career Timeline","Linimasa Karier",
+    "Selected milestones","Tahapan terpilih"
+  ],
+  [
+    "operations","Operations","Operasional",
+    "Record types","Jenis data"
+  ]
+];
+
+const STORY_DATA = {
+  bigdata:[
+    [
+      "Big Data & Analytics",
+      "Big Data & Analisis Data"
+    ],
+    [
+      "Practicum support across two classes.",
+      "Pendampingan praktikum di dua kelas."
+    ],
+    [
+      ["82","Students","Mahasiswa"],
+      ["2","Classes","Kelas"],
+      ["11","Modules","Modul"]
+    ],
+    [
+      "40 MCS-02 students and 42 SSBD-01 students. These counts describe class coverage, not learning outcomes.",
+      "40 mahasiswa MCS-02 dan 42 mahasiswa SSBD-01. Angka ini menunjukkan cakupan kelas, bukan hasil belajar."
+    ],
+    "bigdata"
+  ],
+
+  matcha:[
+    [
+      "MATCHA Fundraising Records",
+      "Catatan Dana Usaha MATCHA"
+    ],
+    [
+      "Financial records across six committee reporting sheets.",
+      "Catatan keuangan dari enam lembar pelaporan panitia."
+    ],
+    [
+      ["IDR 17.47M","Inflows","Pemasukan"],
+      ["IDR 5.82M","Expenses","Pengeluaran"],
+      ["6","Reporting sheets","Lembar laporan"]
+    ],
+    [
+      "Committee records, not audited financial outcomes. The difference is not reported as verified net profit.",
+      "Catatan panitia, bukan hasil audit. Selisih angka tidak dinyatakan sebagai laba bersih terverifikasi."
+    ],
+    "matcha"
+  ],
+
+  kbms:[
+    [
+      "KBMS Coordination & Recognition",
+      "Koordinasi & Penghargaan KBMS"
+    ],
+    [
+      "Different roles and indicators are shown separately.",
+      "Peran dan indikator berbeda disajikan secara terpisah."
+    ],
+    [
+      ["238","Cohort records","Data angkatan"],
+      ["34","Activities","Kegiatan"],
+      ["7","Faculty reps","Perwakilan fakultas"]
+    ],
+    [
+      "KBMS rankings reflect collective performance, not individual awards. Cohort records and 34 activities refer to different roles.",
+      "Peringkat KBMS merupakan capaian kolektif, bukan penghargaan individu. Data angkatan dan 34 kegiatan berasal dari peran berbeda."
+    ],
+    "kbmsvice"
+  ],
+
+  metkuan:[
+    [
+      "Quantitative Methods",
+      "Metode Kuantitatif"
+    ],
+    [
+      "Practicum support for business decision methods.",
+      "Pendampingan praktikum pengambilan keputusan bisnis."
+    ],
+    [
+      ["39","Enrolled","Terdaftar"],
+      ["4","Topics","Topik"],
+      ["2","Sessions","Pertemuan"]
+    ],
+    [
+      "39 enrolled students does not mean 39 attended every session.",
+      "39 mahasiswa terdaftar tidak berarti seluruhnya hadir pada setiap pertemuan."
+    ],
+    "metkuan"
+  ],
+
+  scbd:[
+    [
+      "SCBD Internal Division",
+      "Divisi Internal SCBD"
+    ],
+    [
+      "Team management and laboratory outreach.",
+      "Koordinasi tim dan sosialisasi laboratorium."
+    ],
+    [
+      ["5","Team members","Anggota tim"],
+      ["11","Classes reached","Kelas dijangkau"],
+      ["2025–26","Period","Periode"]
+    ],
+    [
+      "Five is the division team size; 11 is outreach coverage, not recruitment conversion.",
+      "Lima adalah jumlah anggota divisi; sebelas adalah cakupan sosialisasi, bukan hasil rekrutmen."
+    ],
+    "scbd"
+  ],
+
+  career:[
+    [
+      "Selected Professional Timeline",
+      "Linimasa Profesional Terpilih"
+    ],
+    [
+      "Overlapping activities and milestones.",
+      "Kegiatan dan tahapan yang dapat beririsan."
+    ],
+    [
+      ["2021","First placement","Praktik awal"],
+      ["2026","Graduation","Kelulusan"],
+      ["IEEE","Publication","Publikasi"]
+    ],
+    [
+      "Not a representation of continuous full-time employment.",
+      "Tidak menunjukkan pekerjaan penuh waktu yang berlangsung tanpa jeda."
+    ],
+    "dbe"
+  ],
+
+  operations:[
+    [
+      "Administrative Work",
+      "Pekerjaan Administrasi"
+    ],
+    [
+      "Different records across separate settings.",
+      "Berbagai jenis catatan pada konteks berbeda."
+    ],
+    [
+      ["50+","Tax documents","Dokumen pajak"],
+      ["300+","Partner records","Data mitra"],
+      ["2","Placements","Pengalaman"]
+    ],
+    [
+      "Different record types should not be added into one productivity metric.",
+      "Jenis catatan yang berbeda tidak boleh dijumlahkan menjadi satu ukuran produktivitas."
+    ],
+    "djp"
+  ]
+};
+
+/* ==========================================
+   CATEGORY TRANSLATION
+========================================== */
+
+const CATEGORY_ID = {
+  "All":"Semua",
+  "Professional":"Profesional",
+  "Research":"Penelitian",
+  "Leadership":"Kepemimpinan",
+  "Events":"Kepanitiaan",
+  "Community":"Sosial",
+  "Featured":"Unggulan",
+  "Microsoft Office":"Microsoft Office",
+  "Google Workspace":"Google Workspace",
+  "Analytics":"Analitik",
+  "Design":"Desain",
+  "Digital Marketing":"Pemasaran Digital",
+  "Research Tools":"Perangkat Riset",
+  "Streaming":"Streaming"
+};
+
+const category = c => tr(c,CATEGORY_ID[c]);
+
+/* ==========================================
+   MODALS AND NOTIFICATIONS
+========================================== */
+
+function toast(text) {
+  const element = $("#toast");
+  element.textContent = text;
+  element.classList.add("visible");
+
+  clearTimeout(window._toastTimer);
+
+  window._toastTimer = setTimeout(() => {
+    element.classList.remove("visible");
+  },2500);
+}
+
+function modal(label,title,html) {
+  $("#dialogLabel").textContent = label;
+  $("#dialogTitle").textContent = title;
+  $("#dialogBody").innerHTML = html;
+
+  if(!$("#dialog").open) {
+    $("#dialog").showModal();
+  }
+}
+
+function close() {
+  if($("#dialog").open) {
+    $("#dialog").close();
+  }
+}
+
+/* ==========================================
+   RENDER TOOLS
+========================================== */
+
+function renderTools() {
+  $("#toolFilters").innerHTML = TOOL_GROUPS.map(c => `
+    <button
+      type="button"
+      class="filter ${toolFilter===c?"active":""}"
+      data-tool-filter="${safe(c)}"
+      aria-pressed="${toolFilter===c}">
+      ${safe(category(c))}
+    </button>
+  `).join("");
+
+  const items = TOOLS
+    .map((t,i) => ({t,i}))
+    .filter(({t}) =>
+      toolFilter==="All" ||
+      (toolFilter==="Featured" && t[3]) ||
+      toolFilter===t[1]
+    );
+
+  $("#toolCount").textContent = tr(
+    `${items.length} tools displayed · Select a card for context`,
+    `${items.length} perangkat ditampilkan · Pilih kartu untuk detail`
+  );
+
+  $("#toolsGrid").innerHTML = items.map(({t,i}) => {
+    const initials = t[0]
+      .replace(/[^A-Za-z0-9]/g,"")
+      .slice(0,3)
+      .toUpperCase();
+
+    const image = t[2] ? `
+      <img
+        src="https://cdn.simpleicons.org/${encodeURIComponent(t[2])}"
+        alt="${safe(t[0])} logo"
+        loading="lazy">
+    ` : "";
+
+    return `
+      <button class="tool" data-tool="${i}" type="button">
+        <span class="arrow">↗</span>
+
+        <span class="tool-icon">
+          <b>${initials}</b>
+          ${image}
+        </span>
+
+        <h3>${safe(t[0])}</h3>
+        <small>${safe(category(t[1]))}</small>
+        <p>${safe(tr(t[4],t[5]))}</p>
+      </button>
+    `;
+  }).join("");
+
+  $$(".tool-icon img").forEach(image => {
+    image.addEventListener("error",() => {
+      image.remove();
+    },{once:true});
+  });
+
+  if(
+    matchMedia("(hover:hover) and (pointer:fine)").matches &&
+    !matchMedia("(prefers-reduced-motion:reduce)").matches
+  ) {
+    $$(".tool").forEach(card => {
+      card.addEventListener("pointermove",event => {
+        const r = card.getBoundingClientRect();
+        const x = (event.clientX-r.left)/r.width-.5;
+        const y = (event.clientY-r.top)/r.height-.5;
+
+        card.style.setProperty("--rx",(-y*8)+"deg");
+        card.style.setProperty("--ry",(x*8)+"deg");
+      },{passive:true});
+
+      card.addEventListener("pointerleave",() => {
+        card.style.setProperty("--rx","0deg");
+        card.style.setProperty("--ry","0deg");
+      });
+    });
+  }
+}
+
+function toolDetails(i) {
+  const t = TOOLS[i];
+  if(!t) return;
+
+  const related = t[8] ? `
+    <button
+      class="btn primary"
+      data-role="${t[8]}"
+      type="button">
+      ${tr("Related Experience","Pengalaman Terkait")} ↗
+    </button>
+  ` : "";
+
+  modal(
+    category(t[1]),
+    t[0],
+    `
+      <p>${safe(tr(t[4],t[5]))}</p>
+
+      <p>
+        <b>${tr("Usage context","Konteks penggunaan")}:</b>
+        ${safe(tr(t[6],t[7]))}
+      </p>
+
+      <p>${tr(
+        "Tool usage does not imply certification or measured proficiency.",
+        "Penggunaan perangkat tidak berarti sertifikasi atau tingkat kemahiran terukur."
+      )}</p>
+
+      ${related}
+    `
+  );
+}
+
+/* ==========================================
+   RENDER EXPERIENCE
+========================================== */
+
+const FEATURED = [
+  "djp",
+  "dbe",
+  "bigdata",
+  "scbd",
+  "kbmsvice",
+  "carikosku",
+  "metkuan",
+  "kbmscohort",
+  "matcha"
+];
+
+function renderRoles() {
+  const cats = [
+    "All",
+    "Professional",
+    "Research",
+    "Leadership",
+    "Events",
+    "Community"
+  ];
+
+  $("#expFilters").innerHTML = cats.map(c => `
+    <button
+      type="button"
+      class="filter ${expFilter===c?"active":""}"
+      data-exp-filter="${c}"
+      aria-pressed="${expFilter===c}">
+      ${safe(category(c))}
+    </button>
+  `).join("");
+
+  const q = $("#expSearch").value.toLowerCase().trim();
+  const sort = $("#expSort").value;
+
+  const items = ROLES.filter(r => {
+    const matchesCategory =
+      expFilter==="All" || r[1]===expFilter;
+
+    const searchable = [
+      r[4],r[5],r[6],r[7],r[8],r[11]
+    ].join(" ").toLowerCase();
+
+    return matchesCategory && searchable.includes(q);
+  });
+
+  items.sort((a,b) => {
+    if(sort==="oldest") {
+      return a[2].localeCompare(b[2]);
+    }
+
+    if(sort==="newest") {
+      return b[2].localeCompare(a[2]);
+    }
+
+    const ai = FEATURED.indexOf(a[0]);
+    const bi = FEATURED.indexOf(b[0]);
+
+    const ap = ai<0 ? 999 : ai;
+    const bp = bi<0 ? 999 : bi;
+
+    return ap-bp || b[2].localeCompare(a[2]);
+  });
+
+  $("#expCount").textContent = tr(
+    `Showing ${items.length} of ${ROLES.length} experiences`,
+    `Menampilkan ${items.length} dari ${ROLES.length} pengalaman`
+  );
+
+  $("#expGrid").innerHTML = items.map(r => `
+    <button
+      class="exp-card"
+      type="button"
+      data-role="${r[0]}">
+
+      <div class="exp-top">
+        <span>${safe(category(r[1]))}</span>
+        <span>${safe(r[3])}</span>
+      </div>
+
+      <h3>${safe(tr(r[4],r[5]))}</h3>
+      <div class="exp-org">${safe(r[6])}</div>
+      <p>${safe(tr(r[7],r[8]))}</p>
+
+      <div class="exp-end">
+        <span>${tr("View contribution","Lihat kontribusi")}</span>
+        <b>${tr("Explore","Detail")} ↗</b>
+      </div>
+    </button>
+  `).join("") || `
+    <p>${tr(
+      "No matching experience.",
+      "Tidak ada pengalaman yang sesuai."
+    )}</p>
+  `;
+}
+
+function roleDetails(id) {
+  const r = ROLES.find(x => x[0]===id);
+  if(!r) return;
+
+  const details = tr(r[9],r[10])
+    .split("|")
+    .map(x => `<li>${safe(x)}</li>`)
+    .join("");
+
+  const links = ROLE_LINKS[id] || [];
+  const evidence = PUBLIC_EVIDENCE[id] || [];
+
+  let html = `
+    <p>
+      <b>${safe(r[6])}</b> · ${safe(r[3])}
+    </p>
+
+    <ul>${details}</ul>
+
+    <p>
+      <b>${tr("Relevant skills","Keterampilan terkait")}:</b>
+      ${safe(r[11])}
+    </p>
+  `;
+
+  if(links.length || evidence.length) {
+    html += `
+      <div class="modal-links">
+        ${links.map(x => `
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="${safe(x[4])}">
+            ${safe(tr(x[0],x[1]))} ↗
+          </a>
+        `).join("")}
+
+        ${evidence.filter(x => x.path).map(x => `
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="${safe(encodeURI(x.path))}">
+            ${safe(x.title)} ↗
+          </a>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  html += `
+    <div class="modal-links">
+      <a
+        href="${LINKEDIN}"
+        target="_blank"
+        rel="noopener noreferrer">
+        ${tr("Open LinkedIn Profile","Buka Profil LinkedIn")} ↗
+      </a>
+    </div>
+  `;
+
+  modal(
+    category(r[1]),
+    tr(r[4],r[5]),
+    html
+  );
+}
+
+/* ==========================================
+   RENDER DATA STORIES
+========================================== */
+
+function renderStories() {
+  $("#storyMenu").innerHTML = STORY_TABS.map(x => `
+    <button
+      class="story-tab ${story===x[0]?"active":""}"
+      type="button"
+      data-story="${x[0]}"
+      aria-pressed="${story===x[0]}">
+
+      <b>${safe(tr(x[1],x[2]))}</b>
+      <small>${safe(tr(x[3],x[4]))}</small>
+    </button>
+  `).join("");
+
+  const d = STORY_DATA[story];
+  let visual = "";
+
+  if(story==="bigdata") {
+    const percentage = 40/82*100;
+
+    const buttons = `
+      <div class="filters">
+        <button
+          class="filter ${chart==="donut"?"active":""}"
+          type="button"
+          data-chart="donut">
+          ${tr("Donut chart","Diagram donat")}
+        </button>
+
+        <button
+          class="filter ${chart==="dots"?"active":""}"
+          type="button"
+          data-chart="dots">
+          ${tr("Dot matrix","Matriks titik")}
+        </button>
+      </div>
+    `;
+
+    if(chart==="donut") {
+      visual = buttons + `
+        <div class="donut-wrap">
+          <div
+            class="donut"
+            role="img"
+            aria-label="40 MCS-02 and 42 SSBD-01"
+            style="background:conic-gradient(
+              #2DD4BF 0 ${percentage}%,
+              #23575D ${percentage}% 100%
+            )">
+
+            <div class="donut-value">
+              82
+              <small>${tr("Students","Mahasiswa")}</small>
+            </div>
+          </div>
+
+          <div class="legend">
+            <p>
+              <i style="background:#2DD4BF"></i>
+              MCS-02 · 40
+            </p>
+            <p>
+              <i style="background:#23575D"></i>
+              SSBD-01 · 42
+            </p>
+          </div>
+        </div>
+      `;
+    } else {
+      const dots = Array.from({length:82},(_,i) => `
+        <span
+          title="${i<40?"MCS-02":"SSBD-01"}"
+          style="background:${i<40?"#2DD4BF":"#23575D"}">
+        </span>
+      `).join("");
+
+      visual = buttons + `
+        <div
+          class="matrix"
+          role="img"
+          aria-label="40 MCS-02 and 42 SSBD-01">
+          ${dots}
+        </div>
+      `;
+    }
+
+  } else if(story==="matcha") {
+    const values = [
+      ["Inflows","Pemasukan",17467000,"IDR 17.47M"],
+      ["Expenses","Pengeluaran",5816260,"IDR 5.82M"]
+    ];
+
+    visual = `
+      <div class="bars">
+        ${values.map(x => `
+          <div class="bar">
+            <span>${tr(x[0],x[1])}</span>
+
+            <div class="track">
+              <div
+                class="fill"
+                style="width:${x[2]/17467000*100}%">
+              </div>
+            </div>
+
+            <strong>${x[3]}</strong>
+          </div>
+        `).join("")}
+      </div>
+    `;
+
+  } else if(story==="career") {
+    const events = [
+      [
+        "2021",
+        "Telkom KTI industry practice",
+        "Praktik kerja Telkom KTI"
+      ],
+      [
+        "2022",
+        "Started undergraduate studies",
+        "Memulai kuliah S1"
+      ],
+      [
+        "2023",
+        "CariKosKu and organizations",
+        "CariKosKu dan organisasi"
+      ],
+      [
+        "2024",
+        "KPM, KBMS and labs",
+        "KPM, KBMS, dan laboratorium"
+      ],
+      [
+        "2025",
+        "DJP, DBE, SCBD",
+        "DJP, DBE, SCBD"
+      ],
+      [
+        "2026",
+        "Graduation and IEEE publication",
+        "Lulus dan publikasi IEEE"
+      ]
+    ];
+
+    visual = `
+      <div class="timeline">
+        ${events.map(x => `
+          <div>
+            <b>${x[0]}</b>
+            ${safe(tr(x[1],x[2]))}
+          </div>
+        `).join("")}
+      </div>
+    `;
+
+  } else {
+    const lines = {
+      kbms:[
+        [
+          "238 cohort records",
+          "238 data angkatan"
+        ],
+        [
+          "Seven faculty representatives",
+          "Tujuh perwakilan fakultas"
+        ],
+        [
+          "34 organizational activities",
+          "34 kegiatan organisasi"
+        ],
+        [
+          "Collective UKM rankings: 8/57 and 2/19",
+          "Peringkat kolektif UKM: 8/57 dan 2/19"
+        ]
+      ],
+
+      metkuan:[
+        ["Linear Programming","Program Linear"],
+        ["Transportation","Transportasi"],
+        ["Decision Trees","Pohon Keputusan"],
+        ["AHP","AHP"]
+      ],
+
+      scbd:[
+        ["Five-member team","Tim lima anggota"],
+        ["Recruitment support","Dukungan rekrutmen"],
+        ["Eleven outreach classes","Sebelas kelas sosialisasi"],
+        ["Internal coordination","Koordinasi internal"]
+      ],
+
+      operations:[
+        [
+          "Tax document administration",
+          "Administrasi dokumen pajak"
+        ],
+        [
+          "Coretax, LPAD and Excel",
+          "Coretax, LPAD dan Excel"
+        ],
+        [
+          "Accommodation partner records",
+          "Data mitra akomodasi"
+        ],
+        [
+          "Property surveys and communication",
+          "Survei properti dan komunikasi"
+        ]
+      ]
+    };
+
+    visual = `
+      <div class="flow">
+        ${lines[story].map((x,i) => `
+          <div>
+            <b>${String(i+1).padStart(2,"0")}</b>
+            ${safe(tr(...x))}
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  const metrics = d[2].map(x => `
+    <div class="kpi">
+      <b>${safe(x[0])}</b>
+      <small>${safe(tr(x[1],x[2]))}</small>
+    </div>
+  `).join("");
+
+  $("#storyView").innerHTML = `
+    <span class="eyebrow">
+      ${tr("Evidence-based overview","Ringkasan berbasis bukti")}
+    </span>
+
+    <h3>${safe(tr(...d[0]))}</h3>
+    <p>${safe(tr(...d[1]))}</p>
+
+    <div class="kpis">${metrics}</div>
+
+    ${visual}
+
+    <p class="note">${safe(tr(...d[3]))}</p>
+
+    <button
+      class="btn"
+      type="button"
+      data-role="${d[4]}">
+      ${tr("Related Experience","Pengalaman Terkait")} ↗
+    </button>
+  `;
+}
+
+/* ==========================================
+   RENDER PROJECTS, CERTIFICATES, REFERENCES
+========================================== */
+
+function renderOther() {
+  $("#projectGrid").innerHTML = PROJECTS.map(x => `
+    <article class="project">
+      <span class="eyebrow">${safe(tr(x[2],x[3]))}</span>
+      <h3>${safe(tr(x[0],x[1]))}</h3>
+      <p>${safe(tr(x[4],x[5]))}</p>
+
+      ${x[6] ? `
+        <a
+          class="btn"
+          href="${x[6]}"
+          target="_blank"
+          rel="noopener noreferrer">
+          ${tr("View publication","Lihat publikasi")} ↗
+        </a>
+      ` : ""}
+    </article>
+  `).join("");
+
+  $("#credGrid").innerHTML = CREDS.map(x => `
+    <article class="credential">
+      <span class="eyebrow">${safe(x[3])}</span>
+      <h3>${safe(tr(x[0],x[1]))}</h3>
+      <p>${safe(x[2])}</p>
+    </article>
+  `).join("");
+
+  $("#refGrid").innerHTML = REFS.map(x => `
+    <a
+      class="ref"
+      href="${safe(x[4])}"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <small>${safe(tr(x[2],x[3]))}</small>
+      <strong>${safe(tr(x[0],x[1]))}</strong>
+      <span>
+        ${tr("Open reference","Buka referensi")} ↗
+      </span>
+    </a>
+  `).join("");
+
+  $("#year").textContent = new Date().getFullYear();
+}
+
+/* ==========================================
+   RENDER ALL
+========================================== */
+
+function renderAll() {
+  localize();
+  renderAbout();
+  renderStories();
+  renderTools();
+  renderRoles();
+  renderOther();
+}
+
+/* ==========================================
+   INTRODUCTION SLIDER
+========================================== */
+
+function switchSlide(next) {
+  slide = (next+2)%2;
+
+  $$(".intro-slide").forEach(element => {
+    const active = Number(element.dataset.slide)===slide;
+
+    element.hidden = !active;
+    element.classList.toggle("active",active);
+  });
+
+  $$("[data-slidebtn]").forEach(button => {
+    const active = Number(button.dataset.slidebtn)===slide;
+
+    button.classList.toggle("active",active);
+    button.setAttribute("aria-pressed",String(active));
+  });
+}
+
+/* ==========================================
+   ANIMATED NETWORK BACKGROUND
+========================================== */
+
+function setupNetwork() {
+  const canvas = $("#network");
+  const context = canvas.getContext("2d");
+
+  if(!context) return;
+
+  let width=0;
+  let height=0;
+  let dpr=1;
+  let nodes=[];
+  let mouseX=-2000;
+  let mouseY=-2000;
+  let last=0;
+
+  const reduced = matchMedia(
+    "(prefers-reduced-motion:reduce)"
+  );
+
+  function resize() {
+    width = innerWidth;
+    height = innerHeight;
+    dpr = Math.min(devicePixelRatio || 1,2);
+
+    canvas.width = Math.round(width*dpr);
+    canvas.height = Math.round(height*dpr);
+
+    context.setTransform(dpr,0,0,dpr,0,0);
+
+    const count = Math.max(
+      28,
+      Math.min(75,Math.floor(width*height/16500))
+    );
+
+    nodes = Array.from({length:count},() => ({
+      x:Math.random()*width,
+      y:Math.random()*height,
+      vx:(Math.random()-.5)*1,
+      vy:(Math.random()-.5)*1
+    }));
+  }
+
+  function draw(move) {
+    context.clearRect(0,0,width,height);
+
+    const radius = width<650 ? 130 : 170;
+
+    for(let i=0;i<nodes.length;i++) {
+      const a = nodes[i];
+
+      if(move) {
+        a.x += a.vx;
+        a.y += a.vy;
+
+        if(a.x<0 || a.x>width) a.vx *= -1;
+        if(a.y<0 || a.y>height) a.vy *= -1;
+      }
+
+      for(let j=i+1;j<nodes.length;j++) {
+        const b = nodes[j];
+
+        const distance = Math.hypot(
+          a.x-b.x,
+          a.y-b.y
+        );
+
+        if(distance<radius) {
+          const alpha = .15*(1-distance/radius);
+
+          context.strokeStyle =
+            `rgba(45,212,191,${alpha})`;
+
+          context.beginPath();
+          context.moveTo(a.x,a.y);
+          context.lineTo(b.x,b.y);
+          context.stroke();
+        }
+      }
+
+      const distance = Math.hypot(
+        a.x-mouseX,
+        a.y-mouseY
+      );
+
+      if(distance<210) {
+        context.strokeStyle =
+          `rgba(45,212,191,${.48*(1-distance/210)})`;
+
+        context.beginPath();
+        context.moveTo(a.x,a.y);
+        context.lineTo(mouseX,mouseY);
+        context.stroke();
+      }
+
+      context.fillStyle = "rgba(45,212,191,.55)";
+      context.beginPath();
+      context.arc(a.x,a.y,1.4,0,Math.PI*2);
+      context.fill();
+    }
+
+    if(mouseX>=0 && mouseX<=width) {
+      context.strokeStyle = "rgba(45,212,191,.54)";
+      context.beginPath();
+      context.arc(mouseX,mouseY,16,0,Math.PI*2);
+      context.stroke();
+    }
+  }
+
+  function loop(timestamp) {
+    requestAnimationFrame(loop);
+
+    if(document.hidden || timestamp-last<32) return;
+
+    last=timestamp;
+    draw(!reduced.matches);
+  }
+
+  window.addEventListener("pointermove",event => {
+    if(event.pointerType!=="touch") {
+      mouseX=event.clientX;
+      mouseY=event.clientY;
+    }
+  },{passive:true});
+
+  document.addEventListener("pointerleave",() => {
+    mouseX=-2000;
+    mouseY=-2000;
+  });
+
+  let resizeTimer;
+
+  window.addEventListener("resize",() => {
+    clearTimeout(resizeTimer);
+    resizeTimer=setTimeout(resize,150);
+  });
+
+  resize();
+  requestAnimationFrame(loop);
+}
+
+/* ==========================================
+   INITIALIZATION
+========================================== */
+
+function setup() {
+  renderAll();
+
+  const photo = $("#photo");
+
+  function displayPhoto() {
+    photo.hidden=false;
+    $("#monogram").hidden=true;
+  }
+
+  function failPhoto() {
+    photo.hidden=true;
+    $("#monogram").hidden=false;
+  }
+
+  photo.addEventListener("load",displayPhoto);
+  photo.addEventListener("error",failPhoto);
+
+  if(photo.complete) {
+    if(photo.naturalWidth) displayPhoto();
+    else failPhoto();
+  }
+
+  const art=$("#heroArt");
+  const portrait=$("#portrait");
+
+  if(
+    matchMedia("(hover:hover) and (pointer:fine)").matches &&
+    !matchMedia("(prefers-reduced-motion:reduce)").matches
+  ) {
+    art.addEventListener("pointermove",event => {
+      const rect=art.getBoundingClientRect();
+      const x=(event.clientX-rect.left)/rect.width-.5;
+      const y=(event.clientY-rect.top)/rect.height-.5;
+
+      portrait.style.transform =
+        `rotateY(${x*7}deg) rotateX(${-y*7}deg)`;
+    },{passive:true});
+
+    art.addEventListener("pointerleave",() => {
+      portrait.style.transform="";
+    });
+  }
+
+  const intro=$("#intro");
+  let pause=false;
+
+  intro.addEventListener("mouseenter",() => {
+    pause=true;
+  });
+
+  intro.addEventListener("mouseleave",() => {
+    pause=false;
+  });
+
+  intro.addEventListener("focusin",() => {
+    pause=true;
+  });
+
+  intro.addEventListener("focusout",event => {
+    if(!intro.contains(event.relatedTarget)) {
+      pause=false;
+    }
+  });
+
+  if(!matchMedia("(prefers-reduced-motion:reduce)").matches) {
+    setInterval(() => {
+      if(!pause && !document.hidden) {
+        switchSlide(slide+1);
+      }
+    },4600);
+  }
+
+  window.addEventListener("scroll",() => {
+    const max =
+      document.documentElement.scrollHeight-innerHeight;
+
+    $("#progress").style.width =
+      (max>0?scrollY/max*100:0)+"%";
+
+    $("#back").classList.toggle("visible",scrollY>500);
+  },{passive:true});
+
+  setupNetwork();
+}
+
+/* ==========================================
+   NAVIGATION AND CONTROLS
+========================================== */
+
+$("#menu").addEventListener("click",() => {
+  const open=$("#navLinks").classList.toggle("open");
+  $("#menu").setAttribute("aria-expanded",String(open));
+});
+
+$$(".nav-links a").forEach(link => {
+  link.addEventListener("click",() => {
+    $("#navLinks").classList.remove("open");
+    $("#menu").setAttribute("aria-expanded","false");
+  });
+});
+
+$("#close").addEventListener("click",close);
+
+$("#dialog").addEventListener("click",event => {
+  if(event.target===$("#dialog")) close();
+});
+
+$("#expSearch").addEventListener("input",renderRoles);
+$("#expSort").addEventListener("change",renderRoles);
+
+$("#introNext").addEventListener("click",() => {
+  switchSlide(slide+1);
+});
+
+document.addEventListener("click",event => {
+  const target=event.target.closest("button");
+  if(!target) return;
+
+  const data=target.dataset;
+
+  if(data.lang) {
+    lang=data.lang;
+    renderAll();
+  }
+
+  if(data.slidebtn!==undefined) {
+    switchSlide(Number(data.slidebtn));
+  }
+
+  if(data.about) {
+    about=data.about;
+    renderAbout();
+  }
+
+  if(data.toolFilter) {
+    toolFilter=data.toolFilter;
+    renderTools();
+  }
+
+  if(data.tool!==undefined) {
+    toolDetails(Number(data.tool));
+  }
+
+  if(data.story) {
+    story=data.story;
+    renderStories();
+  }
+
+  if(data.chart) {
+    chart=data.chart;
+    renderStories();
+  }
+
+  if(data.expFilter) {
+    expFilter=data.expFilter;
+    renderRoles();
+  }
+
+  if(data.role) {
+    close();
+    roleDetails(data.role);
+  }
+});
+
+/* Academic credential modal configured in integrated script. */
+
+/* ==========================================
+   COPY EMAIL AND SHARE
+========================================== */
+
+$("#copy").addEventListener("click",async () => {
+  try {
+    await navigator.clipboard.writeText(EMAIL);
+
+    toast(tr(
+      "Email copied.",
+      "Email disalin."
+    ));
+  } catch {
+    toast(EMAIL);
+  }
+});
+
+$("#share").addEventListener("click",async () => {
+  if(
+    location.protocol==="file:" ||
+    ["localhost","127.0.0.1"].includes(location.hostname)
+  ) {
+    toast(tr(
+      "Publish first to share a public URL.",
+      "Publikasikan dulu agar URL dapat dibagikan."
+    ));
+    return;
+  }
+
+  try {
+    if(navigator.share) {
+      await navigator.share({
+        title:document.title,
+        url:location.href
+      });
+    } else {
+      await navigator.clipboard.writeText(location.href);
+      toast(tr("Link copied.","Tautan disalin."));
+    }
+  } catch(error) {
+    if(error.name!=="AbortError") {
+      toast(tr(
+        "Unable to share.",
+        "Gagal membagikan."
+      ));
+    }
+  }
+});
+
+$("#back").addEventListener("click",() => {
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+});
+
+/* Ambient soundtrack configured in integrated site script. */
+
+/* ==========================================
+   START WEBSITE
+========================================== */
+
+if(document.readyState==="loading") {
+  document.addEventListener(
+    "DOMContentLoaded",
+    setup,
+    {once:true}
+  );
+} else {
+  setup();
+}
+
+</script>
+<audio id="bgMusic" loop="" preload="none" src="assets/upbeat-original.wav"></audio><script>
+"use strict";
+const UPDATED_GALLERY = [{"id": "bigdata", "cat": "Laboratory", "title": "Big Data Lab · MCS-02", "descEN": "Practical session with a supported class.", "descID": "Sesi praktikum bersama salah satu kelas.", "role": "bigdata", "src": "assets/bigdata.webp"}, {"id": "bigdata2", "cat": "Laboratory", "title": "Big Data Lab · SSBD-01", "descEN": "Second class activity in the 2025–26 laboratory period.", "descID": "Dokumentasi kelas kedua pada periode 2025–26.", "role": "bigdata", "src": "assets/bigdata2.webp"}, {"id": "metkuan", "cat": "Laboratory", "title": "Quantitative Methods Laboratory", "descEN": "Classroom documentation from quantitative methods activities.", "descID": "Dokumentasi kegiatan laboratorium metode kuantitatif.", "role": "metkuan", "src": "assets/metkuan.webp"}, {"id": "djp", "cat": "Professional", "title": "West Jakarta Tax Office Internship", "descEN": "Professional internship documentation; no taxpayer records shown.", "descID": "Dokumentasi magang profesional tanpa menampilkan data wajib pajak.", "role": "djp", "src": "assets/djp.webp"}, {"id": "cari", "cat": "Professional", "title": "CariKosKu · Accommodation Team", "descEN": "Field and accommodation-data work documentation.", "descID": "Dokumentasi kegiatan lapangan dan pengelolaan data akomodasi.", "role": "carikosku", "src": "assets/cari.webp"}, {"id": "kti", "cat": "Professional", "title": "Telkom KTI · Industry Practice", "descEN": "Vocational industry practice field documentation.", "descID": "Dokumentasi praktik kerja industri.", "role": "telkomkti", "src": "assets/kti.webp"}, {"id": "cohort", "cat": "Organization", "title": "KBMS Sulawesi 2022 Cohort", "descEN": "Cohort gathering; individual membership datasets remain private.", "descID": "Kegiatan angkatan; basis data anggota tetap privat.", "role": "kbmscohort", "src": "assets/cohort.webp"}, {"id": "kbmslead", "cat": "Organization", "title": "KBMS Internal Leadership", "descEN": "Selected leadership-period activity documentation.", "descID": "Dokumentasi kegiatan selama periode kepengurusan.", "role": "kbmsvice", "src": "assets/kbmslead.webp"}, {"id": "rtc", "cat": "Organization", "title": "Roadshow to Celebes", "descEN": "School outreach program documentation.", "descID": "Dokumentasi sosialisasi sekolah.", "role": "rtc", "src": "assets/rtc.webp"}, {"id": "scbd", "cat": "Laboratory", "title": "SCBD Laboratory Community", "descEN": "Laboratory community and organizational activities.", "descID": "Kegiatan komunitas dan organisasi laboratorium.", "role": "scbd", "src": "assets/scbd.webp"}, {"id": "scbdteam", "cat": "Laboratory", "title": "SCBD Internal Division", "descEN": "Internal division activity documentation.", "descID": "Dokumentasi kegiatan divisi internal.", "role": "scbd", "src": "assets/scbdteam.webp"}, {"id": "psdm", "cat": "Organization", "title": "KPM Member Development", "descEN": "Student protocol group activities.", "descID": "Kegiatan kelompok protokoler mahasiswa.", "role": "kpmpsdm", "src": "assets/psdm.webp"}, {"id": "diklat", "cat": "Events", "title": "KPM Diklat Mula", "descEN": "New-member training event documentation.", "descID": "Dokumentasi pelatihan anggota baru.", "role": "diklat", "src": "assets/diklat.webp"}, {"id": "oprec", "cat": "Events", "title": "KPM Recruitment Committee", "descEN": "Recruitment coordination documentation.", "descID": "Dokumentasi koordinasi rekrutmen.", "role": "oprec", "src": "assets/oprec.webp"}, {"id": "oprec2", "cat": "Events", "title": "KPM Open Recruitment", "descEN": "Recruitment event activity.", "descID": "Kegiatan open recruitment.", "role": "oprec", "src": "assets/oprec2.webp"}, {"id": "prokontra", "cat": "Events", "title": "Pro Kontra & Development Course", "descEN": "Event-management activity with student protocol participants.", "descID": "Kegiatan pengelolaan acara bersama peserta protokoler.", "role": "prokontra", "src": "assets/prokontra.webp"}, {"id": "blue2", "cat": "Events", "title": "Blue Eksplora", "descEN": "Competition and mentoring program documentation.", "descID": "Dokumentasi kompetisi dan program mentoring.", "role": "blue", "src": "assets/blue2.webp"}, {"id": "matcha", "cat": "Events", "title": "MATCHA Art Challenge", "descEN": "Fundraising committee and event team.", "descID": "Panitia dana usaha dan tim kegiatan.", "role": "matcha", "src": "assets/matcha.webp"}, {"id": "matchamc", "cat": "Events", "title": "MATCHA Audition MC", "descEN": "Master-of-ceremonies activity during auditions.", "descID": "Kegiatan pembawa acara pada sesi audisi.", "role": "matcha", "src": "assets/matchamc.webp"}, {"id": "hajatan", "cat": "Events", "title": "MBTI Hajatan", "descEN": "Stage and venue activity.", "descID": "Kegiatan panggung dan lokasi acara.", "role": "hajatan", "src": "assets/hajatan.webp"}, {"id": "hajatan2", "cat": "Events", "title": "MBTI Hajatan Community", "descEN": "Group event documentation.", "descID": "Dokumentasi kegiatan kelompok.", "role": "hajatan", "src": "assets/hajatan2.webp"}, {"id": "dtech", "cat": "Events", "title": "D-Techtion Online Event", "descEN": "Online program and sponsorship-related activity.", "descID": "Dokumentasi program daring dan sponsorship.", "role": "dtechtion", "src": "assets/dtech.webp"}, {"id": "lapor", "cat": "Events", "title": "LAPOR · KPM West Java", "descEN": "Student protocol liaison event.", "descID": "Kegiatan penghubung acara protokoler.", "role": "lapor", "src": "assets/lapor.webp"}, {"id": "wis", "cat": "Events", "title": "Graduation Protocol", "descEN": "University graduation ceremony documentation.", "descID": "Dokumentasi protokoler wisuda.", "role": "graduation", "src": "assets/wis.webp"}, {"id": "sudut", "cat": "Community", "title": "Sudut Berbagi", "descEN": "Volunteer logistics and community activities.", "descID": "Logistik relawan dan kegiatan sosial.", "role": "sudut", "src": "assets/sudut.webp"}, {"id": "sudut2", "cat": "Community", "title": "Sudut Berbagi Community", "descEN": "Another view of the community activity.", "descID": "Dokumentasi lain kegiatan sosial.", "role": "sudut", "src": "assets/sudut2.webp"}, {"id": "clean", "cat": "Community", "title": "Post-Flood Clean-Up", "descEN": "Student volunteer flood response.", "descID": "Kegiatan relawan mahasiswa pascabanjir.", "role": "cleanup", "src": "assets/clean.webp"}, {"id": "clean2", "cat": "Community", "title": "Post-Flood Volunteer Team", "descEN": "Group clean-up activity after flooding.", "descID": "Kegiatan pembersihan kelompok pascabanjir.", "role": "cleanup", "src": "assets/clean2.webp"}, {"id": "shanti", "cat": "Projects", "title": "Shanti Dhipa Entrepreneurship", "descEN": "Academic entrepreneurship project documentation.", "descID": "Dokumentasi proyek kewirausahaan akademik.", "role": "", "src": "assets/shanti.webp"}, {"id": "sidebites", "cat": "Projects", "title": "SideBites Entrepreneurship", "descEN": "Entrepreneurship project and field activity.", "descID": "Proyek kewirausahaan dan kegiatan lapangan.", "role": "", "src": "assets/sidebites.webp"}, {"id": "ppko", "cat": "Projects", "title": "PPKO · Sukapura Community", "descEN": "Community-oriented proposal and group activity.", "descID": "Kegiatan kelompok terkait proposal pengabdian.", "role": "", "src": "assets/ppko.webp"}, {"id": "pkb", "cat": "Organization", "title": "KBMS Organizational Activity", "descEN": "Selected Sulawesi student organization documentation.", "descID": "Dokumentasi kegiatan organisasi mahasiswa Sulawesi.", "role": "kbmsvice", "src": "assets/pkb.webp"}];
+const UPDATED_PROJECTS = [{"key": "ieee_paper", "tag": "RESEARCH", "statusEN": "Published conference paper", "statusID": "Paper konferensi terpublikasi", "title": "VAT E-Invoicing · IEEE ICOEINS 2026", "descEN": "First-authored peer-reviewed conference proceedings paper on VAT e-invoicing supervision; this is research, not a production deployment.", "descID": "Paper prosiding konferensi sebagai penulis pertama mengenai supervisi e-invoicing PPN; ini merupakan penelitian, bukan penerapan produksi.", "url": "https://ieeexplore.ieee.org/document/11605821"}, {"key": "pkm", "tag": "PKM-GFT", "statusEN": "Conceptual proposal", "statusID": "Proposal konseptual", "title": "EasyCheck · AI/IoT Stock Monitoring", "descEN": "Futuristic written proposal. Preview is redacted; no deployed product is claimed.", "descID": "Proposal gagasan futuristik tertulis. Pratinjau disamarkan; tidak diklaim sebagai produk yang telah diterapkan."}, {"key": "ppko", "tag": "PPKO", "statusEN": "Community proposal", "statusID": "Proposal pengabdian", "title": "Rumah Sampah Digital · Sukapura", "descEN": "Student-organization capacity-building proposal for a community waste shelter. Not claimed as deployed.", "descID": "Proposal penguatan kapasitas organisasi terkait shelter sampah desa. Tidak diklaim telah diterapkan."}, {"key": "talentiv_project", "tag": "EXCEL", "statusEN": "Completed training project", "statusID": "Proyek pelatihan selesai", "title": "Talentiv · Excel Fast Track Final Project", "descEN": "Completed Excel portfolio for office administration, data cleaning, formulas and reporting. Original workbook is kept private.", "descID": "Portofolio Excel untuk administrasi, pembersihan data, rumus dan pelaporan. Workbook asli tetap privat."}, {"key": "yec_project", "tag": "YEC", "statusEN": "Completed practice exercises", "statusID": "Latihan praktik selesai", "title": "YEC · Excel Final Exercise", "descEN": "Excel office administration practice with worksheets and formulas. Source exercise contains personal names and is not published as-is.", "descID": "Latihan Excel administrasi perkantoran dengan worksheet dan rumus. Berkas asal memuat nama pribadi dan tidak dipublikasikan mentah."}, {"key": "digitalmarketing", "tag": "DIGITAL", "statusEN": "Training portfolio", "statusID": "Portofolio pelatihan", "title": "Soloni Motor · Digital Marketing", "descEN": "Business planning and digital marketing portfolio produced for training; a project deliverable, not a verified business-performance result.", "descID": "Portofolio perencanaan bisnis dan pemasaran digital selama pelatihan, bukan bukti hasil kinerja bisnis."}, {"key": "shanti", "tag": "BUSINESS", "statusEN": "Academic entrepreneurship", "statusID": "Kewirausahaan akademik", "title": "Shanti Dhipa · Entrepreneurship", "descEN": "Academic entrepreneurship planning, proposal and budgeting activities.", "descID": "Kegiatan perencanaan kewirausahaan akademik, proposal dan anggaran.", "image": "assets/shanti.webp"}, {"key": "sidebites", "tag": "BUSINESS", "statusEN": "Academic entrepreneurship", "statusID": "Kewirausahaan akademik", "title": "SideBites · Entrepreneurship", "descEN": "Academic entrepreneurship project with a final report and cashflow planning.", "descID": "Proyek kewirausahaan akademik dengan laporan akhir dan perencanaan arus kas.", "image": "assets/sidebites.webp"}];
+const UPDATED_CERTS = [{"key": "bnsp", "title": "Digital Marketing · BNSP", "issuer": "LSP DITEKINDO / BNSP", "date": "Mar 2025", "descEN": "Competency certification; recorded validity until March 2028.", "descID": "Sertifikasi kompetensi; masa berlaku tercatat hingga Maret 2028."}, {"key": "sinergi", "title": "Digital Marketing Training", "issuer": "Sinergi Solusi Academy · 32 hours", "date": "Mar 2025", "descEN": "Training completion, distinct from the BNSP competency certificate.", "descID": "Pelatihan, terpisah dari sertifikasi kompetensi BNSP."}, {"key": "eprt", "title": "English Proficiency Test · EPrT 450", "issuer": "Telkom University", "date": "May 2026", "descEN": "Language test score of 450; recorded expiry May 2028.", "descID": "Skor tes bahasa 450; masa berlaku tercatat hingga Mei 2028."}, {"key": "talentiv", "title": "Excel Fast Track · 16 hours", "issuer": "Talentiv Academy", "date": "Oct 2026", "descEN": "Training completion and separate final Excel project.", "descID": "Penyelesaian pelatihan dan proyek akhir Excel terpisah."}, {"key": "yec", "title": "Excel for Office Administration · 9 hours", "issuer": "YEC", "date": "Nov 2026", "descEN": "Office administration Excel training with final exercises.", "descID": "Pelatihan Excel administrasi perkantoran dengan latihan akhir."}];
+const UPDATED_EVENT_DOCS = [{"key": "matchacert", "role": "matcha", "title": "MATCHA 2023 · Fundraising", "issuer": "HIMA MBTI"}, {"key": "rtccert", "role": "rtc", "title": "Roadshow to Celebes · PR/Sponsorship", "issuer": "KBMS"}, {"key": "gaucert", "role": "dance", "title": "KBMS Cultural Event", "issuer": "KBMS"}, {"key": "diklatcert", "role": "diklat", "title": "KPM Diklat Mula", "issuer": "KPM"}, {"key": "prokontracert", "role": "prokontra", "title": "KPM Pro Kontra / Development", "issuer": "KPM"}, {"key": "psdmcert", "role": "kpmpsdm", "title": "KPM Member Development", "issuer": "KPM"}, {"key": "wiscert", "role": "graduation", "title": "Graduation Protocol", "issuer": "KPM"}, {"key": "dtechcert", "role": "dtechtion", "title": "D-Techtion Sponsorship", "issuer": "HIMA MBTI"}, {"key": "hajatancert", "role": "hajatan", "title": "MBTI Hajatan 2023", "issuer": "HIMA MBTI"}, {"key": "sudutcert", "role": "sudut", "title": "Sudut Berbagi · Logistics", "issuer": "HIMA MBTI"}, {"key": "bigdatacert", "role": "bigdata", "title": "Big Data Lab Assistant", "issuer": "Telkom University"}, {"key": "metkuancert", "role": "metkuan", "title": "Quantitative Methods Assistant", "issuer": "Telkom University"}, {"key": "djpcert", "role": "djp", "title": "Tax Administration Internship", "issuer": "West Jakarta Regional Tax Office"}, {"key": "caricert", "role": "carikosku", "title": "CariKosKu Internship", "issuer": "CariKosKu"}, {"key": "kticert", "role": "telkomkti", "title": "Telkom KTI Industry Practice", "issuer": "Telkom KTI"}, {"key": "imc", "role": "dbe", "title": "IMC-DBE Research Presenter", "issuer": "Telkom University"}];
+const safeImageNames = new Set([
+  ...UPDATED_GALLERY.map(x=>x.src),
+  ...UPDATED_PROJECTS.map(x=>x.image||`assets/project_${x.key}.webp`),
+  ...UPDATED_CERTS.map(x=>`assets/preview_${x.key}.webp`),
+  ...UPDATED_EVENT_DOCS.map(x=>`assets/preview_${x.key}.webp`),
+  "assets/portrait.webp",
+  "assets/academic_diploma.webp",
+  "assets/academic_transcript.webp",
+  "assets/academic_smk.webp"
+]);
+I.navEducation=["Education","Pendidikan"];
+I.navExperience=["Experience","Pengalaman"];
+I.navImpact=["Impact","Dampak"];
+I.navAwards=["Awards","Penghargaan"];
+I.navCredentials=["Certifications","Sertifikasi"];
+I.navCommittee=["Committee","Kepanitiaan"];
+I.navGallery=["Gallery","Galeri"];
+I.navContact=["Contact","Kontak"];
+I.navProjects=["Projects","Proyek"];
+I.expertiseLabel=["EXPERTISE","KEAHLIAN"];
+I.ctaContact=["Connect With Me ↗","Hubungi Saya ↗"];
+I.ctaData=["Explore My Impact ↗","Jelajahi Kontribusi Saya ↗"];
+I.contactChoose=["Choose a contact channel:","Pilih saluran kontak:"];
+I.degreeLink=["Business Management ↗","Manajemen Bisnis ↗"];
+I.awardH1=["Recognition with","Pengakuan dengan"];
+I.awardH2=["clear attribution.","atribusi yang jelas."];
+I.awardSub=["Individual academic achievements and collective organizational recognition are distinguished.","Pencapaian akademik pribadi dipisahkan dari penghargaan kolektif organisasi."];
+I.committeeH1=["Roles documented","Peran yang terdokumentasi"];
+I.committeeH2=["by evidence.","melalui bukti."];
+I.committeeSub=["Event and committee evidence is distinguished from professional competency certification.","Bukti kepanitiaan dan kegiatan dibedakan dari sertifikasi kompetensi profesional."];
+I.galleryH1=["People, projects,","Orang, proyek,"];
+I.galleryH2=["and work.","dan pekerjaan."];
+I.gallerySub=["Actual activity photos and redacted document previews, with context and related experiences.","Foto kegiatan nyata dan pratinjau dokumen yang disamarkan, dilengkapi konteks dan tautan pengalaman."];
+I.location=["Based in Bandung, West Java, Indonesia","Domisili Bandung, Jawa Barat, Indonesia"];
+
+const CONNECT = [
+  ["WhatsApp","https://wa.me/6282121393476"],
+  ["Email","mailto:muflihmuti123@gmail.com"],
+  ["LinkedIn","https://www.linkedin.com/in/muhammad-muflih-nasaruddin-1b5135193/"],
+  ["Instagram","https://www.instagram.com/_mmflh/"],
+  ["ResearchGate","https://www.researchgate.net/profile/Muhammad-Nasaruddin-4?ev=hdr_xprf"],
+  ["IEEE Xplore","https://ieeexplore.ieee.org/document/11605821"]
+];
+const ACADEMIC_DECK = [
+  {key:"gpa",titleEN:"GPA 3.78 / 4.00",titleID:"IPK 3,78 / 4,00",descEN:"Cum Laude · Bachelor of Management · 2026",descID:"Dengan Pujian · Sarjana Manajemen · 2026",img:"assets/academic_transcript.webp"},
+  {key:"diploma",titleEN:"Degree & Transcript",titleID:"Ijazah & Transkrip",descEN:"Original documents retained privately; redacted previews only.",descID:"Dokumen asli disimpan privat; hanya pratinjau tersamarkan.",img:"assets/academic_diploma.webp"},
+  {key:"paper",titleEN:"Research Publication",titleID:"Publikasi Penelitian",descEN:"First-authored IEEE ICOEINS 2026 conference proceedings.",descID:"Prosiding konferensi IEEE ICOEINS 2026 sebagai penulis pertama.",img:"assets/project_ieee_paper.webp"}
+];
+let activeAcademic=0;
+let galleryFilter2026="All";
+let committeeFilter2026="All";
+const galleryCats2026=["All","Professional","Laboratory","Organization","Events","Community","Projects"];
+const galleryNames2026={
+ All:["All","Semua"],Professional:["Professional","Profesional"],Laboratory:["Laboratory","Laboratorium"],Organization:["Organization","Organisasi"],
+ Events:["Events","Kegiatan"],Community:["Community","Sosial"],Projects:["Projects","Proyek"]
+};
+const renderFilter2026=(cat)=>safe(tr(...(galleryNames2026[cat]||[cat,cat])));
+function safeSrc(src){
+ return safeImageNames.has(src) ? src : "";
+}
+function showAsset2026(src,title,desc){
+ if(!safeSrc(src)) return;
+ modal(tr("Evidence Preview","Pratinjau Bukti"),title,`
+  <img class="modal-image" src="${safe(src)}" alt="${safe(title)}">
+  <p>${safe(desc||"")}</p>
+  <p class="note-privacy">${tr(
+   "This is a public-safe preview or activity photo. Original records, student identifiers, confidential workplace documents and unredacted academic records are not published.",
+   "Ini adalah pratinjau yang aman untuk publik atau foto kegiatan. Berkas asli, nomor mahasiswa, dokumen kantor rahasia dan arsip akademik tanpa penyamaran tidak dipublikasikan."
+  )}</p>
+ `);
+}
+function renderAcademic2026(){
+ const x=ACADEMIC_DECK[activeAcademic];
+ $("#academicSlide").innerHTML=`
+  <div class="academic-slide-row">
+    <img src="${safe(x.img)}" alt="${safe(tr(x.titleEN,x.titleID))}" loading="lazy">
+    <div>
+      <span class="eyebrow">${String(activeAcademic+1).padStart(2,"0")} / ACADEMIC</span>
+      <h3>${safe(tr(x.titleEN,x.titleID))}</h3>
+      <p>${safe(tr(x.descEN,x.descID))}</p>
+      <button class="btn" style="font-size:10px;min-height:32px;padding:7px 10px" type="button" data-academic-detail="${x.key}">
+        ${tr("View evidence","Lihat bukti")} ↗
+      </button>
+    </div>
+  </div>`;
+ $("#academicDots").innerHTML=ACADEMIC_DECK.map((_,i)=>`
+  <button type="button" class="dotbtn ${i===activeAcademic?"active":""}"
+   data-academic-step="${i}" aria-label="Academic slide ${i+1}"></button>`).join("");
+}
+function academicDetails2026(key){
+ if(key==="paper"){
+  modal(tr("Published Research","Publikasi Penelitian"),
+   "IEEE ICOEINS 2026",`
+   <img class="modal-image" src="assets/project_ieee_paper.webp" alt="Research publication preview">
+   <p>A Compliance-by-Design Supervisory Ledger for VAT e-Invoicing on Permissioned Blockchains</p>
+   <div class="modal-links">
+     <a target="_blank" rel="noopener noreferrer" href="${IEEE}">${tr("Open IEEE Xplore publication","Buka publikasi IEEE Xplore")} ↗</a>
+   </div>`);
+  return;
+ }
+ const img=key==="diploma"?"assets/academic_diploma.webp":"assets/academic_transcript.webp";
+ const img2=key==="diploma"?"assets/academic_transcript.webp":null;
+ modal(tr("Academic Evidence","Bukti Akademik"),"Telkom University",`
+  <p>${tr("Bachelor of Management (S.M.) · Business Management in Telecommunications and Informatics.",
+  "Sarjana Manajemen (S.M.) · Manajemen Bisnis Telekomunikasi dan Informatika.")}</p>
+  <div class="pills"><span class="pill">GPA / IPK 3.78 / 4.00</span><span class="pill">Cum Laude</span><span class="pill">2026</span></div>
+  <div class="modal-evidence">
+    <button type="button" data-asset="${img}" data-asset-title="Academic Preview"><img src="${img}" alt="Redacted academic preview"><small>${tr("Redacted preview","Pratinjau disamarkan")}</small></button>
+    ${img2?`<button type="button" data-asset="${img2}" data-asset-title="Transcript Preview"><img src="${img2}" alt="Redacted academic transcript"><small>${tr("Transcript summary","Ringkasan transkrip")}</small></button>`:""}
+  </div>
+  <p class="note-privacy">${tr("Original diploma, transcript, student number and signatures are not published.","Ijazah, transkrip asli, nomor mahasiswa dan tanda tangan tidak dipublikasikan.")}</p>
+ `);
+}
+function renderTicker2026(){
+ const org=ROLES.filter(r=>["Leadership","Events","Community"].includes(r[1])).length;
+ const metrics=[
+  ["3.78","GPA · Cum Laude","IPK · Cum Laude"],
+  [String(ROLES.length),"Documented experience entries","Entri pengalaman"],
+  [String(org),"Organization, event & community roles","Peran organisasi, kepanitiaan & sosial"],
+  ["2","Laboratory assistant roles","Peran asisten laboratorium"],
+  ["50+","Tax-administration documents","Dokumen administrasi pajak"],
+  ["300+","Accommodation partner records","Data mitra akomodasi"],
+  ["708","KBMS annual records · 2022–2025","Catatan tahunan KBMS · 2022–2025"],
+  ["1","First-authored IEEE publication","Publikasi IEEE penulis pertama"],
+  ["5","Professional learning credentials","Kredensial pembelajaran"],
+  ["8/57","KBMS collective UKM ranking","Peringkat kolektif KBMS"],
+  ["Top 10","Rector recognition · KBMS","Penghargaan Rektor · KBMS"]
+ ];
+ const html=metrics.map(([a,b,c])=>`<div class="ticker-metric"><strong>${safe(a)}</strong><span>${safe(tr(b,c))}</span></div>`).join("");
+ $("#metricTickerTrack").innerHTML=html+html;
+}
+function renderHeroContacts2026(){
+ $("#heroContactLinks").innerHTML=CONNECT.map(([name,url])=>
+ `<a class="btn" href="${safe(url)}" ${url.startsWith('mailto:')?'':`target="_blank" rel="noopener noreferrer"`}>${safe(name)} ↗</a>`
+ ).join("");
+}
+const expertisePhrases=[
+ ["Business Operations","Operasional Bisnis"],["Office Administration","Administrasi Perkantoran"],
+ ["Business Analysis","Analisis Bisnis"],["Data Analytics","Analisis Data"],
+ ["Project Coordination","Koordinasi Proyek"],["Research & Reporting","Penelitian & Pelaporan"]
+];
+let phraseIndex2026=0, charIndex2026=0, deleting2026=false;
+function typewrite2026(){
+ const text=tr(...expertisePhrases[phraseIndex2026]);
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches){
+  $("#typewriter").textContent=text;
+  return;
+ }
+ charIndex2026=Math.min(charIndex2026,text.length);
+ $("#typewriter").textContent=text.slice(0,charIndex2026);
+ if(!deleting2026){
+  if(charIndex2026===text.length){
+   deleting2026=true;setTimeout(typewrite2026,1100);return;
+  }
+  charIndex2026++;
+ }else{
+  if(charIndex2026===0){
+    deleting2026=false;phraseIndex2026=(phraseIndex2026+1)%expertisePhrases.length;
+  }else charIndex2026--;
+ }
+ setTimeout(typewrite2026,deleting2026?40:68);
+}
+
+const AWARDS_2026=[
+ {number:"3.78",category:"Individual Academic",categoryID:"Akademik Individu",
+  title:"Cum Laude · Telkom University",descEN:"Bachelor of Management, GPA 3.78/4.00 (2026).",descID:"Sarjana Manajemen, IPK 3,78/4,00 (2026).",
+  src:"assets/academic_transcript.webp"},
+ {number:"Top 10",category:"Collective Organizational",categoryID:"Kolektif Organisasi",
+  title:"Rector Recognition · KBMS",descEN:"Official institutional recognition for KBMS among outstanding 2025 student activity units; collective award, not an individual ranking.",descID:"Pengakuan institusional resmi untuk KBMS sebagai UKM berprestasi 2025; penghargaan kolektif, bukan peringkat individu.",
+  src:"assets/award_top10.webp"},
+ {number:"8 / 57",category:"Collective Organizational",categoryID:"Kolektif Organisasi",
+  title:"KBMS · University UKM Ranking",descEN:"Reported placement among 57 student activity units in 2025, achieved by the organization.",descID:"Peringkat organisasi dari 57 UKM pada 2025, merupakan capaian organisasi.",
+  src:"assets/award_top8.webp"},
+ {number:"2 / 19",category:"Collective Organizational",categoryID:"Kolektif Organisasi",
+  title:"KBMS · Arts & Culture Ranking",descEN:"Reported placement among 19 arts and culture student activity units, collective recognition.",descID:"Peringkat dari 19 UKM seni dan budaya, merupakan pengakuan kolektif.",
+  src:"assets/award_top2.webp"},
+ {number:"IEEE",category:"Academic Milestone",categoryID:"Tonggak Akademik",
+  title:"First-Authored IEEE Proceedings",descEN:"Publication milestone, not a competitive award.",descID:"Tonggak publikasi, bukan penghargaan kompetisi.",
+  src:"assets/project_ieee_paper.webp",url:"https://ieeexplore.ieee.org/document/11605821"}
+];
+const ROLE_PUBLIC_DOCUMENTS={
+ dbe:[["Published IEEE ICOEINS 2026 paper","https://ieeexplore.ieee.org/document/11605821"]],
+ blue:[["Blue Eksplora event documentation","https://www.instagram.com/p/C9Si6Mqyhal/"]],
+ cleanup:[["Telkom University volunteer documentation","https://www.instagram.com/reel/DHSosGINQE4/"]]
+};
+function renderAwardCards2026(){
+ $("#awardsGrid").innerHTML=AWARDS_2026.map((a,i)=>`
+ <article class="panel award-box">
+  <small>${safe(tr(a.category,a.categoryID))}</small>
+  <div class="award-number">${safe(a.number)}</div>
+  <h3>${safe(a.title)}</h3>
+  <p>${safe(tr(a.descEN,a.descID))}</p>
+  <button type="button" class="btn" style="font-size:10px;min-height:33px;padding:7px 11px" data-award-preview="${i}">
+   ${tr("View supporting evidence","Lihat bukti pendukung")} ↗
+  </button>
+ </article>`).join("");
+}
+function showAward2026(i){
+ const a=AWARDS_2026[i];if(!a)return;
+ modal(tr("Achievement Context","Konteks Pencapaian"),a.title,`
+ <img class="modal-image" src="${safe(a.src)}" alt="${safe(a.title)}">
+ <p>${safe(tr(a.descEN,a.descID))}</p>
+ ${a.url?`<div class="modal-links"><a target="_blank" rel="noopener noreferrer" href="${safe(a.url)}">IEEE Xplore ↗</a></div>`:""}
+ <p class="note-privacy">${tr("Collective organizational results are attributed to KBMS rather than presented as personal awards.",
+ "Penghargaan organisasi dicantumkan sebagai capaian KBMS, bukan penghargaan individu.")}</p>`);
+}
+const EXP_CATEGORIES_2026=["All","Professional","Research","Leadership","Events","Community"];
+renderRoles=function(){
+ $("#expFilters").innerHTML=EXP_CATEGORIES_2026.map(c=>`
+ <button class="filter ${expFilter===c?"active":""}" type="button" data-exp-filter="${c}" aria-pressed="${expFilter===c}">
+  ${safe(category(c))}
+ </button>`).join("");
+ const q=$("#expSearch").value.toLowerCase().trim();
+ const order=$("#expSort").value;
+ const found=ROLES.filter(r=> (expFilter==="All"||r[1]===expFilter)&&
+  [r[0],r[4],r[5],r[6],r[7],r[8],r[9],r[10],r[11]].join(" ").toLowerCase().includes(q));
+ found.sort((a,b)=>{
+  if(order==="newest")return b[2].localeCompare(a[2]);
+  if(order==="oldest")return a[2].localeCompare(b[2]);
+  const ai=FEATURED.indexOf(a[0]),bi=FEATURED.indexOf(b[0]);
+  return (ai<0?999:ai)-(bi<0?999:bi)||b[2].localeCompare(a[2]);
+ });
+ $("#expCount").textContent=tr(
+ `Showing ${found.length} of ${ROLES.length} experiences`,
+ `Menampilkan ${found.length} dari ${ROLES.length} pengalaman`);
+ $("#expGrid").innerHTML=found.map(r=>`
+ <article class="exp-card">
+  <div class="exp-top"><span>${safe(category(r[1]))}</span><span>${safe(r[3])}</span></div>
+  <h3>${safe(tr(r[4],r[5]))}</h3>
+  <div class="exp-org">${safe(r[6])}</div>
+  <ul>${tr(r[9],r[10]).split("|").map(b=>`<li>${safe(b)}</li>`).join("")}</ul>
+  <div class="exp-end"><button class="btn" type="button" data-role="${r[0]}">
+   ${tr("Details & evidence","Detail & bukti")} ↗</button></div>
+ </article>`).join("")||`<p>${tr("No results.","Tidak ada hasil.")}</p>`;
+};
+function roleEvidenceGrid2026(id){
+ const photos=UPDATED_GALLERY.filter(x=>x.role===id).slice(0,5);
+ const certs=UPDATED_EVENT_DOCS.filter(x=>x.role===id);
+ return [...photos.map(x=>({src:x.src,title:x.title})),
+  ...certs.map(x=>({src:`assets/preview_${x.key}.webp`,title:x.title}))].slice(0,6);
+}
+roleDetails=function(id){
+ const r=ROLES.find(x=>x[0]===id); if(!r)return;
+ const bullets=tr(r[9],r[10]).split("|").map(v=>`<li>${safe(v)}</li>`).join("");
+ const related=roleEvidenceGrid2026(id);
+ const refs=ROLE_PUBLIC_DOCUMENTS[id]||[];
+ modal(category(r[1]),tr(r[4],r[5]),`
+ <p><strong>${safe(r[6])}</strong> · ${safe(r[3])}</p>
+ <ul>${bullets}</ul>
+ <p><b>${tr("Related skills","Keahlian terkait")}:</b> ${safe(r[11])}</p>
+ ${related.length?`
+ <h3>${tr("Selected evidence","Bukti terpilih")}</h3>
+ <div class="modal-evidence">${related.map(x=>`
+  <button type="button" data-asset="${safe(x.src)}" data-asset-title="${safe(x.title)}">
+   <img loading="lazy" src="${safe(x.src)}" alt="${safe(x.title)}">
+   <small>${safe(x.title)}</small>
+  </button>`).join("")}</div>`:`
+ <p class="note-privacy">${tr("A public-safe evidence file has not yet been linked for this entry.",
+ "Belum ada file bukti publik yang ditautkan untuk entri ini.")}</p>`}
+ ${refs.length?`<div class="modal-links">${refs.map(([label,url])=>`
+  <a target="_blank" rel="noopener noreferrer" href="${safe(url)}">${safe(label)} ↗</a>`).join("")}</div>`:""}
+ <button class="btn" type="button" data-gallery-role="${id}">${tr("Browse related gallery","Buka galeri terkait")} ↗</button>
+ <p class="note-privacy">${tr("Original confidential reports, internal spreadsheets and third-party personal records remain outside this public site.",
+ "Laporan rahasia, spreadsheet internal, dan data pribadi pihak lain tidak disertakan dalam website publik.")}</p>`);
+};
+function renderGallery2026(){
+ $("#galleryFilters").innerHTML=galleryCats2026.map(c=>`
+ <button class="filter ${galleryFilter2026===c?"active":""}" type="button" data-gallery-filter="${c}">
+  ${renderFilter2026(c)}
+ </button>`).join("");
+ const photos=UPDATED_GALLERY.filter(x=>galleryFilter2026==="All"||x.cat===galleryFilter2026);
+ $("#galleryGrid").innerHTML=photos.map((x)=>{
+  const i=UPDATED_GALLERY.indexOf(x);
+  return `<article class="photo-card">
+   <div class="photo"><img loading="lazy" src="${safe(x.src)}" alt="${safe(x.title)}"></div>
+   <div class="content"><span class="eyebrow">${safe(renderFilter2026(x.cat))}</span>
+    <h3>${safe(x.title)}</h3><p>${safe(tr(x.descEN,x.descID))}</p>
+    <button class="btn" type="button" data-gallery-photo="${i}">${tr("Open photo & context","Buka foto & konteks")} ↗</button>
+   </div></article>`;
+ }).join("")||`<p>${tr("No matching photos.","Tidak ada foto yang sesuai.")}</p>`;
+}
+function showGalleryPhoto2026(i){
+ const x=UPDATED_GALLERY[i];if(!x)return;
+ modal(tr("Documented Activity","Dokumentasi Kegiatan"),x.title,`
+ <img class="modal-image" src="${safe(x.src)}" alt="${safe(x.title)}">
+ <p>${safe(tr(x.descEN,x.descID))}</p>
+ ${x.role&&ROLES.some(r=>r[0]===x.role)?`
+  <button class="btn" type="button" data-role="${x.role}">
+  ${tr("Related experience","Pengalaman terkait")} ↗</button>`:""}
+ <p class="note-privacy">${tr(
+  "Photograph selected from the uploaded evidence archive. Image publication does not disclose the related internal datasets.",
+  "Foto berasal dari arsip evidence yang diunggah. Publikasi foto tidak menyertakan dataset internal terkait."
+ )}</p>
+ `);
+}
+function renderProjectCards2026(){
+ $("#projectGrid").innerHTML=UPDATED_PROJECTS.map((x,i)=>{
+  const image=x.image||`assets/project_${x.key}.webp`;
+  return `<article class="project">
+   <div class="project-image"><img loading="lazy" src="${safe(image)}" alt="${safe(x.title)}">
+   <span class="project-status">${safe(tr(x.statusEN,x.statusID))}</span></div>
+   <span class="eyebrow">${safe(x.tag)}</span>
+   <h3>${safe(x.title)}</h3>
+   <p>${safe(tr(x.descEN,x.descID))}</p>
+   <div class="links">
+    <button class="btn" type="button" data-project-preview="${i}">${tr("Preview evidence","Pratinjau bukti")} ↗</button>
+    ${x.url?`<a class="btn" href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">IEEE Xplore ↗</a>`:""}
+   </div>
+  </article>`;
+ }).join("");
+}
+function showProject2026(i){
+ const x=UPDATED_PROJECTS[i];if(!x)return;
+ const image=x.image||`assets/project_${x.key}.webp`;
+ const related=UPDATED_GALLERY.filter(g=>g.id===x.key||(['shanti','sidebites'].includes(x.key)&&g.id===x.key));
+ modal(tr("Project Evidence","Bukti Proyek"),x.title,`
+ <img class="modal-image" src="${safe(image)}" alt="${safe(x.title)}">
+ <p><b>${safe(tr(x.statusEN,x.statusID))}</b></p>
+ <p>${safe(tr(x.descEN,x.descID))}</p>
+ ${x.url?`<div class="modal-links"><a href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">IEEE Xplore ↗</a></div>`:""}
+ ${related.length?`<div class="modal-evidence">${related.map(g=>`
+  <button type="button" data-asset="${safe(g.src)}" data-asset-title="${safe(g.title)}"><img src="${safe(g.src)}" alt="${safe(g.title)}"><small>${safe(g.title)}</small></button>
+ `).join("")}</div>`:""}
+ <p class="note-privacy">${tr(
+  "The preview is derived from an uploaded deliverable, with text and personal details obscured. Original proposal/workbook is not part of the public download.",
+  "Pratinjau berasal dari hasil kerja yang diunggah dengan teks dan data pribadi disamarkan. Proposal/workbook asli tidak termasuk berkas publik."
+ )}</p>`);
+}
+
+function renderProfessionalCerts2026(){
+ $("#credGrid").innerHTML=UPDATED_CERTS.map((c,i)=>`
+ <article class="credential">
+  <div class="preview"><img loading="lazy" src="assets/preview_${c.key}.webp" alt="${safe(c.title)}"></div>
+  <span class="eyebrow">${safe(c.date)}</span>
+  <h3>${safe(c.title)}</h3>
+  <p>${safe(c.issuer)}</p>
+  <p>${safe(tr(c.descEN,c.descID))}</p>
+  <div class="actions"><button type="button" class="btn" data-prof-cert="${i}">
+   ${tr("Certificate preview","Pratinjau sertifikat")} ↗
+  </button></div>
+ </article>`).join("");
+}
+function renderCommitteeCerts2026(){
+ const groups=["All","KBMS","KPM","HIMA MBTI","Telkom University","West Jakarta Regional Tax Office","CariKosKu","Telkom KTI"];
+ $("#committeeFilters").innerHTML=groups.map(c=>`
+ <button type="button" class="filter ${committeeFilter2026===c?"active":""}" data-committee-filter="${safe(c)}">${safe(c==="All"?tr("All","Semua"):c)}</button>
+ `).join("");
+ const items=UPDATED_EVENT_DOCS.filter(x=>committeeFilter2026==="All"||x.issuer===committeeFilter2026);
+ $("#committeeGrid").innerHTML=items.map(x=>`
+ <article class="credential">
+  <div class="preview"><img loading="lazy" src="assets/preview_${x.key}.webp" alt="${safe(x.title)}"></div>
+  <span class="eyebrow">${safe(x.issuer)}</span>
+  <h3>${safe(x.title)}</h3>
+  <p>${tr("Event, role or participation document, not a separate professional certification.",
+  "Dokumen kegiatan, jabatan atau partisipasi, bukan sertifikasi profesional tersendiri.")}</p>
+  <div class="actions">
+    <button type="button" class="btn" data-event-preview="${safe(x.key)}">${tr("View redacted preview","Lihat pratinjau")} ↗</button>
+    ${ROLES.some(r=>r[0]===x.role)?`<button type="button" class="btn" data-role="${safe(x.role)}">${tr("Related role","Peran terkait")} ↗</button>`:""}
+  </div>
+ </article>`).join("")||`<p>${tr("No matching certificates.","Tidak ada sertifikat terkait.")}</p>`;
+}
+const TOOLS_EXTRA_2026=[
+ ["ChatGPT","AI & Research Discovery","openai",1,"AI-assisted writing and analysis.","Bantuan penulisan dan analisis berbasis AI.","Research, documentation and analytical workflows.","Penelitian, dokumentasi, dan alur kerja analitis."],
+ ["Google Gemini","AI & Research Discovery","googlegemini",1,"AI-supported exploration and drafting.","Eksplorasi dan penyusunan dengan bantuan AI.","Research and productivity.","Penelitian dan produktivitas."],
+ ["Claude","AI & Research Discovery","anthropic",1,"AI-supported synthesis and writing.","Sintesis dan penulisan berbantuan AI.","Research and productivity.","Penelitian dan produktivitas."],
+ ["NotebookLM","AI & Research Discovery","googlenotebooklm",1,"Source-grounded document synthesis.","Sintesis dokumen berbasis sumber.","Research notes and document review.","Catatan penelitian dan telaah dokumen."],
+ ["Scopus AI","AI & Research Discovery","elsevier",1,"Scholarly discovery and source exploration.","Penelusuran literatur ilmiah dan sumber.","Academic discovery.","Penelusuran akademik."],
+ ["Visual Paradigm Online","Analytics","visualparadigm",0,"Process maps and online diagrams.","Pemetaan proses dan diagram daring.","Process and system analysis.","Analisis proses dan sistem."]
+];
+if(!TOOL_GROUPS.includes("AI & Research Discovery"))TOOL_GROUPS.push("AI & Research Discovery");
+CATEGORY_ID["AI & Research Discovery"]="AI & Penelusuran Riset";
+for(const x of TOOLS_EXTRA_2026){
+ if(!TOOLS.some(v=>v[0]===x[0])) TOOLS.push(x);
+}
+const FALLBACK_ICON_DOMAINS={
+ "Microsoft Excel":"excel.cloud.microsoft","Microsoft Word":"word.cloud.microsoft",
+ "Microsoft PowerPoint":"powerpoint.cloud.microsoft","Microsoft OneNote":"onenote.com",
+ "Microsoft Teams":"teams.microsoft.com","Microsoft Outlook":"outlook.live.com",
+ "Microsoft OneDrive":"onedrive.live.com",
+ "Power BI":"powerbi.microsoft.com","Looker Studio":"lookerstudio.google.com",
+ "POM-QM":"pom-qm-for-windows.software.informer.com","AHP / 123AHP":"",
+ "SEM-PLS":"smartpls.com","EViews":"eviews.com","GPT4All":"gpt4all.io",
+ "Scopus AI":"scopus.com","NotebookLM":"notebooklm.google.com",
+ "Google Gemini":"gemini.google.com","Claude":"claude.ai",
+ "Visual Paradigm Online":"online.visual-paradigm.com","Remix IDE":"remix.ethereum.org",
+ "Ganache":"trufflesuite.com"
+};
+function favIconURL2026(name){
+ const d=FALLBACK_ICON_DOMAINS[name];
+ return d?`https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&sz=128`:"";
+}
+renderTools=function(){
+ $("#toolFilters").innerHTML=TOOL_GROUPS.map(c=>`
+  <button class="filter ${toolFilter===c?"active":""}" type="button" data-tool-filter="${safe(c)}" aria-pressed="${toolFilter===c}">
+   ${safe(category(c))}
+  </button>`).join("");
+ const list=TOOLS.map((t,i)=>({t,i})).filter(({t})=>toolFilter==="All"||(toolFilter==="Featured"&&t[3])||t[1]===toolFilter);
+ $("#toolCount").textContent=tr(`${list.length} tools shown · Select for context`,`${list.length} perangkat ditampilkan · Pilih untuk detail`);
+ $("#toolsGrid").innerHTML=list.map(({t,i})=>{
+  const icon=t[2]?`https://cdn.simpleicons.org/${encodeURIComponent(t[2])}`:favIconURL2026(t[0]);
+  const fallback=favIconURL2026(t[0]);
+  const letters=t[0].replace(/[^A-Za-z0-9]/g,"").slice(0,3).toUpperCase();
+  return `<button class="tool" data-tool="${i}" type="button"><span class="arrow">↗</span>
+   <span class="tool-icon"><b>${safe(letters)}</b>${icon?`<img loading="lazy" src="${safe(icon)}" data-fallback="${safe(fallback)}" alt="${safe(t[0])} logo">`:""}</span>
+   <h3>${safe(t[0])}</h3><small>${safe(category(t[1]))}</small><p>${safe(tr(t[4],t[5]))}</p>
+  </button>`;
+ }).join("");
+ $$("#toolsGrid img").forEach(img=>{
+  img.addEventListener("error",()=>{
+   const fallback=img.dataset.fallback;
+   if(fallback&&img.src!==fallback&&!img.dataset.retried){
+    img.dataset.retried="true";img.src=fallback;
+   }else img.remove();
+  });
+ });
+ if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  $$("#toolsGrid .tool").forEach(card=>{
+   card.addEventListener("pointermove",e=>{
+    const r=card.getBoundingClientRect();
+    card.style.setProperty("--rx",(-(e.clientY-r.top)/r.height+.5)*8+"deg");
+    card.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*8+"deg");
+   },{passive:true});
+   card.addEventListener("pointerleave",()=>{
+    card.style.setProperty("--rx","0deg");card.style.setProperty("--ry","0deg");
+   });
+  });
+ }
+};
+renderOther=function(){
+ renderProjectCards2026();
+ renderProfessionalCerts2026();
+ $("#year").textContent=new Date().getFullYear();
+};
+const originalRenderStories2026=renderStories;
+STORY_TABS.splice(1,0,
+ ["djp","Tax Administration","Administrasi Pajak","50+ document records","50+ dokumen"],
+ ["carikosku","CariKosKu","CariKosKu","300+ partner records","300+ data mitra"],
+ ["kbmsyears","KBMS 2022–2025","KBMS 2022–2025","Four annual data sets","Empat dataset tahunan"]
+);
+function specializedStoryHTML2026(key){
+ const x={
+ djp:{
+  title:["Tax Administration Internship","Magang Administrasi Perpajakan"],
+  desc:["West Jakarta Regional Tax Office · 2025","Kanwil DJP Jakarta Barat · 2025"],
+  stats:[["50+","Administrative documents","Dokumen administrasi"],["2025","Internship","Tahun magang"],["3","Work tools","Perangkat kerja"]],
+  steps:[["Document intake","Penerimaan dokumen"],["Formal checks","Pemeriksaan formal"],["Record maintenance","Pengelolaan data"],["Supervised correspondence","Korespondensi di bawah supervisi"]],
+  note:["50+ refers to administrative documents assisted, not legal dispositions, validated taxpayer decisions, or tax collections.",
+   "50+ merujuk pada dokumen yang dibantu secara administratif, bukan keputusan hukum atau penerimaan pajak."],
+  role:"djp"
+ },
+ carikosku:{
+  title:["Accommodation Data Management","Pengelolaan Data Akomodasi"],
+  desc:["CariKosKu.Telyu · 2023–2024","CariKosKu.Telyu · 2023–2024"],
+  stats:[["300+","Partner records","Data mitra"],["2023–24","Period","Periode"],["3","Activity types","Jenis kegiatan"]],
+  steps:[["Accommodation surveys","Survei akomodasi"],["Partner data capture","Pencatatan data mitra"],["Database maintenance","Pengelolaan basis data"],["Property-owner contact","Komunikasi pemilik"]],
+  note:["300+ is a count of accommodation partner records, not confirmed sales, successful stays, or transactions.",
+   "300+ adalah data mitra akomodasi, bukan jumlah penjualan, hunian berhasil, atau transaksi."],
+  role:"carikosku"
+ }
+ }[key];
+ if(!x)return "";
+ return `<span class="eyebrow">${tr("DOCUMENTED WORK","PEKERJAAN TERDOKUMENTASI")}</span>
+ <h3>${safe(tr(...x.title))}</h3><p>${safe(tr(...x.desc))}</p>
+ <div class="kpis">${x.stats.map(([n,en,id])=>`<div class="kpi"><b>${safe(n)}</b><small>${safe(tr(en,id))}</small></div>`).join("")}</div>
+ <div class="flow">${x.steps.map((s,i)=>`<div><b>${String(i+1).padStart(2,"0")}</b>${safe(tr(...s))}</div>`).join("")}</div>
+ <p class="note">${safe(tr(...x.note))}</p>
+ <button class="btn" type="button" data-role="${x.role}">${tr("Related experience & evidence","Pengalaman & bukti terkait")} ↗</button>`;
+}
+function renderStoriesSpecial2026(){
+ $("#storyMenu").innerHTML=STORY_TABS.map(x=>`<button class="story-tab ${story===x[0]?"active":""}" type="button"
+ data-story="${x[0]}" aria-pressed="${story===x[0]}"><b>${safe(tr(x[1],x[2]))}</b><small>${safe(tr(x[3],x[4]))}</small></button>`).join("");
+ if(story==="kbmsyears"){
+  $("#storyView").innerHTML=`
+   <span class="eyebrow">${tr("DATA COVERAGE","CAKUPAN DATA")}</span>
+   <h3>${tr("KBMS Cohort Records · 2022–2025","Catatan Angkatan KBMS · 2022–2025")}</h3>
+   <p>${tr("Four annual membership spreadsheets exist in the uploaded internal archive.",
+   "Empat spreadsheet data keanggotaan tahunan tersedia di arsip internal yang diunggah.")}</p>
+   <div class="kpis"><div class="kpi"><b>4</b><small>${tr("Annual source files","File sumber tahunan")}</small></div>
+    <div class="kpi"><b>708</b><small>${tr("Record rows · all four datasets","Baris data · empat dataset")}</small></div>
+    <div class="kpi"><b>34</b><small>${tr("Logged organizational activities","Catatan kegiatan organisasi")}</small></div></div>
+   <div class="year-track">
+    ${[[2022,238],[2023,79],[2024,171],[2025,220]].map(([yr,num])=>`<div><b>${yr}</b><strong style="display:block;font-size:19px">${num}</strong><small>${tr("Record rows","Baris data")}</small></div>`).join("")}
+   </div>
+   <div class="bars">${[[2022,238],[2023,79],[2024,171],[2025,220]].map(([yr,n])=>`
+    <div class="bar"><span>${yr}</span><div class="track"><div class="fill" style="width:${(n/238*100).toFixed(1)}%"></div></div><strong>${n}</strong></div>
+   `).join("")}</div>
+   <p class="note">${tr(
+    "Counts are record rows from four annual source spreadsheets: 238 (2022), 79 (2023), 171 (2024), and 220 (2025), totaling 708 records. The data contain repeated names; therefore, 708 is not asserted to be unique individuals. Personal details remain private.",
+    "Angka merupakan jumlah baris data empat spreadsheet tahunan: 238 (2022), 79 (2023), 171 (2024), dan 220 (2025), total 708 catatan. Ada pengulangan nama sehingga 708 tidak dinyatakan sebagai jumlah individu unik. Data pribadi tetap privat."
+   )}</p>
+   <button class="btn" type="button" data-role="kbmsvice">${tr("Related leadership experience","Pengalaman kepemimpinan terkait")} ↗</button>`;
+ }else $("#storyView").innerHTML=specializedStoryHTML2026(story);
+}
+renderStories=function(){
+ if(["djp","carikosku","kbmsyears"].includes(story))renderStoriesSpecial2026();
+ else if(story==="career"){
+  originalRenderStories2026();
+  const tl=$("#storyView .timeline");
+  if(tl){
+   const target=tl.querySelectorAll(":scope > div")[4];
+   if(target)target.innerHTML=`<b>2025</b>${tr(
+    "DJP, DBE, SCBD, and Big Data Laboratory (Sep 2025–Jan 2026).",
+    "DJP, DBE, SCBD dan Laboratorium Big Data (Sep 2025–Jan 2026)."
+   )}`;
+  }
+ }else originalRenderStories2026();
+};
+
+let galleryRole2026="";
+const baseRenderAll2026=renderAll;
+renderAll=function(){
+ baseRenderAll2026();
+ renderAwardCards2026();
+ renderCommitteeCerts2026();
+ renderGallery2026();
+ renderAcademic2026();
+ renderTicker2026();
+ renderHeroContacts2026();
+};
+const baseGalleryRender2026=renderGallery2026;
+renderGallery2026=function(){
+ baseGalleryRender2026();
+ if(galleryRole2026){
+  const items=UPDATED_GALLERY.filter(x=>x.role===galleryRole2026);
+  const original=$("#galleryGrid");
+  if(items.length){
+   original.innerHTML=items.map(x=>{
+    const i=UPDATED_GALLERY.indexOf(x);
+    return `<article class="photo-card"><div class="photo">
+     <img loading="lazy" src="${safe(x.src)}" alt="${safe(x.title)}"></div>
+     <div class="content"><span class="eyebrow">${safe(renderFilter2026(x.cat))}</span><h3>${safe(x.title)}</h3>
+      <p>${safe(tr(x.descEN,x.descID))}</p>
+      <button class="btn" type="button" data-gallery-photo="${i}">${tr("Open photo & context","Buka foto & konteks")} ↗</button>
+     </div></article>`;
+   }).join("");
+   $("#galleryFilters").insertAdjacentHTML("afterbegin",`<button class="filter active" type="button" data-gallery-clear="1">${tr("Show all gallery photos","Tampilkan semua foto")} ✕</button>`);
+  }
+ }
+};
+function setupEnhancedWebsite2026(){
+ const soundBtn=$("#sound"),music=$("#bgMusic");
+ soundBtn.setAttribute("aria-label",tr("Play or pause original upbeat instrumental","Putar atau hentikan musik instrumental energik orisinal"));
+ const musicToggle=async()=>{
+  if(!music.paused){
+   music.pause();soundBtn.textContent="♫";
+   soundBtn.setAttribute("aria-pressed","false");
+   return;
+  }
+  try{
+   await music.play();
+   soundBtn.textContent="♫ ●";
+   soundBtn.setAttribute("aria-pressed","true");
+  }catch(err){
+   toast(tr("Audio could not start; use the local web server and click again.","Audio tidak dapat diputar; gunakan Live Server dan klik lagi."));
+   console.error("Music playback:",err);
+  }
+ };
+ soundBtn.addEventListener("click",musicToggle);
+ music.addEventListener("ended",()=>{
+  soundBtn.textContent="♫";
+  soundBtn.setAttribute("aria-pressed","false");
+ });
+ $("#quickContactToggle").addEventListener("click",()=>{
+  const el=$("#quickContact");
+  el.hidden=!el.hidden;
+  $("#quickContactToggle").setAttribute("aria-expanded",String(!el.hidden));
+ });
+ document.addEventListener("click",e=>{
+  if(!e.target.closest("#heroActions")&&!e.target.closest("#quickContact")){
+   $("#quickContact").hidden=true;
+   $("#quickContactToggle").setAttribute("aria-expanded","false");
+  }
+ });
+ document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+   $("#quickContact").hidden=true;
+   $("#quickContactToggle").setAttribute("aria-expanded","false");
+  }
+ });
+ $("#study").addEventListener("click",()=>academicDetails2026("diploma"));
+ $("#academicNext").addEventListener("click",()=>{
+  activeAcademic=(activeAcademic+1)%ACADEMIC_DECK.length;renderAcademic2026();
+ });
+ let academicPaused=false;
+ const academic=$("#academicCarousel");
+ ["mouseenter","focusin"].forEach(name=>academic.addEventListener(name,()=>academicPaused=true));
+ academic.addEventListener("mouseleave",()=>academicPaused=false);
+ academic.addEventListener("focusout",e=>{if(!academic.contains(e.relatedTarget))academicPaused=false});
+ if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  setInterval(()=>{if(!document.hidden&&!academicPaused){
+   activeAcademic=(activeAcademic+1)%ACADEMIC_DECK.length;renderAcademic2026();
+  }},5400);
+ }
+ $("#expSearch").addEventListener("input",()=>renderRoles());
+ $("#expSort").addEventListener("change",()=>renderRoles());
+ typewrite2026();
+ document.addEventListener("click",e=>{
+  const btn=e.target.closest("button"); if(!btn)return;
+  const d=btn.dataset;
+  if(d.galleryFilter){
+   galleryRole2026="";galleryFilter2026=d.galleryFilter;renderGallery2026();return;
+  }
+  if(d.galleryClear){galleryRole2026="";galleryFilter2026="All";renderGallery2026();return;}
+  if(d.galleryPhoto!==undefined){showGalleryPhoto2026(Number(d.galleryPhoto));return;}
+  if(d.galleryRole){
+   galleryRole2026=d.galleryRole;
+   galleryFilter2026="All";
+   close();renderGallery2026();
+   const target=$("#gallery");
+   target.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});
+   return;
+  }
+  if(d.academicStep!==undefined){activeAcademic=Number(d.academicStep);renderAcademic2026();return;}
+  if(d.academicDetail){academicDetails2026(d.academicDetail);return;}
+  if(d.asset){showAsset2026(d.asset,d.assetTitle||"Evidence",tr("Redacted documentary preview.","Pratinjau dokumen disamarkan."));return;}
+  if(d.projectPreview!==undefined){showProject2026(Number(d.projectPreview));return;}
+  if(d.awardPreview!==undefined){showAward2026(Number(d.awardPreview));return;}
+  if(d.profCert!==undefined){
+   const x=UPDATED_CERTS[Number(d.profCert)];
+   if(x)showAsset2026(`assets/preview_${x.key}.webp`,x.title,
+    tr(x.descEN,x.descID));return;
+  }
+  if(d.committeeFilter){
+   committeeFilter2026=d.committeeFilter;renderCommitteeCerts2026();return;
+  }
+  if(d.eventPreview){
+   const x=UPDATED_EVENT_DOCS.find(z=>z.key===d.eventPreview);
+   if(x)showAsset2026(`assets/preview_${x.key}.webp`,x.title,
+    tr("Role or event certificate preview; identifiers withheld.","Pratinjau sertifikat kegiatan; identitas sensitif disamarkan."));
+   return;
+  }
+ });
+}
+if(document.readyState==="loading"){
+ document.addEventListener("DOMContentLoaded",setupEnhancedWebsite2026,{once:true});
+}else setupEnhancedWebsite2026();
+</script><script>
+// Verified KBMS annual spreadsheet record counts, not unique individuals.
+(function(){
+ const counts=[238,79,171,220], years=["2022","2023","2024","2025"];
+ const holder=document.getElementById("kbmsChart");
+ if(!holder)return;
+ const escText=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+ function draw(type){
+  const max=250,base=188,scale=145/max;
+  let svg='<svg viewBox="0 0 460 235" role="presentation" aria-hidden="true"><line x1="24" y1="188" x2="440" y2="188" stroke="#446b70" stroke-width="1"/>';
+  [100,200].forEach(v=>{let y=base-v*scale;svg+=`<line x1="24" y1="${y}" x2="440" y2="${y}" stroke="#315158" stroke-dasharray="4 6"/>`});
+  if(type==="line"){
+   const pts=counts.map((v,i)=>`${82+i*105},${base-v*scale}`).join(" ");
+   svg+=`<polyline points="${pts}" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
+   counts.forEach((v,i)=>{let x=82+i*105,y=base-v*scale;svg+=`<circle cx="${x}" cy="${y}" r="6" fill="#2DD4BF" stroke="#071518" stroke-width="2"/><text class="value" x="${x}" y="${y-14}" text-anchor="middle">${v}</text>`});
+  }else{
+   counts.forEach((v,i)=>{let x=51+i*105,h=v*scale;svg+=`<rect x="${x}" y="${base-h}" width="62" height="${h}" rx="9" fill="#2DD4BF" opacity="${.68+i*.09}"/><text class="value" x="${x+31}" y="${base-h-12}" text-anchor="middle">${v}</text>`});
+  }
+  years.forEach((y,i)=>svg+=`<text x="${82+i*105}" y="213" text-anchor="middle">${escText(y)}</text>`);
+  holder.innerHTML=svg+"</svg>";
+ }
+ document.querySelectorAll("[data-kbms-chart]").forEach(btn=>btn.addEventListener("click",()=>{
+  document.querySelectorAll("[data-kbms-chart]").forEach(b=>{b.classList.toggle("selected",b===btn);b.setAttribute("aria-pressed",String(b===btn))});
+  draw(btn.dataset.kbmsChart);
+ }));
+ draw("bars");
+})();
+</script>
+</body>
+</html>
