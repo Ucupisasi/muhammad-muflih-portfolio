@@ -1868,6 +1868,108 @@ dialog::backdrop {
 .mmn-yec-modal-cover .mmn-yec-center strong{font-size:38px;}
 @media (max-width:640px){#projectGrid .mmn-yec-project-cover .mmn-yec-art{padding:16px 14px;padding-right:23%;}#projectGrid .mmn-yec-project-cover .mmn-yec-center strong{font-size:26px;}.mmn-yec-bottom>span:last-child{font-size:7px;letter-spacing:.06em;}.mmn-yec-modal-cover{height:220px;}.mmn-yec-modal-cover .mmn-yec-art{padding:19px 23px;min-height:200px;}.mmn-yec-modal-cover .mmn-yec-center strong{font-size:28px;}}
 </style>
+
+<style id="mmn-targeted-polish-2026">
+/* Narrow update: spacing, rotating focus, KBMS evidence, research links, and visual storytelling. */
+@media(min-width:901px){
+ #home.hero{min-height:0;padding-top:112px;padding-bottom:35px;align-items:center}
+ #home .hero-grid{gap:34px}
+ #about.section{padding-top:60px}
+}
+@media(max-width:900px){#home.hero{min-height:0;padding-top:104px;padding-bottom:25px}#about.section{padding-top:52px}}
+@media(max-width:620px){#home.hero{padding-top:93px;padding-bottom:20px}}
+#about .about-grid{align-items:stretch}
+#about .about-grid>.about-card{align-self:stretch;display:flex;flex-direction:column;min-width:0;min-height:0}
+#about .about-grid>.about-card:nth-child(2) .about-stats{margin-top:auto;padding-top:22px}
+#about .about-grid>.about-card:nth-child(2)>a.btn{margin-top:14px}
+#about .mmn-focus-wide{margin:17px 0 0;overflow:hidden;border:1px solid rgba(45,212,191,.32);
+ border-radius:19px;background:linear-gradient(145deg,#0d2d33,#081c21)}
+#about #focusViz2026 .mmn-focus-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:17px 20px 0}
+#about #focusViz2026 .mmn-focus-tabs button{min-width:0;font-size:11px;line-height:1.4;white-space:normal;transition:border-color .25s,background .25s,transform .25s}
+#about #focusViz2026 .mmn-focus-tabs button[aria-selected="true"]{box-shadow:0 5px 17px rgba(45,212,191,.12)}
+#about #focusViz2026 .mmn-dv-head{padding:17px 23px 0}
+#about #focusViz2026 .mmn-dv-head h4{font-size:clamp(19px,2.4vw,25px);margin:6px 0}
+#about #focusViz2026 .mmn-dv-canvas{margin:13px 19px 0;min-height:205px;max-height:290px;display:flex;align-items:center;justify-content:center}
+#about #focusViz2026 .mmn-dv-canvas > *{width:100%}
+#about #focusViz2026 .mmn-dv-foot{margin:12px 20px 18px}
+#about #focusViz2026 .mmn-dv-analytics-hero{padding:17px}
+#about #focusViz2026 .mmn-dv-gov-svg{max-height:240px}
+#about #focusViz2026 .mmn-dv-program-svg{max-height:140px}
+#about .about-insight{min-height:0}
+@media(max-width:750px){#about #focusViz2026 .mmn-focus-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#about #focusViz2026 .mmn-dv-canvas{max-height:none;min-height:0}}
+#storyView .mmn-kbms-cohort-track>div strong{display:block;color:#eaf9f5;font-size:23px;line-height:1.3;margin-top:4px}
+#storyView .mmn-kbms-total{padding:11px 14px;margin-top:0;border-left:2px solid var(--mint);background:rgba(45,212,191,.06);font-size:12px}
+.mmn-kbms-leadership-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:19px 0 0}
+.mmn-kbms-leadership-grid article{display:flex;flex-direction:column;gap:9px;padding:16px;border:1px solid rgba(45,212,191,.19);border-radius:14px;background:rgba(45,212,191,.045)}
+.mmn-kbms-leadership-grid span{font:700 10px monospace;letter-spacing:.09em;color:var(--mint)}
+.mmn-kbms-leadership-grid h4{font-size:15px;margin:0;color:#ecfff9}
+.mmn-kbms-leadership-grid p{font-size:12px;line-height:1.7;margin:0 0 4px}
+.mmn-kbms-leadership-grid .btn{margin-top:auto}
+@media(max-width:620px){.mmn-kbms-leadership-grid{grid-template-columns:1fr}}
+.mmn-research-archive{margin-top:27px;padding:23px;border:1px solid rgba(45,212,191,.32);border-radius:20px;background:linear-gradient(145deg,#102d33,#081d22)}
+.mmn-research-archive[hidden]{display:none}
+.mmn-research-archive header{display:flex;gap:12px;justify-content:space-between;align-items:end;margin-bottom:17px}
+.mmn-research-archive header h3{font-size:clamp(19px,2.5vw,25px);line-height:1.3;margin:5px 0}
+.mmn-research-archive header p{color:#b7d0c9;font-size:12px;margin:0}
+.mmn-research-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.mmn-research-card{display:flex;flex-direction:column;text-align:left;gap:7px;background:#0e2b30;border:1px solid rgba(45,212,191,.22);border-radius:13px;padding:11px;color:var(--text);cursor:pointer;min-width:0;transition:transform .25s,border-color .25s}
+.mmn-research-card:hover,.mmn-research-card:focus-visible{transform:translateY(-4px);border-color:var(--mint)}
+.mmn-research-card img,.mmn-research-yec-thumbnail{width:100%;height:90px;object-fit:cover;border-radius:9px;background:#174148}
+.mmn-research-yec-thumbnail{display:flex;align-items:center;justify-content:center;gap:11px;padding:10px;background:linear-gradient(115deg,#0d523f,#102f39);color:#d7f4e8}
+.mmn-research-yec-thumbnail b{color:#9ff8c1;font:900 26px Arial,sans-serif}
+.mmn-research-yec-thumbnail span{font-size:10px;line-height:1.4;max-width:110px}
+.mmn-research-card small{color:var(--mint);letter-spacing:.1em;font:700 10px monospace}
+.mmn-research-card strong{font-size:12px;line-height:1.45}
+.mmn-research-card span{margin-top:auto;color:#c8e5de;font-size:11px}
+@media(max-width:1020px){.mmn-research-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.mmn-research-archive{padding:15px}.mmn-research-grid{grid-template-columns:1fr 1fr}.mmn-research-card img{height:74px}}
+#projectGrid .mmn-target-evidence{animation:mmn-target-pulse 1.25s ease 2;border-color:var(--mint);box-shadow:0 0 0 3px rgba(45,212,191,.22)}
+@keyframes mmn-target-pulse{50%{box-shadow:0 0 0 8px rgba(45,212,191,.1)}}
+/* Visual evidence: fewer panels, clearer links, sourced inventory counts. */
+.mmn-evidence-studio .mmn-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;perspective:1100px}
+.mmn-evidence-panel{min-width:0;position:relative;border:1px solid rgba(45,212,191,.26);border-radius:20px;padding:23px;background:linear-gradient(145deg,rgba(20,53,60,.94),rgba(8,27,32,.95));transform-style:preserve-3d;will-change:transform;transition:transform .28s ease,border-color .25s,box-shadow .25s}
+.mmn-evidence-panel:hover{border-color:rgba(45,212,191,.56);box-shadow:0 18px 50px rgba(0,0,0,.24)}
+.mmn-evidence-panel.wide{grid-column:1/-1;overflow:hidden;padding:25px 29px}
+.mmn-evidence-kicker{font:700 10px monospace;letter-spacing:.14em;color:var(--mint)}
+.mmn-evidence-panel h4{font-size:clamp(19px,2.1vw,26px);margin:7px 0 12px;line-height:1.24}
+.mmn-evidence-panel p{color:#b8d5ce;font-size:12px;line-height:1.7;margin:0 0 15px}
+.mmn-evidence-hero-row{display:grid;grid-template-columns:minmax(220px,1.1fr) minmax(350px,1.3fr);gap:20px;align-items:center}
+.mmn-evidence-hero-row svg{display:block;width:100%;max-height:235px;overflow:visible}
+.mmn-evidence-links{display:flex;flex-wrap:wrap;gap:8px}
+.mmn-evidence-links button,.mmn-evidence-explore{cursor:pointer;border:1px solid rgba(45,212,191,.36);border-radius:999px;background:rgba(45,212,191,.08);color:#d9f6eb;padding:9px 13px;font-size:11px;font-weight:700}
+.mmn-evidence-links button:hover,.mmn-evidence-links button:focus-visible,.mmn-evidence-explore:hover{background:var(--mint);color:#071518}
+.mmn-ev-line{stroke:#42c6bc;stroke-width:1.5;stroke-dasharray:7 8;animation:mmn-evidence-dash 18s linear infinite}
+@keyframes mmn-evidence-dash{to{stroke-dashoffset:-300}}
+.mmn-evidence-node{fill:#153c42;stroke:#389b95;stroke-width:1.3}
+.mmn-evidence-word{font:700 12px 'Plus Jakarta Sans',sans-serif;fill:#e2f7f1}
+.mmn-evidence-root{fill:#2dd4bf;font:800 12px 'Plus Jakarta Sans',sans-serif}
+.mmn-evidence-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.mmn-evidence-ring{height:154px;width:154px;border-radius:50%;position:relative;display:grid;place-items:center;flex:none;box-shadow:0 0 24px rgba(45,212,191,.08)}
+.mmn-evidence-ring:before{content:"";position:absolute;inset:30px;border-radius:50%;background:#092126}
+.mmn-evidence-ring strong{position:relative;font-size:34px;color:#eefdf9}
+.mmn-evidence-legend{display:flex;flex:1;flex-direction:column;gap:7px;min-width:155px}
+.mmn-evidence-legend button{display:flex;gap:9px;align-items:center;justify-content:space-between;text-align:left;border:1px solid transparent;border-radius:8px;background:transparent;color:#d4e9e3;padding:7px;font-size:11px;cursor:pointer}
+.mmn-evidence-legend button:hover{background:rgba(45,212,191,.12);border-color:rgba(45,212,191,.24)}
+.mmn-evidence-legend i{width:9px;height:9px;border-radius:3px;display:inline-block;margin-right:5px}
+.mmn-evidence-bars{display:grid;gap:10px;margin:20px 0}
+.mmn-evidence-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,110px) 24px;gap:10px;align-items:center}
+.mmn-evidence-bar label{font-size:11px;color:#dfede8}
+.mmn-evidence-bar .track{height:12px;background:#082026;border-radius:999px;overflow:hidden}
+.mmn-evidence-bar .fill{height:100%;display:block;background:linear-gradient(90deg,#167d79,#2dd4bf);border-radius:999px;transition:width .8s ease}
+.mmn-evidence-bar b{color:var(--mint);font-size:13px;text-align:right}
+.mmn-evidence-meta{font-size:10px;color:#9ecfc2;margin-top:8px}
+@media(max-width:1000px){.mmn-evidence-hero-row{grid-template-columns:1fr}.mmn-evidence-hero-row svg{max-width:540px;margin:auto}}
+@media(max-width:700px){.mmn-evidence-studio .mmn-evidence-grid{grid-template-columns:1fr}.mmn-evidence-panel.wide{grid-column:auto;padding:18px}.mmn-evidence-panel{padding:18px}.mmn-evidence-hero-row{gap:8px}}
+@media(prefers-reduced-motion:reduce){.mmn-ev-line{animation:none}.mmn-evidence-panel,.mmn-research-card{transition:none}}
+/* Optional featured-tools rotation leaves existing searchable/filterable tool grid intact. */
+.mmn-tool-spotlight{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 19px;margin:15px 0 18px;border:1px solid rgba(45,212,191,.23);border-radius:15px;background:linear-gradient(120deg,#0d2b30,#123940);min-height:91px}
+.mmn-tool-spotlight small{font:700 10px monospace;letter-spacing:.12em;color:#2dd4bf}
+.mmn-tool-spotlight h3{font-size:18px;margin:4px 0 3px}
+.mmn-tool-spotlight p{color:#b9d3ca;font-size:11px;margin:0}
+.mmn-tool-spotlight-controls{display:flex;gap:7px}
+.mmn-tool-spotlight-controls button{cursor:pointer;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.25);border-radius:9px;color:#dbf9f0;padding:8px 10px;min-width:35px}
+.mmn-tool-spotlight-controls button:hover{background:var(--mint);color:#071518}
+</style>
 </head>
 <body>
 <canvas aria-hidden="true" id="network"></canvas>
@@ -2050,15 +2152,6 @@ dialog::backdrop {
 <b data-i="exploreAreas">Explore my experience areas</b>
 <div class="filters" id="aboutTabs"></div>
 <div aria-live="polite" class="about-insight" id="aboutInsight"></div>
- <div class="mmn-about-milestones" aria-label="Selected professional milestones">
-  <div class="mmn-about-milestones-title"><span data-i="mmnMilestoneHeading">Selected milestones</span><span>2022 — 2026</span></div>
-  <div class="mmn-about-rail">
-   <a href="#education"><span>2022</span><b data-i="mmnMilestone2022">Undergraduate study</b></a>
-   <a href="#experience"><span>2023</span><b>CariKosKu</b></a>
-   <a href="#experience"><span>2025</span><b data-i="mmnMilestone2025">Tax administration</b></a>
-   <a href="#projects"><span>2026</span><b data-i="mmnMilestone2026">IEEE publication</b></a>
-  </div>
- </div>
 </article>
 <article class="panel about-card">
 <span class="eyebrow" data-i="identity">
@@ -2069,7 +2162,7 @@ dialog::backdrop {
           Capabilities developed through professional responsibilities,
           research, academic learning and organizational work.
         </p>
-<div class="pills" id="focusPills"></div><div id="focusViz2026" class="mmn-focus-viz" aria-live="polite"></div>
+<div class="pills" id="focusPills"></div>
 <div class="about-stats">
 <div>
 <b>3.78</b>
@@ -2089,6 +2182,7 @@ dialog::backdrop {
         </a>
 </article>
 </div>
+<div class="mmn-focus-wide" id="focusViz2026" aria-live="polite" aria-label="Professional focus — four rotating topics"></div>
 </div>
 </section><section class="section" id="education">
  <div class="wrap">
@@ -2158,6 +2252,7 @@ dialog::backdrop {
 <div class="filters" id="expFilters"></div>
 <p aria-live="polite" class="count" id="expCount"></p>
 <div class="experience-grid" id="expGrid"></div>
+<div id="researchProjectArchive2026" class="mmn-research-archive" hidden aria-label="Related research and project deliverables"></div>
 </div>
 </section><section class="section" id="impact">
 <div class="wrap">
@@ -2183,37 +2278,12 @@ dialog::backdrop {
   <div class="mmn-impact-index-grid" id="impactRoleIndexList2026"></div>
  </div>
 </details>
-<div class="portfolio-visuals" aria-label="Additional evidence-based visualizations">
-  <div class="visuals-intro"><span class="eyebrow">VISUAL EVIDENCE / 2022–2026</span>
-    <h3>Selected records, visualized responsibly.</h3>
-    <p>Charts use documented record counts. Other panels show distinct activity indicators or illustrative workflows—not comparable performance scores.</p></div>
-  <div class="visuals-grid">
-    <article class="visual-card">
-      <div class="visual-card-head"><div><span class="visual-kicker">01 / ORGANIZATION</span><h4>KBMS records · 2022–2025</h4></div><div class="chart-switch" role="group" aria-label="Chart type"><button class="selected" type="button" data-kbms-chart="bars">Bars</button><button type="button" data-kbms-chart="line">Trend</button></div></div>
-      <div id="kbmsChart" class="kbms-chart" role="img" aria-label="KBMS annual spreadsheet records: 238 in 2022, 79 in 2023, 171 in 2024 and 220 in 2025"></div>
-      <p class="visual-footnote">708 spreadsheet rows across four years; these are <strong>records, not unique people</strong>.</p>
-    </article>
-    <article class="visual-card">
-      <div class="visual-card-head"><div><span class="visual-kicker">02 / OPERATIONAL EXPERIENCE</span><h4>Selected work indicators</h4></div></div>
-      <div class="evidence-metrics">
-        <div><strong>50+</strong><span>DJP · administrative documents handled</span></div>
-        <div><strong>300+</strong><span>CariKosKu · accommodation partner records</span></div>
-        <div><strong>82</strong><span>Big Data Lab · students across two classes</span></div>
-        <div><strong>11</strong><span>Big Data Lab · practical modules</span></div>
-      </div>
-      <p class="visual-footnote">Different measures and settings; figures are shown separately rather than added together.</p>
-    </article>
-    <article class="visual-card">
-      <div class="visual-card-head"><div><span class="visual-kicker">03 / WORKFLOW</span><h4>How I structure a task</h4></div></div>
-      <div class="workflow-visual"><div><b>01</b><span>Intake &amp; verify</span></div><i>→</i><div><b>02</b><span>Organize &amp; analyze</span></div><i>→</i><div><b>03</b><span>Coordinate &amp; report</span></div><i>→</i><div><b>04</b><span>Review &amp; improve</span></div></div>
-      <p class="visual-footnote">Illustrative working approach, not a measured performance outcome.</p>
-    </article>
-    <article class="visual-card">
-      <div class="visual-card-head"><div><span class="visual-kicker">04 / EXPERIENCE FOOTPRINT</span><h4>Experience across domains</h4></div></div>
-      <div class="domain-map"><div class="domain-core">Business<br>Management</div><span>Administration</span><span>Data &amp; Analytics</span><span>Research</span><span>Project Coordination</span><span>Organizational Leadership</span></div>
-      <p class="visual-footnote">Qualitative domain map grounded in documented roles; no invented proficiency scores.</p>
-    </article>
-  </div>
+<div class="portfolio-visuals mmn-evidence-studio" aria-label="Evidence visualizations with links to project and experience records">
+ <div class="visuals-intro"><span class="eyebrow">VISUAL EVIDENCE / 2022–2026</span>
+  <h3 data-evidence-title>Explore the work behind the numbers.</h3>
+  <p data-evidence-desc>Three views connect documented roles, completed deliverables, and the records you can open.</p>
+ </div>
+ <div id="mmnEvidenceStudio2026" class="mmn-evidence-grid"></div>
 </div>
 </div>
 </section><section class="section" id="projects">
@@ -2250,6 +2320,7 @@ dialog::backdrop {
 </div>
 <div class="filters" id="toolFilters"></div>
 <p class="count" id="toolCount"></p>
+<div id="mmnToolSpotlight2026" class="mmn-tool-spotlight" aria-live="off"></div>
 <div class="tools-grid" id="toolsGrid"></div>
 </div>
 </section><section class="section" id="credentials">
@@ -2488,8 +2559,8 @@ const I = {
   focus:["Professional Focus","Fokus Profesional"],
 
   focusSub:[
-    "Capabilities developed through professional responsibilities, research, academic learning and organizational work.",
-    "Kemampuan yang dikembangkan melalui tanggung jawab profesional, penelitian, pembelajaran akademik, dan kegiatan organisasi."
+    "Four areas connect my administrative work, data practice, research, and project coordination.",
+    "Empat bidang yang menghubungkan pekerjaan administrasi, pengolahan data, riset, dan koordinasi proyek saya."
   ],
 
   gpa:["GPA / 4.00","IPK / 4,00"],
@@ -3585,10 +3656,6 @@ const STORY_TABS = [
     "Financial records","Catatan keuangan"
   ],
   [
-    "kbms","KBMS","KBMS",
-    "Leadership","Kepemimpinan"
-  ],
-  [
     "metkuan","Quantitative Methods","Metode Kuantitatif",
     "Practicum topics","Materi praktikum"
   ],
@@ -3622,8 +3689,8 @@ const STORY_DATA = {
       ["11","Modules","Modul"]
     ],
     [
-      "40 MCS-02 students and 42 SSBD-01 students. These counts describe class coverage, not learning outcomes.",
-      "40 mahasiswa MCS-02 dan 42 mahasiswa SSBD-01. Angka ini menunjukkan cakupan kelas, bukan hasil belajar."
+      "Practicum support covered 40 students in MCS-02 and 42 in SSBD-01.",
+      "Sebanyak 40 mahasiswa MCS-02 dan 42 mahasiswa SSBD-01 mengikuti cakupan pendampingan praktikum saya."
     ],
     "bigdata"
   ],
@@ -3643,8 +3710,8 @@ const STORY_DATA = {
       ["6","Reporting sheets","Lembar laporan"]
     ],
     [
-      "Committee records, not audited financial outcomes. The difference is not reported as verified net profit.",
-      "Catatan panitia, bukan hasil audit. Selisih angka tidak dinyatakan sebagai laba bersih terverifikasi."
+      "Figures come from six MATCHA committee reporting sheets.",
+      "Data pemasukan dan pengeluaran diambil dari enam lembar pelaporan panitia MATCHA."
     ],
     "matcha"
   ],
@@ -3685,8 +3752,8 @@ const STORY_DATA = {
       ["2","Sessions","Pertemuan"]
     ],
     [
-      "39 enrolled students does not mean 39 attended every session.",
-      "39 mahasiswa terdaftar tidak berarti seluruhnya hadir pada setiap pertemuan."
+      "Thirty-nine students were enrolled in the quantitative methods practicum.",
+      "Sebanyak 39 mahasiswa terdaftar pada praktikum Metode Kuantitatif."
     ],
     "metkuan"
   ],
@@ -3706,8 +3773,8 @@ const STORY_DATA = {
       ["2025–26","Period","Periode"]
     ],
     [
-      "Five is the division team size; 11 is outreach coverage, not recruitment conversion.",
-      "Lima adalah jumlah anggota divisi; sebelas adalah cakupan sosialisasi, bukan hasil rekrutmen."
+      "The division had five team members and reached eleven specialization classes.",
+      "Divisi terdiri atas lima anggota dan melakukan sosialisasi ke sebelas kelas peminatan."
     ],
     "scbd"
   ],
@@ -3727,8 +3794,8 @@ const STORY_DATA = {
       ["IEEE","Publication","Publikasi"]
     ],
     [
-      "Not a representation of continuous full-time employment.",
-      "Tidak menunjukkan pekerjaan penuh waktu yang berlangsung tanpa jeda."
+      "The timeline includes academic and professional activities with overlapping periods.",
+      "Linimasa memuat kegiatan akademik dan profesional dengan periode yang dapat beririsan."
     ],
     "dbe"
   ],
@@ -3748,8 +3815,8 @@ const STORY_DATA = {
       ["2","Placements","Pengalaman"]
     ],
     [
-      "Different record types should not be added into one productivity metric.",
-      "Jenis catatan yang berbeda tidak boleh dijumlahkan menjadi satu ukuran produktivitas."
+      "Tax documents and accommodation partner records came from separate assignments.",
+      "Dokumen perpajakan dan data mitra akomodasi berasal dari dua penugasan yang berbeda."
     ],
     "djp"
   ]
@@ -4469,21 +4536,21 @@ function setupNetwork() {
 
     const count = Math.max(
       28,
-      Math.min(75,Math.floor(width*height/16500))
+      Math.min(92,Math.floor(width*height/13500))
     );
 
     nodes = Array.from({length:count},() => ({
       x:Math.random()*width,
       y:Math.random()*height,
-      vx:(Math.random()-.5)*1,
-      vy:(Math.random()-.5)*1
+      vx:(Math.random()-.5)*1.35,
+      vy:(Math.random()-.5)*1.35
     }));
   }
 
   function draw(move) {
     context.clearRect(0,0,width,height);
 
-    const radius = width<650 ? 130 : 170;
+    const radius = width<650 ? 145 : 185;
 
     for(let i=0;i<nodes.length;i++) {
       const a = nodes[i];
@@ -5419,7 +5486,7 @@ const originalRenderStories2026=renderStories;
 STORY_TABS.splice(1,0,
  ["djp","Tax Administration","Administrasi Pajak","50+ document records","50+ dokumen"],
  ["carikosku","CariKosKu","CariKosKu","300+ partner records","300+ data mitra"],
- ["kbmsyears","KBMS 2022–2025","KBMS 2022–2025","Four annual data sets","Empat dataset tahunan"]
+ ["kbmsyears","KBMS Leadership","KBMS Kepemimpinan","2022–2025 · 708 records","2022–2025 · 708 entri"]
 );
 function specializedStoryHTML2026(key){
  const x={
@@ -5455,24 +5522,29 @@ function renderStoriesSpecial2026(){
  data-story="${x[0]}" aria-pressed="${story===x[0]}"><b>${safe(tr(x[1],x[2]))}</b><small>${safe(tr(x[3],x[4]))}</small></button>`).join("");
  if(story==="kbmsyears"){
   $("#storyView").innerHTML=`
-   <span class="eyebrow">${tr("DATA COVERAGE","CAKUPAN DATA")}</span>
-   <h3>${tr("KBMS Cohort Records · 2022–2025","Catatan Angkatan KBMS · 2022–2025")}</h3>
-   <p>${tr("Four annual membership spreadsheets exist in the uploaded internal archive.",
-   "Empat spreadsheet data keanggotaan tahunan tersedia di arsip internal yang diunggah.")}</p>
-   <div class="kpis"><div class="kpi"><b>4</b><small>${tr("Annual source files","File sumber tahunan")}</small></div>
-    <div class="kpi"><b>708</b><small>${tr("Record rows · all four datasets","Baris data · empat dataset")}</small></div>
-    <div class="kpi"><b>34</b><small>${tr("Logged organizational activities","Catatan kegiatan organisasi")}</small></div></div>
-   <div class="year-track">
-    ${[[2022,238],[2023,79],[2024,171],[2025,220]].map(([yr,num])=>`<div><b>${yr}</b><strong style="display:block;font-size:19px">${num}</strong><small>${tr("Record rows","Baris data")}</small></div>`).join("")}
+   <span class="eyebrow">${tr("ORGANIZATION & LEADERSHIP","ORGANISASI & KEPEMIMPINAN")}</span>
+   <h3>${tr("KBMS Leadership · 2022–2025","KBMS Kepemimpinan · 2022–2025")}</h3>
+   <p>${tr("Membership record management, cohort coordination, and organizational programs across two KBMS roles.",
+    "Pengelolaan data keanggotaan, koordinasi angkatan, dan pelaksanaan program organisasi melalui dua peran di KBMS.")}</p>
+   <div class="kpis">
+    <div class="kpi"><b>708</b><small>${tr("Entries · four annual datasets","Entri · empat dataset tahunan")}</small></div>
+    <div class="kpi"><b>34/34</b><small>${tr("Programs completed in 2024–25","Program terlaksana periode 2024–25")}</small></div>
+    <div class="kpi"><b>8/57</b><small>${tr("UKM ranking · collective award","Peringkat UKM · penghargaan organisasi")}</small></div>
    </div>
-   <div class="bars">${[[2022,238],[2023,79],[2024,171],[2025,220]].map(([yr,n])=>`
-    <div class="bar"><span>${yr}</span><div class="track"><div class="fill" style="width:${(n/238*100).toFixed(1)}%"></div></div><strong>${n}</strong></div>
-   `).join("")}</div>
-   <p class="note">${tr(
-    "Counts are record rows from four annual source spreadsheets: 238 (2022), 79 (2023), 171 (2024), and 220 (2025), totaling 708 records. The data contain repeated names; therefore, 708 is not asserted to be unique individuals. Personal details remain private.",
-    "Angka merupakan jumlah baris data empat spreadsheet tahunan: 238 (2022), 79 (2023), 171 (2024), dan 220 (2025), total 708 catatan. Ada pengulangan nama sehingga 708 tidak dinyatakan sebagai jumlah individu unik. Data pribadi tetap privat."
-   )}</p>
-   <button class="btn" type="button" data-role="kbmsvice">${tr("Related leadership experience","Pengalaman kepemimpinan terkait")} ↗</button>`;
+   <div class="year-track mmn-kbms-cohort-track">
+    ${[[2022,238],[2023,79],[2024,171],[2025,220]].map(([yr,num])=>`<div><b>${yr}</b><strong>${num}</strong><small>${tr("Entries","Entri")}</small></div>`).join("")}
+   </div>
+   <p class="mmn-kbms-total">${tr("Four annual datasets: 238 + 79 + 171 + 220 = 708 entries.",
+    "Empat dataset tahunan: 238 + 79 + 171 + 220 = 708 entri.")}</p>
+   <div class="mmn-kbms-leadership-grid">
+    <article><span>${tr("COHORT COORDINATION","KOORDINASI ANGKATAN")}</span><h4>${tr("Sulawesi 2022 Cohort","Angkatan Sulawesi 2022")}</h4>
+     <p>${tr("Membership records and coordination with seven faculty representatives.","Pendataan anggota serta koordinasi melalui tujuh perwakilan fakultas.")}</p>
+     <button type="button" class="btn" data-role="kbmscohort">${tr("View cohort evidence","Lihat bukti angkatan")} ↗</button></article>
+    <article><span>${tr("ORGANIZATION MANAGEMENT","PENGELOLAAN ORGANISASI")}</span><h4>${tr("KBMS Vice Chair · 2024–25","Wakil Ketua KBMS · 2024–25")}</h4>
+     <p>${tr("34 completed programs and a collective Top 8 of 57 university student organizations.",
+      "34 program kerja tuntas dan pencapaian kolektif 8 besar dari 57 UKM universitas.")}</p>
+     <button type="button" class="btn" data-role="kbmsvice">${tr("View leadership evidence","Lihat bukti kepemimpinan")} ↗</button></article>
+   </div>`;
  }else $("#storyView").innerHTML=specializedStoryHTML2026(story);
 }
 renderStories=function(){
@@ -5881,119 +5953,7 @@ header.top .nav-right button:focus-visible {
     if (academic) academic.setAttribute("aria-label",
       "Business Management, transcript, diploma and IEEE publication previews");
 
-    const impact = document.querySelector("#impact .portfolio-visuals");
-    if (!impact || document.getElementById("mmn-extra-charts")) return;
-    const extra = document.createElement("div");
-    extra.id = "mmn-extra-charts";
-    impact.appendChild(extra);
-
-    const html = value => String(value).replace(/[&<>"']/g, c =>
-      ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-
-    const colors = ["#2DD4BF","#6DA9A4","#23575D","#3B8180","#B4D6CE"];
-    const enId = (en, id) => document.documentElement.lang === "id" ? id : en;
-
-    function render() {
-      const roles = typeof ROLES !== "undefined" ? ROLES : [];
-      const projects = typeof UPDATED_PROJECTS !== "undefined" ? UPDATED_PROJECTS : [];
-      const tools = typeof TOOLS !== "undefined" ? TOOLS : [];
-
-      // Actual counts from existing Experience records (25 entries).
-      const classes = [
-        ["Professional","Profesional"],
-        ["Research","Penelitian"],
-        ["Leadership","Kepemimpinan"],
-        ["Events","Kepanitiaan"],
-        ["Community","Sosial"]
-      ];
-      const categoryCounts = classes.map(([name]) =>
-        roles.filter(r => r[1] === name).length);
-      const total = categoryCounts.reduce((a,b) => a+b, 0);
-      let cumulative = 0;
-      const gradient = categoryCounts.map((n,i) => {
-        const from = cumulative;
-        cumulative += total ? n/total*100 : 0;
-        return `${colors[i]} ${from}% ${cumulative}%`;
-      }).join(", ");
-
-      // Actual project status groups from the current 8-entry project array.
-      const projectGroups = [
-        [enId("Published paper","Paper terpublikasi"),["ieee_paper"]],
-        [enId("Conceptual proposals","Proposal konseptual"),["pkm","ppko"]],
-        [enId("Training deliverables","Hasil pelatihan"),
-          ["talentiv_project","yec_project","digitalmarketing"]],
-        [enId("Entrepreneurship","Kewirausahaan"),["shanti","sidebites"]]
-      ];
-      const projectRows = projectGroups.map(([label,keys]) =>
-        [label,projects.filter(p => keys.includes(p.key)).length]);
-      const projectMax = Math.max(1,...projectRows.map(row => row[1]));
-
-      // Category counts are inventory only, NOT self-assessed skill levels.
-      const toolGroups = [
-        ["Microsoft Office","Microsoft Office"],
-        ["Google Workspace","Google Workspace"],
-        ["Analytics","Analitik"],
-        ["AI & Research Discovery","AI & Penelusuran Riset"],
-        ["Design","Desain"],
-        ["Research Tools","Perangkat Riset"]
-      ];
-      const toolRows = toolGroups.map(([name,id]) =>
-        [enId(name,id),tools.filter(t => t[1] === name).length]);
-      const toolMax = Math.max(1,...toolRows.map(row => row[1]));
-
-      function bars(rows,max) {
-        return rows.map(([label,n]) =>
-          `<div class="mmn-bar"><span class="mmn-bar-label">${html(label)}</span>
-            <span class="mmn-bar-track"><span class="mmn-bar-fill"
-              style="display:block;width:${n/max*100}%"></span></span>
-            <strong>${n}</strong></div>`).join("");
-      }
-
-      extra.innerHTML = `<div class="mmn-chart-grid">
-        <article class="mmn-chart-card">
-          <span class="mmn-kicker">05 / ${enId("EXPERIENCE","PENGALAMAN")}</span>
-          <h4>${enId("Experience categories","Kategori pengalaman")}</h4>
-          <div class="mmn-ring-wrap">
-            <div class="mmn-ring" role="img"
-              aria-label="${html(enId("Experience entry distribution",
-                "Distribusi entri pengalaman"))}"
-              style="background:conic-gradient(${gradient})">
-              <strong>${total}</strong>
-            </div>
-            <div class="mmn-legend">${classes.map(([en,id],i) =>
-              `<span><i style="background:${colors[i]}"></i>
-              ${html(enId(en,id))}: ${categoryCounts[i]}</span>`).join("")}</div>
-          </div>
-          <p>${enId(
-            "Counts are documented Experience entries, not years of work or unique employers.",
-            "Angka merupakan entri Experience, bukan lama kerja atau jumlah pemberi kerja unik."
-          )}</p>
-        </article>
-        <article class="mmn-chart-card">
-          <span class="mmn-kicker">06 / ${enId("PROJECT STATUS","STATUS PROYEK")}</span>
-          <h4>${enId("Project portfolio by type","Portofolio proyek menurut jenis")}</h4>
-          <div class="mmn-bars">${bars(projectRows,projectMax)}</div>
-          <p>${enId(
-            "Eight documented projects grouped by type. Proposals are not treated as deployed products.",
-            "Delapan proyek dikelompokkan menurut jenis. Proposal tidak dianggap sebagai produk yang diterapkan."
-          )}</p>
-        </article>
-        <article class="mmn-chart-card">
-          <span class="mmn-kicker">07 / ${enId("TOOL INVENTORY","INVENTARIS TOOLS")}</span>
-          <h4>${enId("Applications represented","Aplikasi yang tercatat")}</h4>
-          <div class="mmn-bars">${bars(toolRows,toolMax)}</div>
-          <p>${enId(
-            "Number of listed applications per category—not expertise, usage frequency, or proficiency ratings.",
-            "Jumlah aplikasi dalam tiap kategori—bukan tingkat keahlian, frekuensi penggunaan, atau skor kemampuan."
-          )}</p>
-        </article>
-      </div>`;
-    }
-
-    render();
-    document.addEventListener("click", e => {
-      if (e.target.closest("[data-lang]")) setTimeout(render, 0);
-    });
+    /* Visual Evidence is rendered by the dedicated evidence studio. */
   }
 
   if (document.readyState === "loading") {
@@ -6033,6 +5993,9 @@ header.top .nav-right button:focus-visible {
  }
 
  let selectedFocus = "operations";
+ let focusHoldUntil = 0;
+ let focusHovered = false;
+ let focusKeyboardInside = false;
  const focusTabs=[
   {key:"operations",en:"01 · Operations",id:"01 · Operasional"},
   {key:"analytics",en:"02 · Analytics",id:"02 · Analisis Data"},
@@ -6048,7 +6011,7 @@ header.top .nav-right button:focus-visible {
    const P={
     operations:{
      id:"01",label:["BUSINESS OPERATIONS","OPERASIONAL BISNIS"],
-     title:["From incoming records to clear handoffs","Dari dokumen masuk hingga tindak lanjut yang jelas"],
+     title:["Document checks and follow-up","Pemeriksaan dan tindak lanjut dokumen"],
      subtitle:["Document control and cross-team coordination across internship and administrative assignments.","Pengelolaan dokumen dan koordinasi lintas tim dalam pengalaman magang serta tugas administrasi."],
      visual:()=>`<div class="mmn-dv-oper" aria-label="Four-step workflow">
        <div class="mmn-dv-oper-grid">${[
@@ -6057,24 +6020,24 @@ header.top .nav-right button:focus-visible {
        <div class="mmn-dv-rail" aria-hidden="true"><span></span></div>
        <div class="mmn-dv-oper-foot"><span>${tx("Intake","Penerimaan")}</span><span>${tx("Review trail","Jejak peninjauan")}</span><span>${tx("Handoff","Serah terima")}</span></div>
      </div>`,
-     foot:["Illustrative workflow, not a measurement of processing speed or institutional authority.","Ilustrasi alur kerja, bukan ukuran kecepatan pemrosesan atau kewenangan institusi."],
+     foot:["A typical document-handling sequence drawn from administrative assignments.","Alur pengelolaan dokumen yang saya gunakan dalam pekerjaan administrasi."],
      jump:"djp"
     },
     analytics:{
      id:"02",label:["DATA & ANALYTICS","DATA & ANALISIS"],
-     title:["Different records. Different contexts.","Data berbeda, konteks berbeda."],
-     subtitle:["Verified counts from separate professional assignments. Each number keeps its own unit.","Angka dari pengalaman yang berbeda, masing-masing dengan satuannya sendiri."],
+     title:["Working with records and figures","Mengolah data dan angka kegiatan"],
+     subtitle:["Documented figures from the tax office, accommodation data work, and laboratory assistance.","Angka dari pekerjaan administrasi perpajakan, pengelolaan data akomodasi, dan asistensi laboratorium."],
      visual:()=>`<div class="mmn-dv-analytics">
-       <div class="mmn-dv-analytics-hero"><span>${tx("LABORATORY COVERAGE","CAKUPAN LABORATORIUM")}</span><strong>82</strong><p>${tx("Big Data students · 2 classes","Mahasiswa Big Data · 2 kelas")}</p><div class="mmn-dv-class-pair"><i style="flex:40">40</i><i style="flex:42">42</i></div><small>${tx("Class counts, not a personal performance rating","Jumlah peserta per kelas, bukan nilai kemampuan pribadi")}</small></div>
+       <div class="mmn-dv-analytics-hero"><span>${tx("LABORATORY COVERAGE","CAKUPAN LABORATORIUM")}</span><strong>82</strong><p>${tx("Big Data students · 2 classes","Mahasiswa Big Data · 2 kelas")}</p><div class="mmn-dv-class-pair"><i style="flex:40">40</i><i style="flex:42">42</i></div><small>${tx("40 and 42 students in the two classes","40 dan 42 mahasiswa pada dua kelas")}</small></div>
        <div class="mmn-dv-analytics-side"><div><strong>11</strong><span>${tx("Practicum modules","Modul praktikum")}</span></div><div><strong>50+</strong><span>${tx("Tax document records","Dokumen administrasi pajak")}</span></div><div><strong>300+</strong><span>${tx("Accommodation partner records","Entri mitra akomodasi")}</span></div></div>
      </div>`,
-     foot:["Counts refer to different activities and cannot be compared as equivalent outcomes; no underlying private records are displayed.","Angka berasal dari kegiatan yang berbeda dan tidak setara untuk dibandingkan; data internal tidak ditampilkan."],
+     foot:["Each figure refers to its respective assignment and unit.","Setiap angka merujuk pada kegiatan dan satuannya masing-masing."],
      jump:"bigdata"
     },
     governance:{
      id:"03",label:["RESEARCH & GOVERNANCE","RISET & TATA KELOLA"],
      title:["Making responsibilities visible","Memperjelas hubungan tanggung jawab"],
-     subtitle:["An analytical map of the governance questions explored in VAT e-invoicing research.","Peta analitis mengenai pertanyaan tata kelola yang dikaji dalam riset e-invoicing PPN."],
+     subtitle:["The VAT e-invoicing research examined how roles, event order, evidence, and review connect.","Riset e-invoicing PPN mengkaji hubungan antara peran, urutan peristiwa, bukti, dan peninjauan."],
      visual:()=>`<div class="mmn-dv-gov">
        <svg class="mmn-dv-gov-svg" viewBox="0 0 600 340" role="img" aria-label="Conceptual governance network of roles, event order, evidence and review">
          <defs><linearGradient id="mmnGovGlow" x1="0" x2="1"><stop stop-color="#1d7579"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
@@ -6087,13 +6050,13 @@ header.top .nav-right button:focus-visible {
        </svg>
        <div class="mmn-dv-gov-tags"><span>${tx("Role boundaries","Batas peran")}</span><span>${tx("Event order","Urutan peristiwa")}</span><span>${tx("Source evidence","Bukti sumber")}</span></div>
      </div>`,
-     foot:["Conceptual research illustration. It does not represent a production tax system or confer legal authority.","Ilustrasi konseptual penelitian. Bukan sistem perpajakan produksi dan tidak menyiratkan kewenangan hukum."],
+     foot:["Conceptual map from VAT e-invoicing research: roles, sequence, source evidence, and review.","Peta konsep riset e-invoicing PPN: peran, urutan, bukti sumber, dan peninjauan."],
      jump:"dbe"
     },
     programs:{
      id:"04",label:["PROJECT COORDINATION","KOORDINASI PROYEK"],
      title:["Work moves through checkpoints","Pekerjaan berjalan melalui tahapan"],
-     subtitle:["An adaptable coordination pattern informed by committee, laboratory and organizational roles.","Pola koordinasi berdasarkan pengalaman kepanitiaan, laboratorium, dan organisasi."],
+     subtitle:["A coordination sequence I applied in committee and organizational activities.","Alur koordinasi yang saya terapkan dalam kegiatan kepanitiaan dan organisasi."],
      visual:()=>`<div class="mmn-dv-program">
        <div class="mmn-dv-program-title"><span>01 — 04</span><b>${tx("COORDINATION ROADMAP","PETA ALUR KOORDINASI")}</b></div>
        <svg viewBox="0 0 600 175" class="mmn-dv-program-svg" role="img" aria-label="Four coordination checkpoints connected along a rising route">
@@ -6103,7 +6066,7 @@ header.top .nav-right button:focus-visible {
        </svg>
        <div class="mmn-dv-program-steps">${[["Plan","Rencanakan"],["Coordinate","Koordinasi"],["Deliver","Laksanakan"],["Document","Dokumentasikan"]].map((x,i)=>`<div><small>0${i+1}</small><strong>${tx(...x)}</strong></div>`).join("")}</div>
      </div>`,
-     foot:["Stages illustrate recurring responsibilities; they are not a project delivery benchmark or a dated implementation schedule.","Tahapan menggambarkan tanggung jawab yang berulang, bukan tolok ukur capaian maupun jadwal implementasi tertentu."],
+     foot:["Planning, coordination, execution, and documentation across the projects and committees I supported.","Perencanaan, koordinasi, pelaksanaan, dan dokumentasi dalam proyek serta kepanitiaan yang saya ikuti."],
      jump:"kbmsvice"
     }
    };
@@ -6177,11 +6140,28 @@ header.top .nav-right button:focus-visible {
  function start(){
   translateExtras();enhanceTitles();
   setInterval(showWIB,1000);
+  const focusArea=$1("#focusViz2026");
+  if(focusArea){
+    focusArea.addEventListener("mouseenter",()=>{focusHovered=true});
+    focusArea.addEventListener("mouseleave",()=>{focusHovered=false});
+    focusArea.addEventListener("focusin",()=>{focusKeyboardInside=true});
+    focusArea.addEventListener("focusout",()=>{focusKeyboardInside=focusArea.contains(document.activeElement)});
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+      setInterval(()=>{
+        if(document.hidden||focusHovered||focusKeyboardInside||Date.now()<focusHoldUntil)return;
+        const current=focusTabs.findIndex(item=>item.key===selectedFocus);
+        selectedFocus=focusTabs[(current+1)%focusTabs.length].key;
+        renderFocus();
+      },6200);
+    }
+  }
   document.addEventListener("click",e=>{
    const button=e.target.closest("button");
    if(!button)return;
    if(button.dataset.focusviz){
-    selectedFocus=button.dataset.focusviz;renderFocus();
+    selectedFocus=button.dataset.focusviz;
+    focusHoldUntil=Date.now()+16000;
+    renderFocus();
    }
    if(button.hasAttribute("data-lang")){setTimeout(translateExtras,0);}
    if(button.hasAttribute("data-story")){setTimeout(linkImpactStory,0);}
@@ -6275,6 +6255,171 @@ document.getElementById('dialog')?.addEventListener('close',()=>document.getElem
    delete a.dataset.checking;a.removeAttribute('aria-busy');
   }
  },true);
+})();
+</script>
+
+<script id="mmn-context-navigation-and-visuals-2026">
+(function(){
+ "use strict";
+ const q=(s,r=document)=>r.querySelector(s);
+ const qa=(s,r=document)=>[...r.querySelectorAll(s)];
+ const id=()=>document.documentElement.lang==='id';
+ const tx=(en,indo)=>id()?indo:en;
+ const esc=(v)=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const COLORS=['#2dd4bf','#8edcd3','#4fa89f','#347777','#b1d5ce'];
+ const types=[['Professional','Profesional'],['Research','Penelitian'],['Leadership','Kepemimpinan'],['Events','Kepanitiaan'],['Community','Sosial']];
+ const projectSets=[
+  {en:'Published research',id:'Penelitian terpublikasi',keys:['ieee_paper']},
+  {en:'Concept proposals',id:'Proposal konsep',keys:['pkm','ppko']},
+  {en:'Training projects',id:'Proyek pelatihan',keys:['talentiv_project','yec_project','digitalmarketing']},
+  {en:'Entrepreneurship',id:'Kewirausahaan',keys:['shanti','sidebites']}
+ ];
+ function jumpToProject(key){
+  const node=q('#projectGrid [data-project-key="'+key+'"]');
+  if(!node)return;
+  node.classList.remove('mmn-target-evidence');
+  void node.offsetWidth;
+  node.classList.add('mmn-target-evidence');
+  node.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});
+  setTimeout(()=>node.classList.remove('mmn-target-evidence'),3100);
+ }
+ function renderResearchArchive(){
+  const host=q('#researchProjectArchive2026');if(!host)return;
+  const active=q('#expFilters .filter.active');
+  const show=active?.dataset.expFilter==='Research';
+  host.hidden=!show;
+  if(!show)return;
+  const all=typeof UPDATED_PROJECTS==='undefined'?[]:UPDATED_PROJECTS;
+  host.innerHTML=`<header><div><span class="eyebrow">${tx('RESEARCH & PROJECT FILES','RISET & BERKAS PROYEK')}</span>
+    <h3>${tx('Work samples and project evidence','Hasil proyek dan bukti pendukung')}</h3>
+    <p>${tx('Open each project to see its images, source files, and publication links.','Buka proyek untuk melihat foto, dokumen sumber, dan tautan publikasinya.')}</p></div></header>
+    <div class="mmn-research-grid">${all.map(project=>`<button type="button" class="mmn-research-card" data-project-jump-key="${esc(project.key)}">
+      ${project.key==='yec_project'?'<div class="mmn-research-yec-thumbnail"><b>YEC</b><span>Excel Final Exercise</span></div>':
+       `<img loading="lazy" src="${esc(project.image||'assets/ieee_xplore_page_evidence.webp')}" alt="">`}
+      <small>${esc(project.tag)}</small><strong>${esc(project.title)}</strong><span>${tx('View project and evidence','Lihat proyek dan bukti')} ↗</span></button>`).join('')}</div>`;
+ }
+ function renderEvidence(){
+  const host=q('#mmnEvidenceStudio2026');if(!host)return;
+  const title=q('[data-evidence-title]'),desc=q('[data-evidence-desc]');
+  if(title)title.textContent=tx('Explore the work behind the numbers.','Lihat pengalaman, proyek, dan bukti pendukungnya.');
+  if(desc)desc.textContent=tx('A compact overview of experience categories, project outputs, and supporting records.','Ringkasan bidang pengalaman, jenis hasil proyek, dan akses menuju dokumentasinya.');
+  const roles=typeof ROLES==='undefined'?[]:ROLES;
+  const projects=typeof UPDATED_PROJECTS==='undefined'?[]:UPDATED_PROJECTS;
+  const counts=types.map(([name])=>roles.filter(role=>role[1]===name).length);
+  const total=counts.reduce((a,b)=>a+b,0);
+  let pct=0;
+  const gradient=counts.map((n,i)=>{const from=pct;pct+=total?n/total*100:0;return COLORS[i]+' '+from+'% '+pct+'%'}).join(',');
+  const groups=projectSets.map(set=>({...set,count:projects.filter(p=>set.keys.includes(p.key)).length}));
+  const max=Math.max(1,...groups.map(g=>g.count));
+  host.innerHTML=`
+   <article class="mmn-evidence-panel wide mmn-evidence-tilt" aria-label="Evidence and document map">
+    <div class="mmn-evidence-hero-row">
+     <div><span class="mmn-evidence-kicker">01 / ${tx('EVIDENCE MAP','PETA BUKTI')}</span>
+      <h4>${tx('One portfolio, connected evidence.','Pengalaman dan bukti yang saling terhubung.')}</h4>
+      <p>${tx('Start with a role or project. Follow the link to its photos, certificates, proposals, or work files.','Pilih pengalaman atau proyek, lalu buka foto, sertifikat, proposal, atau file pekerjaannya.')}</p>
+      <div class="mmn-evidence-links">
+       <button type="button" data-evidence-section="experience">${tx('Experience','Pengalaman')} ↗</button>
+       <button type="button" data-evidence-section="projects">${tx('Project files','Berkas proyek')} ↗</button>
+       <button type="button" data-evidence-section="committee">${tx('Certificates','Sertifikat')} ↗</button>
+       <button type="button" data-evidence-section="gallery">${tx('Activity photos','Foto kegiatan')} ↗</button>
+      </div>
+     </div>
+     <svg viewBox="0 0 550 260" role="img" aria-label="Experience connected to documented roles, projects, certificates and photographs">
+      <defs><radialGradient id="mmn-ev-halo"><stop stop-color="#2dd4bf" stop-opacity=".19"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="274" cy="130" r="100" fill="url(#mmn-ev-halo)"/>
+      <path class="mmn-ev-line" d="M274 130 L125 59 M274 130 L431 59 M274 130 L125 207 M274 130 L431 207" fill="none"/>
+      <circle cx="274" cy="130" r="53" fill="#0b3538" stroke="#2dd4bf" stroke-width="2"/>
+      <text class="mmn-evidence-root" x="274" y="125" text-anchor="middle">MMN</text>
+      <text class="mmn-evidence-word" x="274" y="145" text-anchor="middle" style="font-size:10px">PORTFOLIO</text>
+      ${[[125,59,'ROLES'],[431,59,'PROJECTS'],[125,207,'CERTIFICATES'],[431,207,'PHOTOS']].map(([x,y,l])=>`<g><rect class="mmn-evidence-node" x="${x-74}" y="${y-25}" width="148" height="50" rx="14"/><text class="mmn-evidence-word" x="${x}" y="${y+5}" text-anchor="middle">${l}</text></g>`).join('')}
+      <circle r="4.5" fill="#ffd092"><animateMotion dur="5s" repeatCount="indefinite" path="M274 130 L431 59 L274 130 L125 207 L274 130"/></circle>
+     </svg>
+    </div>
+   </article>
+   <article class="mmn-evidence-panel mmn-evidence-tilt">
+    <span class="mmn-evidence-kicker">02 / ${tx('EXPERIENCE','PENGALAMAN')}</span>
+    <h4>${tx('Roles across five areas','Pengalaman dalam lima bidang')}</h4>
+    <p>${tx('Choose a category to see the corresponding experience records.','Pilih bidang untuk melihat rincian pengalaman.')}</p>
+    <div class="mmn-evidence-row">
+     <div class="mmn-evidence-ring" style="background:conic-gradient(${gradient})" role="img" aria-label="${total} experience entries"><strong>${total}</strong></div>
+     <div class="mmn-evidence-legend">${types.map(([en,indo],i)=>`<button type="button" data-evidence-filter="${en}"><span><i style="background:${COLORS[i]}"></i>${esc(tx(en,indo))}</span><b>${counts[i]}</b></button>`).join('')}</div>
+    </div><div class="mmn-evidence-meta">${tx('Number of documented entries in each category.','Jumlah entri pengalaman pada tiap kategori.')}</div>
+   </article>
+   <article class="mmn-evidence-panel mmn-evidence-tilt">
+    <span class="mmn-evidence-kicker">03 / ${tx('PROJECT OUTPUTS','HASIL PROYEK')}</span>
+    <h4>${tx('Projects by deliverable','Proyek menurut hasil pekerjaannya')}</h4>
+    <p>${tx('Published research, proposals, practical training, and entrepreneurship projects.','Publikasi penelitian, proposal, latihan praktik, dan proyek kewirausahaan.')}</p>
+    <div class="mmn-evidence-bars">${groups.map((group,i)=>`<div class="mmn-evidence-bar"><label>${esc(tx(group.en,group.id))}</label>
+      <div class="track"><span class="fill" style="width:${Math.max(0,group.count/max*100)}%;background:linear-gradient(90deg,${COLORS[i]},#2dd4bf)"></span></div><b>${group.count}</b></div>`).join('')}</div>
+    <button class="mmn-evidence-explore" type="button" data-evidence-section="projects">${tx('Open project portfolio','Lihat portofolio proyek')} ↗</button>
+    <div class="mmn-evidence-meta">${projects.length} ${tx('project entries with their related files','entri proyek beserta berkas pendukungnya')}</div>
+   </article>`;
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+   qa('.mmn-evidence-tilt',host).forEach(panel=>{
+    panel.addEventListener('pointermove',e=>{
+     const r=panel.getBoundingClientRect();
+     const rx=(((e.clientY-r.top)/r.height)-.5)*-5;
+     const ry=(((e.clientX-r.left)/r.width)-.5)*7;
+     panel.style.transform=`perspective(1100px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-2px)`;
+    },{passive:true});
+    panel.addEventListener('pointerleave',()=>{panel.style.transform=''});
+   });
+  }
+ }
+ // Feature spotlight; show factual categories already present in the tool inventory.
+ const featured=['Microsoft Excel','Looker Studio','Power BI','Google Colab'];
+ let toolIndex=0,paused=false,holdUntil=0;
+ function renderToolSpotlight(){
+  const host=q('#mmnToolSpotlight2026');if(!host)return;
+  const all=typeof TOOLS==='undefined'?[]:TOOLS;
+  const candidates=featured.map(name=>all.find(t=>t[0]===name)).filter(Boolean);
+  if(!candidates.length){host.hidden=true;return}
+  toolIndex%=candidates.length;
+  const t=candidates[toolIndex];
+  host.innerHTML=`<div><small>${tx('FEATURED TOOL','PERANGKAT PILIHAN')} · ${toolIndex+1}/${candidates.length}</small>
+    <h3>${esc(t[0])}</h3><p>${esc(tx(t[4],t[5]))}</p></div>
+    <div class="mmn-tool-spotlight-controls"><button type="button" data-tool-rotate="-1" aria-label="Previous tool">‹</button>
+    <button type="button" data-tool-rotate="1" aria-label="Next tool">›</button></div>`;
+ }
+ function init(){
+  renderResearchArchive();renderEvidence();renderToolSpotlight();
+  const archive=q('#researchProjectArchive2026');
+  const expFilters=q('#expFilters');
+  if(expFilters)new MutationObserver(renderResearchArchive).observe(expFilters,{childList:true,subtree:true,attributes:false});
+  const spotlight=q('#mmnToolSpotlight2026');
+  if(spotlight){
+   spotlight.addEventListener('mouseenter',()=>paused=true);
+   spotlight.addEventListener('mouseleave',()=>paused=false);
+   spotlight.addEventListener('focusin',()=>paused=true);
+   spotlight.addEventListener('focusout',()=>paused=spotlight.contains(document.activeElement));
+   if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{
+    if(!paused&&!document.hidden&&Date.now()>holdUntil){toolIndex++;renderToolSpotlight()}
+   },6000);
+  }
+  document.addEventListener('click',e=>{
+   const jump=e.target.closest('[data-project-jump-key]');
+   if(jump){
+    const projects=typeof UPDATED_PROJECTS==='undefined'?[]:UPDATED_PROJECTS;
+    const i=projects.findIndex(project=>project.key===jump.dataset.projectJumpKey);
+    if(i>=0&&typeof showProject2026==='function')showProject2026(i);
+    else jumpToProject(jump.dataset.projectJumpKey);
+    return;
+   }
+   const sec=e.target.closest('[data-evidence-section]');
+   if(sec){q('#'+sec.dataset.evidenceSection)?.scrollIntoView({behavior:'smooth',block:'start'});return}
+   const cat=e.target.closest('[data-evidence-filter]');
+   if(cat){
+    q('#experience')?.scrollIntoView({behavior:'smooth',block:'start'});
+    q('#expFilters [data-exp-filter="'+cat.dataset.evidenceFilter+'"]')?.click();
+    return;
+   }
+   const tool=e.target.closest('[data-tool-rotate]');
+   if(tool){toolIndex=Math.max(0,toolIndex+Number(tool.dataset.toolRotate));holdUntil=Date.now()+12000;renderToolSpotlight()}
+   if(e.target.closest('[data-lang]'))setTimeout(()=>{renderResearchArchive();renderEvidence();renderToolSpotlight()},80);
+  });
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+ else init();
 })();
 </script>
 </body>
