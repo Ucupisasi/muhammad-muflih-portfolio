@@ -1842,6 +1842,32 @@ dialog::backdrop {
 #projectGrid .mmn-secondary-action{background:transparent;}
 @media(max-width:640px){#projectGrid .project-image{height:190px;}#projectGrid .mmn-project-actions .btn{flex-basis:100%;}}
 </style>
+<style id="mmn-yec-cover-replacement-2026">
+/* One purposeful, responsive YEC cover; no spreadsheet screenshot or extra asset uploads. */
+#projectGrid .mmn-yec-project-cover{background:#102927;}
+.mmn-yec-art{isolation:isolate;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;width:100%;height:100%;min-height:178px;padding:18px 21px;background:linear-gradient(125deg,#10362f 0%,#0d272d 56%,#173f3b 100%);color:#f5fffd;border-radius:10px;box-sizing:border-box;text-align:left;}
+.mmn-yec-art::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 12%,rgba(254,162,58,.19),transparent 34%),linear-gradient(135deg,rgba(45,212,191,.10),transparent 62%);z-index:-1;}
+.mmn-yec-art::after{content:"";position:absolute;top:20px;right:-45px;width:186px;height:186px;border:1px solid rgba(45,212,191,.19);transform:rotate(24deg);border-radius:22px;z-index:-1;}
+.mmn-yec-top,.mmn-yec-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:1;}
+.mmn-yec-provider{font-weight:800;font-size:19px;letter-spacing:-.04em;white-space:nowrap;color:#fff;}
+.mmn-yec-dot{display:inline-block;width:7px;height:7px;vertical-align:middle;border-radius:50%;background:#ffa641;margin-left:2px;}
+.mmn-yec-meta,.mmn-yec-bottom>span:last-child{font-family:inherit;font-size:8px;font-weight:800;letter-spacing:.13em;color:#b5e4d8;}
+.mmn-yec-center{position:relative;z-index:1;padding:5px 0 7px;}
+.mmn-yec-kicker{display:block;font-size:9px;font-weight:800;letter-spacing:.18em;color:#ffb55a;margin-bottom:7px;}
+.mmn-yec-center strong{display:block;font-size:clamp(23px,2.8vw,34px);font-weight:800;letter-spacing:-.055em;line-height:1.08;}
+.mmn-yec-bottom{justify-content:flex-start;gap:11px;}
+.mmn-yec-excel-mark{flex:0 0 28px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border-radius:6px;background:#186f50;box-shadow:inset 0 0 0 1px rgba(255,255,255,.20);color:#fff;}
+.mmn-yec-x{z-index:1;font-size:15px;line-height:1;font-weight:900;font-family:Arial, sans-serif;text-shadow:0 1px 2px #124433;}
+.mmn-yec-cells{position:absolute;top:3px;right:3px;bottom:3px;width:8px;opacity:.55;background:repeating-linear-gradient(0deg,#8bdcba 0 2px,transparent 2px 6px),repeating-linear-gradient(90deg,#8bdcba 0 1px,transparent 1px 4px);}
+.mmn-yec-squares{position:absolute;right:25px;bottom:44px;width:93px;height:58px;opacity:.19;background:repeating-linear-gradient(0deg,transparent 0 14px,#55dac6 15px 16px),repeating-linear-gradient(90deg,transparent 0 18px,#55dac6 19px 20px);transform:rotate(-9deg);}
+#projectGrid .mmn-yec-project-cover .project-status{background:#0d2026;z-index:4;top:13px;left:auto;right:13px;max-width:48%;text-align:center;}
+#projectGrid .mmn-yec-project-cover .mmn-yec-art{padding-right:25%;}
+#projectGrid .mmn-yec-project-cover .mmn-yec-meta{display:none;}
+.mmn-yec-modal-cover{height:270px;max-width:740px;margin:0 auto 16px;}
+.mmn-yec-modal-cover .mmn-yec-art{padding:25px 35px;min-height:245px;}
+.mmn-yec-modal-cover .mmn-yec-center strong{font-size:38px;}
+@media (max-width:640px){#projectGrid .mmn-yec-project-cover .mmn-yec-art{padding:16px 14px;padding-right:23%;}#projectGrid .mmn-yec-project-cover .mmn-yec-center strong{font-size:26px;}.mmn-yec-bottom>span:last-child{font-size:7px;letter-spacing:.06em;}.mmn-yec-modal-cover{height:220px;}.mmn-yec-modal-cover .mmn-yec-art{padding:19px 23px;min-height:200px;}.mmn-yec-modal-cover .mmn-yec-center strong{font-size:28px;}}
+</style>
 </head>
 <body>
 <canvas aria-hidden="true" id="network"></canvas>
@@ -5189,12 +5215,20 @@ function projectDownloadActions2026(key){
  }).join('');
 }
 
+function mmnYecProjectArtwork2026(){
+ return `<div class="mmn-yec-art" role="img" aria-label="YEC Excel Final Exercise — visual project cover">
+  <div class="mmn-yec-top"><span class="mmn-yec-provider">YEC <span class="mmn-yec-dot"></span></span><span class="mmn-yec-meta">TRAINING PROJECT / 2026</span></div>
+  <div class="mmn-yec-center"><span class="mmn-yec-kicker">OFFICE ADMINISTRATION</span><strong>Excel<br>Final Exercise</strong></div>
+  <div class="mmn-yec-bottom"><span class="mmn-yec-excel-mark" aria-hidden="true"><span class="mmn-yec-x">X</span><span class="mmn-yec-cells"></span></span><span>FORMULAS · DATA CLEANING · WORKSHEETS</span></div>
+  <div class="mmn-yec-squares" aria-hidden="true"></div>
+ </div>`;
+}
 function renderProjectCards2026(){
  $("#projectGrid").innerHTML=UPDATED_PROJECTS.map((x,i)=>{
   const image=x.image||`assets/project_${x.key}.webp`;
   const downloadable=projectDownloadActions2026(x.key);
   return `<article class="project mmn-project-revised" data-project-key="${safe(x.key)}">
-   <div class="project-image"><img loading="lazy" src="${safe(image)}" data-project-img="${i}" alt="${safe(x.title)}">
+   <div class="project-image ${x.key==='yec_project'?'mmn-yec-project-cover':''}">${x.key==='yec_project'?mmnYecProjectArtwork2026():`<img loading="lazy" src="${safe(image)}" data-project-img="${i}" alt="${safe(x.title)}">`}
     <span class="project-status">${safe(tr(x.statusEN,x.statusID))}</span></div>
    <span class="eyebrow">${safe(x.tag)}</span>
    <h3>${safe(x.title)}</h3>
@@ -5233,19 +5267,19 @@ function showProject2026(i){
         "Proposal dapat diunduh sebagai dokumen sumber; periksa identitas dan kontak anggota tim sebelum dipublikasikan."],
   talentiv_project:["The PDF presentation and the source workbook can be downloaded from this project card.",
        "Presentasi PDF dan workbook sumber dapat diunduh melalui kartu proyek."],
-  yec_project:["This excerpt is drawn from the submitted LEN/TRIM exercises, with the example names excluded.",
-       "Cuplikan latihan LEN/TRIM YEC yang telah dikerjakan; nama pada data contoh disamarkan."],
+  yec_project:["A custom cover identifies the completed YEC Excel office-administration exercises. Download the original workbook from the project card.",
+       "Sampul desain khusus menandai latihan Excel administrasi perkantoran YEC yang telah diselesaikan. Workbook asli dapat diunduh melalui kartu proyek."],
   digitalmarketing:["The original cover of the Soloni Motor training portfolio is shown.",
        "Sampul asli portofolio pelatihan Soloni Motor ditampilkan."],
   ieee_paper:["This is an excerpt of the IEEE Xplore page saved in the uploaded publication evidence. Open the publisher or ResearchGate links for the current records.",
        "Ini cuplikan halaman IEEE Xplore dari arsip bukti publikasi yang diunggah. Buka tautan penerbit atau ResearchGate untuk catatan terkini."]
  };
  modal(tr("Project evidence","Bukti proyek"),x.title,`
- <img class="modal-image mmn-document-image" src="${safe(image)}" alt="${safe(x.title)}">
+ ${x.key==='yec_project'?`<div class="mmn-yec-modal-cover">${mmnYecProjectArtwork2026()}</div>`:`<img class="modal-image mmn-document-image" src="${safe(image)}" alt="${safe(x.title)}">
  <div class="modal-links">
    <a target="_blank" rel="noopener noreferrer" href="${safe(image)}">
       ${tr("View original-size preview","Lihat pratinjau ukuran penuh")} ↗</a>
- </div>
+ </div>`}
  <p><b>${safe(tr(x.statusEN,x.statusID))}</b></p>
  <p>${safe(tr(x.descEN,x.descID))}</p>
  ${x.url||x.rgUrl?`<div class="modal-links">
@@ -6159,20 +6193,20 @@ header.top .nav-right button:focus-visible {
 
 </script>
 <script id="mmn-active-project-documents-2026">
-/* Every project download points to a same-origin static asset in /assets/documents/.
-   GitHub/Vercel must contain the documents before the buttons can succeed. */
+/* Project PDF/XLSX downloads match the actual repository layout: /assets/ .
+   Certificate PDF viewer entries may remain in /assets/documents/. */
 const PORTFOLIO_DOCS_2026={
  entries:{
-  easycheck_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/documents/project_easycheck_proposal.pdf',filename:'EasyCheck_PKM_GFT_2025_Proposal.pdf',mime:'application/pdf'},
-  ppko_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/documents/project_rumah_sampah_digital_proposal.pdf',filename:'Rumah_Sampah_Digital_PPKO_Proposal.pdf',mime:'application/pdf'},
-  talentiv_presentation:{en:'Download presentation (PDF)',id:'Unduh presentasi (PDF)',path:'assets/documents/project_talentiv_presentation.pdf',filename:'Talentiv_Excel_Fast_Track_Presentation.pdf',mime:'application/pdf'},
-  talentiv_workbook:{en:'Download workbook (XLSX)',id:'Unduh workbook (XLSX)',path:'assets/documents/project_talentiv_workbook.xlsx',filename:'Talentiv_Excel_Fast_Track_Workbook.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
-  yec_workbook:{en:'Download exercise (XLSX)',id:'Unduh latihan (XLSX)',path:'assets/documents/project_yec_final_exercise.xlsx',filename:'YEC_Final_Exercise.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
-  soloni_presentation:{en:'Download portfolio (PDF)',id:'Unduh portofolio (PDF)',path:'assets/documents/project_soloni_motor_presentation.pdf',filename:'Soloni_Motor_Digital_Marketing_Portfolio.pdf',mime:'application/pdf'},
-  shanti_proposal:{en:'Download business proposal (PDF)',id:'Unduh proposal bisnis (PDF)',path:'assets/documents/project_shanti_dhipa_proposal.pdf',filename:'Shanti_Dhipa_Business_Proposal.pdf',mime:'application/pdf'},
-  shanti_budget:{en:'Download budgeting (XLSX)',id:'Unduh anggaran (XLSX)',path:'assets/documents/project_shanti_dhipa_budget.xlsx',filename:'Shanti_Dhipa_Budgeting.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
-  sidebites_report:{en:'Download final report (PDF)',id:'Unduh laporan akhir (PDF)',path:'assets/documents/project_sidebites_report.pdf',filename:'SideBites_Final_Report.pdf',mime:'application/pdf'},
-  sidebites_cashflow:{en:'Download cash flow (XLSX)',id:'Unduh arus kas (XLSX)',path:'assets/documents/project_sidebites_cashflow.xlsx',filename:'SideBites_Cashflow.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  easycheck_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/project_easycheck_proposal.pdf',filename:'EasyCheck_PKM_GFT_2025_Proposal.pdf',mime:'application/pdf'},
+  ppko_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/project_rumah_sampah_digital_proposal.pdf',filename:'Rumah_Sampah_Digital_PPKO_Proposal.pdf',mime:'application/pdf'},
+  talentiv_presentation:{en:'Download presentation (PDF)',id:'Unduh presentasi (PDF)',path:'assets/project_talentiv_presentation.pdf',filename:'Talentiv_Excel_Fast_Track_Presentation.pdf',mime:'application/pdf'},
+  talentiv_workbook:{en:'Download workbook (XLSX)',id:'Unduh workbook (XLSX)',path:'assets/project_talentiv_workbook.xlsx',filename:'Talentiv_Excel_Fast_Track_Workbook.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  yec_workbook:{en:'Download exercise (XLSX)',id:'Unduh latihan (XLSX)',path:'assets/project_yec_final_exercise.xlsx',filename:'YEC_Final_Exercise.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  soloni_presentation:{en:'Download portfolio (PDF)',id:'Unduh portofolio (PDF)',path:'assets/project_soloni_motor_presentation.pdf',filename:'Soloni_Motor_Digital_Marketing_Portfolio.pdf',mime:'application/pdf'},
+  shanti_proposal:{en:'Download business proposal (PDF)',id:'Unduh proposal bisnis (PDF)',path:'assets/project_shanti_dhipa_proposal.pdf',filename:'Shanti_Dhipa_Business_Proposal.pdf',mime:'application/pdf'},
+  shanti_budget:{en:'Download budgeting (XLSX)',id:'Unduh anggaran (XLSX)',path:'assets/project_shanti_dhipa_budget.xlsx',filename:'Shanti_Dhipa_Budgeting.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  sidebites_report:{en:'Download final report (PDF)',id:'Unduh laporan akhir (PDF)',path:'assets/project_sidebites_report.pdf',filename:'SideBites_Final_Report.pdf',mime:'application/pdf'},
+  sidebites_cashflow:{en:'Download cash flow (XLSX)',id:'Unduh arus kas (XLSX)',path:'assets/project_sidebites_cashflow.xlsx',filename:'SideBites_Cashflow.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
   bnsp:{title:'Digital Marketing · BNSP Competency Certificate',type:'pdf',path:'assets/documents/certificate_bnsp_competence.pdf'},
   sinergi:{title:'Digital Marketing · Training Certificate',type:'pdf',path:'assets/documents/certificate_digital_marketing_training.pdf'},
   talentiv_cert:{title:'Excel Fast Track · Talentiv Certificate',type:'pdf',path:'assets/documents/certificate_talentiv.pdf'},
@@ -6203,5 +6237,45 @@ document.getElementById('dialog')?.addEventListener('close',()=>document.getElem
 #dialog.mmn-cert-pdf-mode{width:min(990px,calc(100vw - 16px));max-height:95vh;}
 .mmn-cert-pdf-frame{display:block;width:100%;height:min(70vh,720px);border:1px solid #315f60;border-radius:8px;background:#fff;}
 </style>
+<script id="mmn-document-download-diagnostics-2026">
+/* Download links require the matching project PDFs/XLSX directly under /assets/.
+   Do not present a failing 404 response as if it were a document. */
+(function(){
+ const retryLinks=new WeakSet();
+ async function availableDocument(url){
+  const r=await fetch(url,{method:'HEAD',cache:'no-store',credentials:'same-origin'});
+  if(!r.ok)return false;
+  const contentType=(r.headers.get('Content-Type')||'').toLowerCase();
+  if(contentType.includes('text/html'))return false; // Handles SPA fallback HTML/404.
+  return true;
+ }
+ document.addEventListener('click',async function(event){
+  const a=event.target.closest('a.mmn-download-link');
+  if(!a||retryLinks.has(a))return;
+  event.preventDefault();
+  if(a.dataset.checking==='true')return;
+  a.dataset.checking='true';a.setAttribute('aria-busy','true');
+  const url=new URL(a.getAttribute('href'),document.baseURI);
+  try{
+   if(await availableDocument(url.href)){
+    retryLinks.add(a);a.click();retryLinks.delete(a);
+   }else{
+    throw new Error('Document not deployed');
+   }
+  }catch(error){
+   const title=(typeof lang!=='undefined'&&lang==='id')?'Berkas belum tersedia':'Document unavailable';
+   const msg=(typeof lang!=='undefined'&&lang==='id')
+      ?'PDF/XLSX belum ditemukan pada alamat website. Periksa apakah file berada langsung di folder assets pada proyek yang dideploy, kemudian commit dan deploy ulang jika perlu.':
+       'The PDF/XLSX is not available at the website URL. Check that the matching file is directly in the assets folder of the deployed project, then commit and redeploy if needed.';
+   if(typeof modal==='function'&&typeof safe==='function'){
+    modal(title, a.getAttribute('download')||'Project document',
+      `<p>${safe(msg)}</p><p><small>${safe(url.pathname)}</small></p>`);
+   }else{alert(msg+'\n'+url.pathname);}
+  }finally{
+   delete a.dataset.checking;a.removeAttribute('aria-busy');
+  }
+ },true);
+})();
+</script>
 </body>
 </html>
