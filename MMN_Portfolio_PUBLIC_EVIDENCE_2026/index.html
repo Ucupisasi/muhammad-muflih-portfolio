@@ -1830,6 +1830,18 @@ dialog::backdrop {
 }
 </style>
 
+<style id="mmn-revision-covers-and-downloads-2026">
+/* Cover photo stays completely visible, including vertical PPKO and business-project images. */
+#projectGrid .project-image{height:205px;display:flex;align-items:center;justify-content:center;background:#103139;}
+#projectGrid .project-image img{width:100%;height:100%;display:block;object-fit:contain!important;object-position:center center;}
+#projectGrid .project-image:hover img{transform:none;}
+#projectGrid .mmn-project-actions{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;}
+#projectGrid .mmn-project-actions .btn{flex:1 1 135px;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal;line-height:1.35;}
+#projectGrid .mmn-download-link{color:#071b1d!important;background:#2dd4bf!important;border:1px solid #2dd4bf!important;font-weight:700;}
+#projectGrid .mmn-download-link:hover{filter:brightness(1.1);}
+#projectGrid .mmn-secondary-action{background:transparent;}
+@media(max-width:640px){#projectGrid .project-image{height:190px;}#projectGrid .mmn-project-actions .btn{flex-basis:100%;}}
+</style>
 </head>
 <body>
 <canvas aria-hidden="true" id="network"></canvas>
@@ -1837,7 +1849,7 @@ dialog::backdrop {
 <header class="top">
 <nav aria-label="Main navigation" class="wrap">
 <a class="brand" href="#home">MM<b>.</b>N</a>
-<div class="nav-links" id="navLinks"><a data-i="navAbout" href="#about">About</a><a data-i="navEducation" href="#education">Education</a><a data-i="navExperience" href="#experience">Experience</a><a data-i="navImpact" href="#impact">Impact</a><a data-i="navProjects" href="#projects">Projects</a><a data-i="navAwards" href="#awards">Awards</a><a data-i="navTools" href="#tools">Tools</a><a data-i="navCredentials" href="#credentials">Certifications</a><a data-i="navCommittee" href="#committee">Committee</a><a data-i="navGallery" href="#gallery">Gallery</a><a data-i="navContact" href="#contact">Contact</a></div>
+<div class="nav-links" id="navLinks"><a data-i="navAbout" href="#about">About</a><a data-i="navEducation" href="#education">Education</a><a data-i="navExperience" href="#experience">Experience</a><a data-i="navImpact" href="#impact">Impact</a><a data-i="navProjects" href="#projects">Projects</a><a data-i="navAwards" href="#awards">Awards</a><a data-i="navTools" href="#tools">Tools</a><a data-i="navCredentials" href="#credentials">Certifications</a><a data-i="navCommittee" href="#committee">Role Certificates</a><a data-i="navGallery" href="#gallery">Gallery</a><a data-i="navContact" href="#contact">Contact</a></div>
 <div class="nav-right">
 <div id="wibClock2026" class="mmn-wib-clock" role="timer" aria-label="Current time in Western Indonesia" title="Western Indonesia Time (UTC+7)"></div>
 <div aria-label="Language" class="langs" role="group">
@@ -2224,22 +2236,22 @@ dialog::backdrop {
 </h2>
 <p data-i="credSub">
         Competence credentials, training and language testing.
-        Event certificates belong with their related experiences.
+        Professional credentials and completed training are listed here; activity certificates appear in Section 09.
       </p>
 </div>
 <div class="credentials" id="credGrid"></div>
 </div>
 </section><section class="section" id="committee"><div class="wrap">
-<div class="head"><span class="eyebrow">09 / COMMITTEE</span><h2><span data-i="committeeH1">Roles documented</span> <span class="mint" data-i="committeeH2">by participation.</span></h2>
-<p data-i="committeeSub">Event and committee evidence, separate from professional competency certification.</p></div>
+<div class="head"><span class="eyebrow">09 / CERTIFICATES</span><h2><span data-i="committeeH1">Roles documented</span> <span class="mint" data-i="committeeH2">by participation.</span></h2>
+<p data-i="committeeSub">Certificates for documented professional, laboratory, research, and student activities, organized by institution.</p></div>
 <div class="filters" id="committeeFilters"></div><div class="credentials" id="committeeGrid"></div></div></section><section class="section" id="gallery"><div class="wrap">
 <div class="head"><span class="eyebrow">10 / GALLERY</span><h2><span data-i="galleryH1">People, projects,</span> <span class="mint" data-i="galleryH2">and work.</span></h2>
-<p data-i="gallerySub">Actual activity photos and redacted evidence previews, with context and related experience links.</p></div>
+<p data-i="gallerySub">Photographs of people, activities, research presentations, and student projects. Certificates and document screenshots are listed in their dedicated sections.</p></div>
 <div class="filters" id="galleryFilters"></div><div class="gallery-grid" id="galleryGrid"></div></div></section><section class="section" id="contact">
 <div class="wrap">
 <div class="panel contact">
 <span class="eyebrow" data-i="contactNum">
-        09 / Contact
+        11 / CONTACT
       </span>
 <h2>
 <span data-i="contactHead1">Let's connect</span>
@@ -4786,8 +4798,8 @@ if(document.readyState==="loading") {
 </script>
 <audio id="bgMusic" loop="" preload="none" src="assets/upbeat-original.wav"></audio><script>
 "use strict";
-const UPDATED_GALLERY = [{"id":"bigdata","cat":"Laboratory","title":"Big Data Lab · MCS-02","descEN":"Practical session with a supported class.","descID":"Sesi praktikum bersama salah satu kelas.","role":"bigdata","src":"assets/bigdata.webp"},{"id":"bigdata2","cat":"Laboratory","title":"Big Data Lab · SSBD-01","descEN":"Second class activity in the 2025–26 laboratory period.","descID":"Dokumentasi kelas kedua pada periode 2025–26.","role":"bigdata","src":"assets/bigdata2.webp"},{"id":"metkuan","cat":"Laboratory","title":"Quantitative Methods Laboratory","descEN":"Classroom documentation from quantitative methods activities.","descID":"Dokumentasi kegiatan laboratorium metode kuantitatif.","role":"metkuan","src":"assets/metkuan.webp"},{"id":"djp","cat":"Professional","title":"West Jakarta Tax Office Internship","descEN":"Professional internship documentation; no taxpayer records shown.","descID":"Dokumentasi magang profesional tanpa menampilkan data wajib pajak.","role":"djp","src":"assets/djp.webp"},{"id":"cari","cat":"Professional","title":"CariKosKu · Accommodation Team","descEN":"Field and accommodation-data work documentation.","descID":"Dokumentasi kegiatan lapangan dan pengelolaan data akomodasi.","role":"carikosku","src":"assets/cari.webp"},{"id":"kti","cat":"Professional","title":"Telkom KTI · Industry Practice","descEN":"Vocational industry practice field documentation.","descID":"Dokumentasi praktik kerja industri.","role":"telkomkti","src":"assets/kti.webp"},{"id":"cohort","cat":"Organization","title":"KBMS Sulawesi 2022 Cohort","descEN":"Cohort gathering; individual membership datasets remain private.","descID":"Kegiatan angkatan; basis data anggota tetap privat.","role":"kbmscohort","src":"assets/cohort.webp"},{"id":"kbmslead","cat":"Organization","title":"KBMS Internal Leadership","descEN":"Selected leadership-period activity documentation.","descID":"Dokumentasi kegiatan selama periode kepengurusan.","role":"kbmsvice","src":"assets/kbmslead.webp"},{"id":"rtc","cat":"Organization","title":"Roadshow to Celebes","descEN":"School outreach program documentation.","descID":"Dokumentasi sosialisasi sekolah.","role":"rtc","src":"assets/rtc.webp"},{"id":"scbd","cat":"Laboratory","title":"SCBD Laboratory Community","descEN":"Laboratory community and organizational activities.","descID":"Kegiatan komunitas dan organisasi laboratorium.","role":"scbd","src":"assets/scbd.webp"},{"id":"scbdteam","cat":"Laboratory","title":"SCBD Internal Division","descEN":"Internal division activity documentation.","descID":"Dokumentasi kegiatan divisi internal.","role":"scbd","src":"assets/scbdteam.webp"},{"id":"psdm","cat":"Organization","title":"KPM Member Development","descEN":"Student protocol group activities.","descID":"Kegiatan kelompok protokoler mahasiswa.","role":"kpmpsdm","src":"assets/psdm.webp"},{"id":"diklat","cat":"Events","title":"KPM Diklat Mula","descEN":"New-member training event documentation.","descID":"Dokumentasi pelatihan anggota baru.","role":"diklat","src":"assets/diklat.webp"},{"id":"oprec","cat":"Events","title":"KPM Recruitment Committee","descEN":"Recruitment coordination documentation.","descID":"Dokumentasi koordinasi rekrutmen.","role":"oprec","src":"assets/oprec.webp"},{"id":"oprec2","cat":"Events","title":"KPM Open Recruitment","descEN":"Recruitment event activity.","descID":"Kegiatan open recruitment.","role":"oprec","src":"assets/oprec2.webp"},{"id":"prokontra","cat":"Events","title":"Pro Kontra & Development Course","descEN":"Event-management activity with student protocol participants.","descID":"Kegiatan pengelolaan acara bersama peserta protokoler.","role":"prokontra","src":"assets/prokontra.webp"},{"id":"blue2","cat":"Events","title":"Blue Eksplora","descEN":"Competition and mentoring program documentation.","descID":"Dokumentasi kompetisi dan program mentoring.","role":"blue","src":"assets/blue2.webp"},{"id":"matcha","cat":"Events","title":"MATCHA Art Challenge","descEN":"Fundraising committee and event team.","descID":"Panitia dana usaha dan tim kegiatan.","role":"matcha","src":"assets/matcha.webp"},{"id":"matchamc","cat":"Events","title":"MATCHA Audition MC","descEN":"Master-of-ceremonies activity during auditions.","descID":"Kegiatan pembawa acara pada sesi audisi.","role":"matcha","src":"assets/matchamc.webp"},{"id":"hajatan","cat":"Events","title":"MBTI Hajatan","descEN":"Stage and venue activity.","descID":"Kegiatan panggung dan lokasi acara.","role":"hajatan","src":"assets/hajatan.webp"},{"id":"hajatan2","cat":"Events","title":"MBTI Hajatan Community","descEN":"Group event documentation.","descID":"Dokumentasi kegiatan kelompok.","role":"hajatan","src":"assets/hajatan2.webp"},{"id":"dtech","cat":"Events","title":"D-Techtion Online Event","descEN":"Online program and sponsorship-related activity.","descID":"Dokumentasi program daring dan sponsorship.","role":"dtechtion","src":"assets/dtech.webp"},{"id":"lapor","cat":"Events","title":"LAPOR · KPM West Java","descEN":"Student protocol liaison event.","descID":"Kegiatan penghubung acara protokoler.","role":"lapor","src":"assets/lapor.webp"},{"id":"wis","cat":"Events","title":"Graduation Protocol","descEN":"University graduation ceremony documentation.","descID":"Dokumentasi protokoler wisuda.","role":"graduation","src":"assets/wis.webp"},{"id":"sudut","cat":"Community","title":"Sudut Berbagi","descEN":"Volunteer logistics and community activities.","descID":"Logistik relawan dan kegiatan sosial.","role":"sudut","src":"assets/sudut.webp"},{"id":"sudut2","cat":"Community","title":"Sudut Berbagi Community","descEN":"Another view of the community activity.","descID":"Dokumentasi lain kegiatan sosial.","role":"sudut","src":"assets/sudut2.webp"},{"id":"clean","cat":"Community","title":"Post-Flood Clean-Up","descEN":"Student volunteer flood response.","descID":"Kegiatan relawan mahasiswa pascabanjir.","role":"cleanup","src":"assets/clean.webp"},{"id":"clean2","cat":"Community","title":"Post-Flood Volunteer Team","descEN":"Group clean-up activity after flooding.","descID":"Kegiatan pembersihan kelompok pascabanjir.","role":"cleanup","src":"assets/clean2.webp"},{"id":"shanti","cat":"Projects","title":"Shanti Dhipa · Entrepreneurship Project","descEN":"Student team documentation supporting the academic entrepreneurship proposal and budget plan.","descID":"Dokumentasi tim untuk proposal dan perencanaan anggaran proyek kewirausahaan akademik.","role":"","src":"assets/shanti.webp"},{"id":"sidebites","cat":"Projects","title":"SideBites · Entrepreneurship Fieldwork","descEN":"Field activity from the SideBites student entrepreneurship project.","descID":"Kegiatan lapangan proyek kewirausahaan mahasiswa SideBites.","role":"","src":"assets/sidebites.webp"},{"id":"ppko","cat":"Projects","title":"PPKO · Sukapura Program Proposal","descEN":"Team documentation associated with planning the Rumah Sampah Digital proposal; not evidence of implementation.","descID":"Dokumentasi tim dalam perencanaan proposal Rumah Sampah Digital; bukan bukti implementasi program.","role":"","src":"assets/ppko.webp"},{"id":"sidebites_team","cat":"Projects","title":"SideBites · Student Project Team","descEN":"Team documentation associated with the SideBites entrepreneurship report and financial planning.","descID":"Dokumentasi tim terkait laporan kewirausahaan SideBites dan perencanaan keuangannya.","role":"","src":"assets/project_sidebites_team.webp"},{"id":"pkm","cat":"Projects","title":"EasyCheck · PKM-GFT Team","descEN":"Team documentation supporting the 2025 PKM-GFT concept proposal; not evidence of a deployed platform.","descID":"Dokumentasi tim pendukung proposal konsep PKM-GFT 2025; bukan bukti platform telah diterapkan.","role":"","src":"assets/project_pkm_team.webp"},{"id":"pkm_dashboard","cat":"Projects","title":"EasyCheck · Concept Dashboard","descEN":"Proposed interface for monitoring food-stock information, presented as an academic concept.","descID":"Rancangan antarmuka pemantauan persediaan pangan sebagai konsep akademik.","role":"","src":"assets/project_easycheck_dashboard.webp"},{"id":"pkm_distribution","cat":"Projects","title":"EasyCheck · Distribution Concept","descEN":"Conceptual view of food-distribution monitoring in the PKM-GFT proposal.","descID":"Visualisasi konseptual pemantauan distribusi pangan dalam proposal PKM-GFT.","role":"","src":"assets/project_easycheck_distribution.webp"},{"id":"pkb","cat":"Organization","title":"KBMS Organizational Activity","descEN":"Selected Sulawesi student organization documentation.","descID":"Dokumentasi kegiatan organisasi mahasiswa Sulawesi.","role":"kbmsvice","src":"assets/pkb.webp"},{"id":"icoeins_presentation","cat":"Research","title":"ICOEINS 2026 · International Conference Presentation","descEN":"Presentation of the first-authored VAT e-invoicing paper at ICOEINS 2026.","descID":"Presentasi paper e-invoicing PPN sebagai penulis pertama pada ICOEINS 2026.","role":"icoeins","src":"assets/icoeins_presentation.webp"},{"id":"scbd_graduation","cat":"Research","title":"ICOEINS 2026 · Post-Conference Documentation","descEN":"Photo taken after the ICOEINS 2026 presentation, in front of the SCBD Laboratory Class of 2025 display.","descID":"Foto setelah presentasi ICOEINS 2026, di depan dokumentasi SCBD Laboratory Class of 2025.","role":"icoeins","src":"assets/icoeins_campus.webp"},{"id":"imc_presenter","cat":"Research","title":"IMC-DBE 2025 · Campus Research Presenter","descEN":"Presenter certificate for the campus-based International Mini Conference (IMC-DBE 2025).","descID":"Sertifikat presenter untuk International Mini Conference di lingkungan kampus (IMC-DBE 2025).","role":"imcpresenter","src":"assets/imc_presentation_certificate.webp"},{"id":"ieee_page","cat":"Research","title":"IEEE Xplore · Archived Publication Page Excerpt","descEN":"A captured excerpt of the IEEE Xplore publication page supplied in the evidence archive.","descID":"Cuplikan halaman publikasi IEEE Xplore dari arsip bukti yang diberikan.","role":"icoeins","src":"assets/ieee_xplore_page_evidence.webp"},{"id":"digitalmarketing","cat":"Training","title":"Soloni Motor · Digital Marketing Portfolio","descEN":"Cover of the training portfolio prepared for the Soloni Motor digital marketing exercise.","descID":"Sampul portofolio pelatihan yang disusun untuk latihan pemasaran digital Soloni Motor.","role":"","src":"assets/project_soloni_cover.webp"},{"id":"talentiv_project","cat":"Training","title":"Talentiv · Excel Fast Track Final Project","descEN":"Original cover of the completed training project on office administration with Excel.","descID":"Sampul asli proyek akhir pelatihan administrasi perkantoran menggunakan Excel.","role":"","src":"assets/project_talentiv_cover.webp"},{"id":"yec_project","cat":"Training","title":"YEC · Excel Final Exercise","descEN":"Privacy-conscious excerpt from the submitted Excel practice exercises (LEN/TRIM).","descID":"Cuplikan latihan Excel (LEN/TRIM) dengan data nama contoh tidak ditampilkan.","role":"","src":"assets/project_yec_excerpt_redacted.webp"},{"id":"training_bnsp","cat":"Training","title":"BNSP · Digital Marketing Competency","descEN":"Competency certificate from LSP DITEKINDO under the BNSP framework, distinct from training completion.","descID":"Sertifikat kompetensi LSP DITEKINDO dalam kerangka BNSP, terpisah dari bukti penyelesaian pelatihan.","role":"","src":"assets/preview_bnsp.webp"},{"id":"training_sinergi","cat":"Training","title":"Sinergi Solusi · Digital Marketing Training","descEN":"Completion certificate for the March 2025 digital marketing training program.","descID":"Sertifikat penyelesaian pelatihan pemasaran digital pada Maret 2025.","role":"","src":"assets/preview_sinergi.webp"},{"id":"training_talentiv","cat":"Training","title":"Talentiv Academy · Excel Training","descEN":"Training completion certificate, separate from the final Excel project.","descID":"Sertifikat penyelesaian pelatihan, terpisah dari proyek akhir Excel.","role":"","src":"assets/preview_talentiv.webp"},{"id":"training_yec","cat":"Training","title":"YEC · Office Administration Excel Training","descEN":"YEC training completion certificate, separate from the exercise workbook.","descID":"Sertifikat penyelesaian pelatihan YEC, terpisah dari workbook latihan.","role":"","src":"assets/preview_yec.webp"}];
-const UPDATED_PROJECTS = [{"key":"ieee_paper","tag":"RESEARCH","statusEN":"Published conference paper","statusID":"Paper konferensi terpublikasi","title":"VAT E-Invoicing · IEEE ICOEINS 2026","descEN":"First-authored conference paper published in IEEE Xplore (DOI: 10.1109/ICOEINS69996.2026.11605821). The research design is not a deployed tax system.","descID":"Paper konferensi sebagai penulis pertama yang terbit di IEEE Xplore (DOI: 10.1109/ICOEINS69996.2026.11605821). Rancangan penelitian ini bukan sistem pajak yang sudah diterapkan.","url":"https://ieeexplore.ieee.org/document/11605821","image":"assets/project_ieee_paper.webp","rgUrl":"https://www.researchgate.net/publication/410675713_A_Compliance-by-Design_Supervisory_Ledger_for_VAT_e-Invoicing_on_Permissioned_Blockchains"},{"key":"pkm","tag":"PKM-GFT","statusEN":"Conceptual proposal","statusID":"Proposal konseptual","title":"EasyCheck · AI/IoT Stock Monitoring","descEN":"Written PKM-GFT proposal for an AI/IoT food-stock monitoring concept; selected at faculty-level screening. No deployed system is claimed.","descID":"Proposal tertulis PKM-GFT mengenai konsep pemantauan persediaan pangan berbasis AI/IoT; lolos seleksi tingkat fakultas. Tidak diklaim telah diterapkan.","image":"assets/project_easycheck_dashboard.webp"},{"key":"ppko","tag":"PPKO","statusEN":"Community proposal","statusID":"Proposal pengabdian","title":"Rumah Sampah Digital · Sukapura","descEN":"PPKO community program proposal for a digital waste shelter in Sukapura. The excerpt is from the original proposal; member IDs and contact details are not shown.","descID":"Proposal program PPKO terkait rumah sampah digital di Sukapura. Cuplikan berasal dari proposal asli; nomor mahasiswa dan kontak anggota tim tidak ditampilkan.","image":"assets/ppko.webp"},{"key":"talentiv_project","tag":"EXCEL","statusEN":"Completed training project","statusID":"Proyek pelatihan selesai","title":"Talentiv · Excel Fast Track Final Project","descEN":"Excel Fast Track training deliverable covering office administration, data cleansing, and spreadsheet reporting. Original cover shown; source workbook kept offline.","descID":"Hasil pelatihan Excel Fast Track mengenai administrasi perkantoran, pembersihan data, dan pelaporan spreadsheet. Sampul ditampilkan; workbook sumber tidak dipublikasikan.","image":"assets/project_talentiv_cover.webp"},{"key":"yec_project","tag":"YEC","statusEN":"Completed practice exercises","statusID":"Latihan praktik selesai","title":"YEC · Excel Final Exercise","descEN":"YEC Excel office administration exercises, including LEN and TRIM practice. The evidence excerpt excludes sample names.","descID":"Latihan Excel administrasi perkantoran YEC, termasuk LEN dan TRIM. Cuplikan bukti tidak memperlihatkan nama pada data contoh.","image":"assets/project_yec_excerpt_redacted.webp"},{"key":"digitalmarketing","tag":"DIGITAL","statusEN":"Training portfolio","statusID":"Portofolio pelatihan","title":"Soloni Motor · Digital Marketing","descEN":"Digital marketing training portfolio featuring business profiling and promotional planning for Soloni Motor; training deliverable, not verified business results.","descID":"Portofolio pelatihan pemasaran digital untuk profil usaha dan perencanaan promosi Soloni Motor; hasil latihan, bukan bukti dampak bisnis.","image":"assets/project_soloni_cover.webp"},{"key":"shanti","tag":"BUSINESS","statusEN":"Academic entrepreneurship","statusID":"Kewirausahaan akademik","title":"Shanti Dhipa · Entrepreneurship","descEN":"Academic entrepreneurship project documented through a team activity photo, business proposal and budgeting plan.","descID":"Proyek kewirausahaan akademik dengan dokumentasi foto tim, proposal usaha, dan rencana anggaran.","image":"assets/shanti.webp"},{"key":"sidebites","tag":"BUSINESS","statusEN":"Academic entrepreneurship","statusID":"Kewirausahaan akademik","title":"SideBites · Entrepreneurship","descEN":"Academic entrepreneurship project supported by a final report, financial planning worksheet and team photo.","descID":"Proyek kewirausahaan akademik yang didukung laporan akhir, lembar perencanaan keuangan, dan foto tim.","image":"assets/sidebites.webp"}];
+const UPDATED_GALLERY = [{"id":"bigdata","cat":"Laboratory","title":"Big Data Lab · MCS-02","descEN":"Practical session with a supported class.","descID":"Sesi praktikum bersama salah satu kelas.","role":"bigdata","src":"assets/bigdata.webp"},{"id":"bigdata2","cat":"Laboratory","title":"Big Data Lab · SSBD-01","descEN":"Second class activity in the 2025–26 laboratory period.","descID":"Dokumentasi kelas kedua pada periode 2025–26.","role":"bigdata","src":"assets/bigdata2.webp"},{"id":"metkuan","cat":"Laboratory","title":"Quantitative Methods Laboratory","descEN":"Classroom documentation from quantitative methods activities.","descID":"Dokumentasi kegiatan laboratorium metode kuantitatif.","role":"metkuan","src":"assets/metkuan.webp"},{"id":"djp","cat":"Professional","title":"West Jakarta Tax Office Internship","descEN":"Professional internship documentation; no taxpayer records shown.","descID":"Dokumentasi magang profesional tanpa menampilkan data wajib pajak.","role":"djp","src":"assets/djp.webp"},{"id":"cari","cat":"Professional","title":"CariKosKu · Accommodation Team","descEN":"Field and accommodation-data work documentation.","descID":"Dokumentasi kegiatan lapangan dan pengelolaan data akomodasi.","role":"carikosku","src":"assets/cari.webp"},{"id":"kti","cat":"Professional","title":"Telkom KTI · Industry Practice","descEN":"Vocational industry practice field documentation.","descID":"Dokumentasi praktik kerja industri.","role":"telkomkti","src":"assets/kti.webp"},{"id":"cohort","cat":"Organization","title":"KBMS Sulawesi 2022 Cohort","descEN":"Cohort gathering; individual membership datasets remain private.","descID":"Kegiatan angkatan; basis data anggota tetap privat.","role":"kbmscohort","src":"assets/cohort.webp"},{"id":"kbmslead","cat":"Organization","title":"KBMS Internal Leadership","descEN":"Selected leadership-period activity documentation.","descID":"Dokumentasi kegiatan selama periode kepengurusan.","role":"kbmsvice","src":"assets/kbmslead.webp"},{"id":"rtc","cat":"Organization","title":"Roadshow to Celebes","descEN":"School outreach program documentation.","descID":"Dokumentasi sosialisasi sekolah.","role":"rtc","src":"assets/rtc.webp"},{"id":"scbd","cat":"Laboratory","title":"SCBD Laboratory Community","descEN":"Laboratory community and organizational activities.","descID":"Kegiatan komunitas dan organisasi laboratorium.","role":"scbd","src":"assets/scbd.webp"},{"id":"scbdteam","cat":"Laboratory","title":"SCBD Internal Division","descEN":"Internal division activity documentation.","descID":"Dokumentasi kegiatan divisi internal.","role":"scbd","src":"assets/scbdteam.webp"},{"id":"psdm","cat":"Organization","title":"KPM Member Development","descEN":"Student protocol group activities.","descID":"Kegiatan kelompok protokoler mahasiswa.","role":"kpmpsdm","src":"assets/psdm.webp"},{"id":"diklat","cat":"Events","title":"KPM Diklat Mula","descEN":"New-member training event documentation.","descID":"Dokumentasi pelatihan anggota baru.","role":"diklat","src":"assets/diklat.webp"},{"id":"oprec","cat":"Events","title":"KPM Recruitment Committee","descEN":"Recruitment coordination documentation.","descID":"Dokumentasi koordinasi rekrutmen.","role":"oprec","src":"assets/oprec.webp"},{"id":"oprec2","cat":"Events","title":"KPM Open Recruitment","descEN":"Recruitment event activity.","descID":"Kegiatan open recruitment.","role":"oprec","src":"assets/oprec2.webp"},{"id":"prokontra","cat":"Events","title":"Pro Kontra & Development Course","descEN":"Event-management activity with student protocol participants.","descID":"Kegiatan pengelolaan acara bersama peserta protokoler.","role":"prokontra","src":"assets/prokontra.webp"},{"id":"blue2","cat":"Events","title":"Blue Eksplora","descEN":"Competition and mentoring program documentation.","descID":"Dokumentasi kompetisi dan program mentoring.","role":"blue","src":"assets/blue2.webp"},{"id":"matcha","cat":"Events","title":"MATCHA Art Challenge","descEN":"Fundraising committee and event team.","descID":"Panitia dana usaha dan tim kegiatan.","role":"matcha","src":"assets/matcha.webp"},{"id":"matchamc","cat":"Events","title":"MATCHA Audition MC","descEN":"Master-of-ceremonies activity during auditions.","descID":"Kegiatan pembawa acara pada sesi audisi.","role":"matcha","src":"assets/matchamc.webp"},{"id":"hajatan","cat":"Events","title":"MBTI Hajatan","descEN":"Stage and venue activity.","descID":"Kegiatan panggung dan lokasi acara.","role":"hajatan","src":"assets/hajatan.webp"},{"id":"hajatan2","cat":"Events","title":"MBTI Hajatan Community","descEN":"Group event documentation.","descID":"Dokumentasi kegiatan kelompok.","role":"hajatan","src":"assets/hajatan2.webp"},{"id":"dtech","cat":"Events","title":"D-Techtion Online Event","descEN":"Online program and sponsorship-related activity.","descID":"Dokumentasi program daring dan sponsorship.","role":"dtechtion","src":"assets/dtech.webp"},{"id":"lapor","cat":"Events","title":"LAPOR · KPM West Java","descEN":"Student protocol liaison event.","descID":"Kegiatan penghubung acara protokoler.","role":"lapor","src":"assets/lapor.webp"},{"id":"wis","cat":"Events","title":"Graduation Protocol","descEN":"University graduation ceremony documentation.","descID":"Dokumentasi protokoler wisuda.","role":"graduation","src":"assets/wis.webp"},{"id":"sudut","cat":"Community","title":"Sudut Berbagi","descEN":"Volunteer logistics and community activities.","descID":"Logistik relawan dan kegiatan sosial.","role":"sudut","src":"assets/sudut.webp"},{"id":"sudut2","cat":"Community","title":"Sudut Berbagi Community","descEN":"Another view of the community activity.","descID":"Dokumentasi lain kegiatan sosial.","role":"sudut","src":"assets/sudut2.webp"},{"id":"clean","cat":"Community","title":"Post-Flood Clean-Up","descEN":"Student volunteer flood response.","descID":"Kegiatan relawan mahasiswa pascabanjir.","role":"cleanup","src":"assets/clean.webp"},{"id":"clean2","cat":"Community","title":"Post-Flood Volunteer Team","descEN":"Group clean-up activity after flooding.","descID":"Kegiatan pembersihan kelompok pascabanjir.","role":"cleanup","src":"assets/clean2.webp"},{"id":"shanti","cat":"Projects","title":"Shanti Dhipa · Entrepreneurship Project","descEN":"Student team documentation supporting the academic entrepreneurship proposal and budget plan.","descID":"Dokumentasi tim untuk proposal dan perencanaan anggaran proyek kewirausahaan akademik.","role":"","src":"assets/shanti.webp"},{"id":"sidebites","cat":"Projects","title":"SideBites · Entrepreneurship Fieldwork","descEN":"Field activity from the SideBites student entrepreneurship project.","descID":"Kegiatan lapangan proyek kewirausahaan mahasiswa SideBites.","role":"","src":"assets/sidebites.webp"},{"id":"ppko","cat":"Projects","title":"PPKO · Sukapura Program Proposal","descEN":"Team documentation associated with planning the Rumah Sampah Digital proposal; not evidence of implementation.","descID":"Dokumentasi tim dalam perencanaan proposal Rumah Sampah Digital; bukan bukti implementasi program.","role":"","src":"assets/ppko.webp"},{"id":"sidebites_team","cat":"Projects","title":"SideBites · Student Project Team","descEN":"Team documentation associated with the SideBites entrepreneurship report and financial planning.","descID":"Dokumentasi tim terkait laporan kewirausahaan SideBites dan perencanaan keuangannya.","role":"","src":"assets/project_sidebites_team.webp"},{"id":"pkm","cat":"Projects","title":"EasyCheck · PKM-GFT Team","descEN":"Team documentation supporting the 2025 PKM-GFT concept proposal; not evidence of a deployed platform.","descID":"Dokumentasi tim pendukung proposal konsep PKM-GFT 2025; bukan bukti platform telah diterapkan.","role":"","src":"assets/project_pkm_team.webp"},{"id":"pkb","cat":"Organization","title":"KBMS Organizational Activity","descEN":"Selected Sulawesi student organization documentation.","descID":"Dokumentasi kegiatan organisasi mahasiswa Sulawesi.","role":"kbmsvice","src":"assets/pkb.webp"},{"id":"icoeins_presentation","cat":"Research","title":"ICOEINS 2026 · International Conference Presentation","descEN":"Presentation of the first-authored VAT e-invoicing paper at ICOEINS 2026.","descID":"Presentasi paper e-invoicing PPN sebagai penulis pertama pada ICOEINS 2026.","role":"icoeins","src":"assets/icoeins_presentation.webp"},{"id":"scbd_graduation","cat":"Research","title":"ICOEINS 2026 · Post-Conference Documentation","descEN":"Photo taken after the ICOEINS 2026 presentation, in front of the SCBD Laboratory Class of 2025 display.","descID":"Foto setelah presentasi ICOEINS 2026, di depan dokumentasi SCBD Laboratory Class of 2025.","role":"icoeins","src":"assets/icoeins_campus.webp"}];
+const UPDATED_PROJECTS = [{"key":"ieee_paper","tag":"RESEARCH","statusEN":"Published conference paper","statusID":"Paper konferensi terpublikasi","title":"VAT E-Invoicing · IEEE ICOEINS 2026","descEN":"First-authored conference paper published in IEEE Xplore (DOI: 10.1109/ICOEINS69996.2026.11605821). The research design is not a deployed tax system.","descID":"Paper konferensi sebagai penulis pertama yang terbit di IEEE Xplore (DOI: 10.1109/ICOEINS69996.2026.11605821). Rancangan penelitian ini bukan sistem pajak yang sudah diterapkan.","url":"https://ieeexplore.ieee.org/document/11605821","image":"assets/ieee_xplore_page_evidence.webp","rgUrl":"https://www.researchgate.net/publication/410675713_A_Compliance-by-Design_Supervisory_Ledger_for_VAT_e-Invoicing_on_Permissioned_Blockchains"},{"key":"pkm","tag":"PKM-GFT","statusEN":"Conceptual proposal","statusID":"Proposal konseptual","title":"EasyCheck · AI/IoT Stock Monitoring","descEN":"Written PKM-GFT proposal for an AI/IoT food-stock monitoring concept; selected at faculty-level screening. No deployed system is claimed.","descID":"Proposal tertulis PKM-GFT mengenai konsep pemantauan persediaan pangan berbasis AI/IoT; lolos seleksi tingkat fakultas. Tidak diklaim telah diterapkan.","image":"assets/project_pkm_team.webp"},{"key":"ppko","tag":"PPKO","statusEN":"Community proposal","statusID":"Proposal pengabdian","title":"Rumah Sampah Digital · Sukapura","descEN":"PPK Ormawa proposal for a digital waste-shelter concept in Sukapura Village. The proposal documents planning, not implementation.","descID":"Proposal PPK Ormawa mengenai konsep rumah sampah digital di Desa Sukapura. Proposal ini mendokumentasikan perencanaan, bukan implementasi.","image":"assets/ppko.webp"},{"key":"talentiv_project","tag":"EXCEL","statusEN":"Completed training project","statusID":"Proyek pelatihan selesai","title":"Talentiv · Excel Fast Track Final Project","descEN":"Excel Fast Track project: a presentation exported to PDF and the original office-administration workbook, both available below.","descID":"Proyek Excel Fast Track: presentasi berformat PDF dan workbook administrasi perkantoran asli, tersedia untuk diunduh.","image":"assets/project_talentiv_cover.webp"},{"key":"yec_project","tag":"YEC","statusEN":"Completed practice exercises","statusID":"Latihan praktik selesai","title":"YEC · Excel Final Exercise","descEN":"YEC office-administration Excel exercise. Download the original XLSX workbook below.","descID":"Latihan Excel administrasi perkantoran YEC. Workbook XLSX asli dapat diunduh di bawah.","image":"assets/project_yec_excerpt_redacted.webp"},{"key":"digitalmarketing","tag":"DIGITAL","statusEN":"Training portfolio","statusID":"Portofolio pelatihan","title":"Soloni Motor · Digital Marketing","descEN":"Soloni Motor digital-marketing training portfolio, supplied as a PDF presentation rather than an editable PPTX.","descID":"Portofolio pelatihan pemasaran digital Soloni Motor, tersedia sebagai presentasi PDF, bukan PPTX yang dapat diedit.","image":"assets/project_soloni_cover.webp"},{"key":"shanti","tag":"BUSINESS","statusEN":"Academic entrepreneurship","statusID":"Kewirausahaan akademik","title":"Shanti Dhipa · Entrepreneurship","descEN":"Academic entrepreneurship project documented through a team activity photo, business proposal and budgeting plan.","descID":"Proyek kewirausahaan akademik dengan dokumentasi foto tim, proposal usaha, dan rencana anggaran.","image":"assets/shanti.webp"},{"key":"sidebites","tag":"BUSINESS","statusEN":"Academic entrepreneurship","statusID":"Kewirausahaan akademik","title":"SideBites · Entrepreneurship","descEN":"Student entrepreneurship project, supported by its final report (PDF), cash-flow workbook (XLSX), and activity photos.","descID":"Proyek kewirausahaan mahasiswa, didukung laporan akhir (PDF), workbook arus kas (XLSX), dan foto kegiatan.","image":"assets/sidebites.webp"}];
 const UPDATED_CERTS = [{"key": "bnsp", "title": "Digital Marketing · BNSP", "issuer": "LSP DITEKINDO / BNSP", "date": "Mar 2025", "descEN": "Competency certification; recorded validity until March 2028.", "descID": "Sertifikasi kompetensi; masa berlaku tercatat hingga Maret 2028."}, {"key": "sinergi", "title": "Digital Marketing Training", "issuer": "Sinergi Solusi Academy · 32 hours", "date": "Mar 2025", "descEN": "Training completion, distinct from the BNSP competency certificate.", "descID": "Pelatihan, terpisah dari sertifikasi kompetensi BNSP."}, {"key": "eprt", "title": "English Proficiency Test · EPrT 450", "issuer": "Telkom University", "date": "May 2026", "descEN": "Language test score of 450; recorded expiry May 2028.", "descID": "Skor tes bahasa 450; masa berlaku tercatat hingga Mei 2028."}, {"key": "talentiv", "title": "Excel Fast Track · 16 hours", "issuer": "Talentiv Academy", "date": "Oct 2026", "descEN": "Training completion and separate final Excel project.", "descID": "Penyelesaian pelatihan dan proyek akhir Excel terpisah."}, {"key": "yec", "title": "Excel for Office Administration · 9 hours", "issuer": "YEC", "date": "Nov 2026", "descEN": "Office administration Excel training with final exercises.", "descID": "Pelatihan Excel administrasi perkantoran dengan latihan akhir."}];
 const UPDATED_EVENT_DOCS = [{"key":"matchacert","role":"matcha","title":"MATCHA 2023 · Fundraising","issuer":"HIMA MBTI"},{"key":"rtccert","role":"rtc","title":"Roadshow to Celebes · PR/Sponsorship","issuer":"KBMS"},{"key":"gaucert","role":"dance","title":"KBMS Cultural Event 2022 · Performer","issuer":"KBMS"},{"key":"diklatcert","role":"diklat","title":"KPM Diklat Mula","issuer":"KPM"},{"key":"prokontracert","role":"prokontra","title":"KPM Pro Kontra / Development","issuer":"KPM"},{"key":"psdmcert","role":"kpmpsdm","title":"KPM Member Development","issuer":"KPM"},{"key":"wiscert","role":"graduation","title":"Graduation Protocol","issuer":"KPM"},{"key":"dtechcert","role":"dtechtion","title":"D-Techtion Sponsorship","issuer":"HIMA MBTI"},{"key":"hajatancert","role":"hajatan","title":"MBTI Hajatan 2023","issuer":"HIMA MBTI"},{"key":"sudutcert","role":"sudut","title":"Sudut Berbagi · Logistics","issuer":"HIMA MBTI"},{"key":"bigdatacert","role":"bigdata","title":"Big Data Lab Assistant","issuer":"Telkom University"},{"key":"metkuancert","role":"metkuan","title":"Quantitative Methods Assistant","issuer":"Telkom University"},{"key":"djpcert","role":"djp","title":"Tax Administration Internship","issuer":"West Jakarta Regional Tax Office"},{"key":"caricert","role":"carikosku","title":"CariKosKu Internship","issuer":"CariKosKu"},{"key":"kticert","role":"telkomkti","title":"Telkom KTI Industry Practice","issuer":"Telkom KTI"},{"key":"imc","role":"imcpresenter","title":"IMC-DBE 2025 · Campus Research Presenter","issuer":"Telkom University"},{"key":"icoeinscert","role":"icoeins","title":"ICOEINS 2026 · International Conference Presenter","issuer":"Telkom University"}];
 const safeImageNames = new Set([
@@ -4795,6 +4807,8 @@ const safeImageNames = new Set([
   ...UPDATED_PROJECTS.map(x=>x.image||`assets/project_${x.key}.webp`),
   ...UPDATED_CERTS.map(x=>`assets/preview_${x.key}.webp`),
   ...UPDATED_EVENT_DOCS.map(x=>`assets/preview_${x.key}.webp`),
+  "assets/project_easycheck_dashboard.webp",
+  "assets/project_easycheck_distribution.webp",
   "assets/portrait.webp",
   "assets/academic_diploma.webp",
   "assets/academic_transcript.webp"
@@ -4804,7 +4818,7 @@ I.navExperience=["Experience","Pengalaman"];
 I.navImpact=["Impact","Dampak"];
 I.navAwards=["Awards","Penghargaan"];
 I.navCredentials=["Certifications","Sertifikasi"];
-I.navCommittee=["Committee","Kepanitiaan"];
+I.navCommittee=["Role Certificates","Sertifikat Kegiatan"];
 I.navGallery=["Gallery","Galeri"];
 I.navContact=["Contact","Kontak"];
 I.navProjects=["Projects","Proyek"];
@@ -4818,10 +4832,10 @@ I.awardH2=["clear attribution.","atribusi yang jelas."];
 I.awardSub=["Individual academic achievements and collective organizational recognition are distinguished.","Pencapaian akademik pribadi dipisahkan dari penghargaan kolektif organisasi."];
 I.committeeH1=["Roles documented","Peran yang terdokumentasi"];
 I.committeeH2=["by evidence.","melalui bukti."];
-I.committeeSub=["Event and committee evidence is distinguished from professional competency certification.","Bukti kepanitiaan dan kegiatan dibedakan dari sertifikasi kompetensi profesional."];
+I.committeeSub=["Certificates for documented professional, laboratory, research, and student activities, organized by institution.","Sertifikat pengalaman profesional, laboratorium, riset, dan kegiatan mahasiswa yang dikelompokkan menurut institusi."];
 I.galleryH1=["People, projects,","Orang, proyek,"];
 I.galleryH2=["and work.","dan pekerjaan."];
-I.gallerySub=["Actual activity photos and redacted document previews, with context and related experiences.","Foto kegiatan, bukti proyek, dan pratinjau pelatihan dengan konteks serta cuplikan yang memperhatikan privasi."];
+I.gallerySub=["Photos of people, events, research presentations, and projects only. Certificates, documents, and concept graphics are kept in their related sections.","Hanya foto orang, kegiatan, presentasi riset, dan proyek. Sertifikat, dokumen, serta visual konsep berada di bagian terkait."];
 I.location=["Based in Bandung, West Java, Indonesia","Domisili Bandung, Jawa Barat, Indonesia"];
 I.mmnMilestoneHeading=["Selected milestones","Tonggak perjalanan"];
 I.mmnMilestone2022=["University studies","Mulai kuliah"];
@@ -4844,7 +4858,7 @@ const ACADEMIC_DECK = [
 let activeAcademic=0;
 let galleryFilter2026="All";
 let committeeFilter2026="All";
-const galleryCats2026=["All","Professional","Laboratory","Research","Organization","Events","Community","Projects","Training"];
+const galleryCats2026=["All","Professional","Laboratory","Research","Organization","Events","Community","Projects"];
 const galleryNames2026={
  All:["All","Semua"],Professional:["Professional","Profesional"],Laboratory:["Laboratory","Laboratorium"],Research:["Research","Penelitian"],Organization:["Organization","Organisasi"],
  Events:["Events","Kegiatan"],Community:["Community","Sosial"],Projects:["Projects","Proyek"],Training:["Training","Pelatihan"]
@@ -5165,38 +5179,48 @@ function showGalleryPhoto2026(i){
  )}</p>
  `);
 }
+function projectDownloadActions2026(key){
+ const root=(typeof PORTFOLIO_DOCS_2026!=='undefined')?PORTFOLIO_DOCS_2026:null;
+ const docs=root?.project?.[key]||[];
+ return docs.map(k=>{
+  const d=root.entries[k];if(!d)return '';
+  const label=tr(d.en,d.id);
+  return `<a class="btn mmn-download-link" href="${safe(d.path)}" download="${safe(d.filename)}" type="${safe(d.mime)}" title="${safe(label)}">${safe(label)} ↓</a>`;
+ }).join('');
+}
+
 function renderProjectCards2026(){
  $("#projectGrid").innerHTML=UPDATED_PROJECTS.map((x,i)=>{
   const image=x.image||`assets/project_${x.key}.webp`;
-  return `<article class="project">
+  const downloadable=projectDownloadActions2026(x.key);
+  return `<article class="project mmn-project-revised" data-project-key="${safe(x.key)}">
    <div class="project-image"><img loading="lazy" src="${safe(image)}" data-project-img="${i}" alt="${safe(x.title)}">
-   <span class="project-status">${safe(tr(x.statusEN,x.statusID))}</span></div>
+    <span class="project-status">${safe(tr(x.statusEN,x.statusID))}</span></div>
    <span class="eyebrow">${safe(x.tag)}</span>
    <h3>${safe(x.title)}</h3>
    <p>${safe(tr(x.descEN,x.descID))}</p>
-   <div class="links">
-    <button class="btn" type="button" data-project-preview="${i}">${tr("Preview evidence","Pratinjau bukti")} ↗</button>
-    ${x.url?`<a class="btn" href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">IEEE Xplore ↗</a>`:""}
-    ${x.rgUrl?`<a class="btn" href="${safe(x.rgUrl)}" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a>`:""}
-
-    ${typeof PORTFOLIO_DOCS_2026!=='undefined'&&PORTFOLIO_DOCS_2026.project[x.key]?PORTFOLIO_DOCS_2026.project[x.key].map(doc=>`<button class="btn" type="button" data-doc-key="${safe(doc)}">${tr("View document","Lihat dokumen")} ↗</button>`).join(""):""}
+   <div class="links mmn-project-actions">
+    ${downloadable}
+    ${x.key==='pkm'?`<button class="btn mmn-secondary-action" type="button" data-project-preview="${i}">${tr('See design visuals','Lihat visual konsep')} ↗</button>`:''}
+    ${x.key==='ieee_paper'?`<button class="btn mmn-secondary-action" type="button" data-project-preview="${i}">${tr('Research evidence','Bukti penelitian')} ↗</button>`:''}
+    ${x.url?`<a class="btn" href="${safe(x.url)}" target="_blank" rel="noopener noreferrer">IEEE Xplore ↗</a>`:''}
+    ${x.rgUrl?`<a class="btn" href="${safe(x.rgUrl)}" target="_blank" rel="noopener noreferrer">ResearchGate ↗</a>`:''}
    </div>
   </article>`;
  }).join("");
-  // If a source image has not been committed, do not show a broken image icon.
-  document.querySelectorAll("#projectGrid img[data-project-img]").forEach(img=>{
-    img.addEventListener("error",()=>{
-      if(img.dataset.projectFallback==="1"){
-        img.style.opacity="0";
-        img.parentElement.classList.add("mmn-project-img-missing");
-        return;
-      }
-      img.dataset.projectFallback="1";
-      const id=Number(img.dataset.projectImg);
-      if(id===0){img.src="assets/ieee_xplore_page_evidence.webp";}
-      else {img.style.opacity="0";img.parentElement.classList.add("mmn-project-img-missing");}
-    });
+ document.querySelectorAll("#projectGrid img[data-project-img]").forEach(img=>{
+  img.addEventListener("error",()=>{
+   const id=Number(img.dataset.projectImg);
+   const x=UPDATED_PROJECTS[id];
+   if(img.dataset.projectFallback==='1'){
+    img.style.opacity='0';img.parentElement.classList.add('mmn-project-img-missing');return;
+   }
+   img.dataset.projectFallback='1';
+   if(x?.key==='ieee_paper')img.src='assets/icoeins_presentation.webp';
+   else if(x?.key==='pkm')img.src='assets/project_easycheck_distribution.webp';
+   else {img.style.opacity='0';img.parentElement.classList.add('mmn-project-img-missing');}
   });
+ });
 }
 function showProject2026(i){
  const x=UPDATED_PROJECTS[i];if(!x)return;
@@ -5205,10 +5229,10 @@ function showProject2026(i){
  const scope={
   pkm:["Excerpt from the written PKM-GFT proposal. This is a proposed concept, not an application currently in use.",
        "Cuplikan dari proposal tertulis PKM-GFT. Ini merupakan rancangan, bukan aplikasi yang telah digunakan."],
-  ppko:["The preview shows the original proposal's introduction. The complete file contains team identifiers and contact details, so only the selected page is publicly displayed.",
-        "Pratinjau menampilkan bagian pendahuluan proposal asli. Berkas lengkap memuat identitas dan kontak anggota tim, sehingga hanya halaman pilihan yang ditampilkan."],
-  talentiv_project:["The original project-cover page is shown; the complete training workbook is retained separately.",
-       "Yang ditampilkan adalah sampul asli proyek. Workbook kerja disimpan terpisah."],
+  ppko:["The downloadable proposal is the source document; review any team identifiers and contact details before publishing it publicly.",
+        "Proposal dapat diunduh sebagai dokumen sumber; periksa identitas dan kontak anggota tim sebelum dipublikasikan."],
+  talentiv_project:["The PDF presentation and the source workbook can be downloaded from this project card.",
+       "Presentasi PDF dan workbook sumber dapat diunduh melalui kartu proyek."],
   yec_project:["This excerpt is drawn from the submitted LEN/TRIM exercises, with the example names excluded.",
        "Cuplikan latihan LEN/TRIM YEC yang telah dikerjakan; nama pada data contoh disamarkan."],
   digitalmarketing:["The original cover of the Soloni Motor training portfolio is shown.",
@@ -5235,12 +5259,17 @@ function showProject2026(i){
    <img src="assets/icoeins_presenter_certificate.webp" alt="Presenter certificate"><small>${tr("Presenter certificate","Sertifikat presenter")}</small></button>
  </div><div class="modal-links">
  <a href="assets/icoeins_2026_presentation.pptx" download>${tr("Download conference slides (PPTX)","Unduh slide konferensi (PPTX)")} ↓</a></div>`:""}
+ ${x.key==='pkm'?`<h3>${tr('Concept visuals from the proposal','Visual konsep dari proposal')}</h3>
+ <div class="modal-evidence">
+  <button type="button" data-asset="assets/project_easycheck_dashboard.webp" data-asset-title="EasyCheck · Dashboard concept"><img src="assets/project_easycheck_dashboard.webp" alt="EasyCheck conceptual dashboard"><small>${tr('Dashboard concept','Konsep dasbor')}</small></button>
+  <button type="button" data-asset="assets/project_easycheck_distribution.webp" data-asset-title="EasyCheck · Distribution concept"><img src="assets/project_easycheck_distribution.webp" alt="EasyCheck distribution concept"><small>${tr('Distribution concept','Konsep distribusi')}</small></button>
+ </div>`:''}
  ${related.length?`<div class="modal-evidence">${related.map(g=>`
   <button type="button" data-asset="${safe(g.src)}" data-asset-title="${safe(g.title)}">
    <img src="${safe(g.src)}" alt="${safe(g.title)}"><small>${safe(g.title)}</small>
   </button>`).join("")}</div>`:""}
  ${scope[x.key]?`<p class="note-privacy">${tr(...scope[x.key])}</p>`:""}
- ${typeof PORTFOLIO_DOCS_2026!=="undefined"&&PORTFOLIO_DOCS_2026.project[x.key]?`<div class="modal-links">${PORTFOLIO_DOCS_2026.project[x.key].map(doc=>`<button class="btn" type="button" data-doc-key="${safe(doc)}">${tr("View supporting document","Lihat dokumen pendukung")} ↗</button>`).join("")}</div>`:""}
+ ${projectDownloadActions2026(x.key)?`<div class="modal-links">${projectDownloadActions2026(x.key)}</div>`:""}
  `);
 }
 function renderProfessionalCerts2026(){
@@ -5583,60 +5612,7 @@ if(document.readyState==="loading"){
  draw("bars");
 })();
 </script>
-<!-- START: MMN 6-POINT UPDATE — paste once above 
-<style id="portfolio-doc-viewer-style">
-#dialog.mmn-doc-mode{width:min(1120px,calc(100vw - 18px));max-height:96vh}
-#dialog.mmn-doc-mode .modal-body{padding:10px 14px 18px}
-#dialog.mmn-doc-mode .modal-header{padding:13px 17px}
-.mmn-doc-frame{display:block;width:100%;height:min(73vh,790px);min-height:360px;border:1px solid #276663;background:#fff;border-radius:10px}
-.mmn-doc-warning{font-size:11px;color:#b5d1c8;line-height:1.5;padding:8px 3px 4px}
-@media(max-width:600px){.mmn-doc-frame{min-height:420px;height:69vh}}
-</style>
-<script id="portfolio-document-viewer-2026">
-// PDFs use the browser's native inline viewer. Excel uses static, read-only HTML excerpts.
-const PORTFOLIO_DOCS_2026={
-  entries:{
-    bnsp:{title:'Digital Marketing · BNSP Competency Certificate',type:'pdf',path:'assets/documents/certificate_bnsp_competence.pdf'},
-    sinergi:{title:'Digital Marketing · Training Certificate',type:'pdf',path:'assets/documents/certificate_digital_marketing_training.pdf'},
-    talentiv_cert:{title:'Excel Fast Track · Talentiv Certificate',type:'pdf',path:'assets/documents/certificate_talentiv.pdf'},
-    yec_cert:{title:'Excel Office Administration · YEC Certificate',type:'pdf',path:'assets/documents/certificate_yec.pdf'},
-    talentiv_report:{title:'Excel Fast Track · Final Project Report',type:'pdf',path:'assets/documents/project_talentiv_excel_report.pdf'},
-    soloni_report:{title:'Soloni Motor · Digital Marketing Portfolio',type:'pdf',path:'assets/documents/project_soloni_motor_portfolio.pdf'},
-    talentiv_sheet:{title:'Excel Fast Track · Read-only Workbook',type:'html',path:'assets/documents/view_talentiv.html'},
-    yec_sheet:{title:'YEC · Read-only Workbook',type:'html',path:'assets/documents/view_yec.html'},
-    shanti_sheet:{title:'Shanti Dhipa · Budgeting Workbook',type:'html',path:'assets/documents/view_shanti.html'},
-    sidebites_sheet:{title:'SideBites · Cash Flow Workbook',type:'html',path:'assets/documents/view_sidebites.html'}
-  },
-  project:{
-    talentiv_project:['talentiv_report','talentiv_sheet'],
-    yec_project:['yec_sheet'],
-    digitalmarketing:['soloni_report'],
-    shanti:['shanti_sheet'],
-    sidebites:['sidebites_sheet']
-  },
-  certificate:{bnsp:'bnsp',sinergi:'sinergi',talentiv:'talentiv_cert',yec:'yec_cert'}
-};
-function openPortfolioDocument2026(key){
-  const doc=PORTFOLIO_DOCS_2026.entries[key];if(!doc)return;
-  const box=document.getElementById('dialog');box.classList.add('mmn-doc-mode');
-  const uri=doc.path+(doc.type==='pdf'?'#toolbar=0&navpanes=0&view=FitH':'');
-  // Predefined local paths only; user-supplied arbitrary URLs are not accepted.
-  modal(lang==='id'?'Penampil dokumen':'Document viewer',doc.title,
-    `<iframe class="mmn-doc-frame" loading="eager" title="${doc.title}" src="${uri}" referrerpolicy="same-origin"></iframe>`+
-    `<p class="mmn-doc-warning">${tr(
-      'Read-only display; PDF behavior varies by browser. Public web documents can still be saved using their URL. Workbook views are published excerpts, not editable XLSX files.',
-      'Tampilan untuk dibaca; perilaku PDF bergantung browser. Dokumen publik tetap dapat disimpan melalui URL. Pratinjau Excel adalah cuplikan, bukan file XLSX yang dapat diedit.'
-    )}</p>`);
-}
-document.addEventListener('click',e=>{
-  const t=e.target.closest('button[data-doc-key]');
-  if(t){e.preventDefault();openPortfolioDocument2026(t.dataset.docKey)}
-  const closeBtn=e.target.closest('#dialog button[aria-label],#dialog [data-close]');
-  if(closeBtn)document.getElementById('dialog')?.classList.remove('mmn-doc-mode');
-},true);
-document.getElementById('dialog')?.addEventListener('close',()=>document.getElementById('dialog').classList.remove('mmn-doc-mode'));
-</script>
-</body> -->
+
 <style id="mmn-six-update-style">
 /* 1. Navbar buttons: compact, scrollable and highlighted. */
 @media (min-width:901px){
@@ -6182,5 +6158,50 @@ header.top .nav-right button:focus-visible {
 })();
 
 </script>
+<script id="mmn-active-project-documents-2026">
+/* Every project download points to a same-origin static asset in /assets/documents/.
+   GitHub/Vercel must contain the documents before the buttons can succeed. */
+const PORTFOLIO_DOCS_2026={
+ entries:{
+  easycheck_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/documents/project_easycheck_proposal.pdf',filename:'EasyCheck_PKM_GFT_2025_Proposal.pdf',mime:'application/pdf'},
+  ppko_proposal:{en:'Download proposal (PDF)',id:'Unduh proposal (PDF)',path:'assets/documents/project_rumah_sampah_digital_proposal.pdf',filename:'Rumah_Sampah_Digital_PPKO_Proposal.pdf',mime:'application/pdf'},
+  talentiv_presentation:{en:'Download presentation (PDF)',id:'Unduh presentasi (PDF)',path:'assets/documents/project_talentiv_presentation.pdf',filename:'Talentiv_Excel_Fast_Track_Presentation.pdf',mime:'application/pdf'},
+  talentiv_workbook:{en:'Download workbook (XLSX)',id:'Unduh workbook (XLSX)',path:'assets/documents/project_talentiv_workbook.xlsx',filename:'Talentiv_Excel_Fast_Track_Workbook.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  yec_workbook:{en:'Download exercise (XLSX)',id:'Unduh latihan (XLSX)',path:'assets/documents/project_yec_final_exercise.xlsx',filename:'YEC_Final_Exercise.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  soloni_presentation:{en:'Download portfolio (PDF)',id:'Unduh portofolio (PDF)',path:'assets/documents/project_soloni_motor_presentation.pdf',filename:'Soloni_Motor_Digital_Marketing_Portfolio.pdf',mime:'application/pdf'},
+  shanti_proposal:{en:'Download business proposal (PDF)',id:'Unduh proposal bisnis (PDF)',path:'assets/documents/project_shanti_dhipa_proposal.pdf',filename:'Shanti_Dhipa_Business_Proposal.pdf',mime:'application/pdf'},
+  shanti_budget:{en:'Download budgeting (XLSX)',id:'Unduh anggaran (XLSX)',path:'assets/documents/project_shanti_dhipa_budget.xlsx',filename:'Shanti_Dhipa_Budgeting.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  sidebites_report:{en:'Download final report (PDF)',id:'Unduh laporan akhir (PDF)',path:'assets/documents/project_sidebites_report.pdf',filename:'SideBites_Final_Report.pdf',mime:'application/pdf'},
+  sidebites_cashflow:{en:'Download cash flow (XLSX)',id:'Unduh arus kas (XLSX)',path:'assets/documents/project_sidebites_cashflow.xlsx',filename:'SideBites_Cashflow.xlsx',mime:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},
+  bnsp:{title:'Digital Marketing · BNSP Competency Certificate',type:'pdf',path:'assets/documents/certificate_bnsp_competence.pdf'},
+  sinergi:{title:'Digital Marketing · Training Certificate',type:'pdf',path:'assets/documents/certificate_digital_marketing_training.pdf'},
+  talentiv_cert:{title:'Excel Fast Track · Talentiv Certificate',type:'pdf',path:'assets/documents/certificate_talentiv.pdf'},
+  yec_cert:{title:'Excel Office Administration · YEC Certificate',type:'pdf',path:'assets/documents/certificate_yec.pdf'}
+ },
+ project:{
+  pkm:['easycheck_proposal'],ppko:['ppko_proposal'],
+  talentiv_project:['talentiv_presentation','talentiv_workbook'],
+  yec_project:['yec_workbook'],digitalmarketing:['soloni_presentation'],
+  shanti:['shanti_proposal','shanti_budget'],sidebites:['sidebites_report','sidebites_cashflow']
+ },
+ certificate:{bnsp:'bnsp',sinergi:'sinergi',talentiv:'talentiv_cert',yec:'yec_cert'}
+};
+function openPortfolioDocument2026(key){
+ const doc=PORTFOLIO_DOCS_2026.entries[key];if(!doc||doc.type!=='pdf')return;
+ const frame=document.getElementById('dialog');
+ frame?.classList.add('mmn-cert-pdf-mode');
+ modal(lang==='id'?'Sertifikat':'Certificate',doc.title,
+  `<iframe title="${doc.title}" src="${doc.path}#view=FitH" class="mmn-cert-pdf-frame" loading="eager"></iframe>`);
+}
+document.addEventListener('click',function(e){
+ const btn=e.target.closest('button[data-doc-key]');
+ if(btn){e.preventDefault();openPortfolioDocument2026(btn.dataset.docKey)}
+},true);
+document.getElementById('dialog')?.addEventListener('close',()=>document.getElementById('dialog').classList.remove('mmn-cert-pdf-mode'));
+</script>
+<style id="mmn-certificate-viewer-style">
+#dialog.mmn-cert-pdf-mode{width:min(990px,calc(100vw - 16px));max-height:95vh;}
+.mmn-cert-pdf-frame{display:block;width:100%;height:min(70vh,720px);border:1px solid #315f60;border-radius:8px;background:#fff;}
+</style>
 </body>
 </html>
