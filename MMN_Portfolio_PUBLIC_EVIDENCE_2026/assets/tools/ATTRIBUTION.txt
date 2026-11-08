@@ -1,0 +1,10 @@
+LOCAL TOOL BADGE ATTRIBUTION
+
+Some pictograms incorporate glyphs from Font Awesome Free (Fonticons, Inc.).
+License for SVG Icons: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://fontawesome.com/license/free
+https://github.com/FortAwesome/Font-Awesome
+
+Each badge was composed for the portfolio. Labels, shapes and colors are for app
+recognition. Most are REPRESENTATIVE UI PICTOGRAMS and not official product logos.
+Trademark ownership belongs to the respective brands.

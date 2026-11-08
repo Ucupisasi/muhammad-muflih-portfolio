@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 72 72" role="img" aria-labelledby="ttlspss descspss">
+  <title id="ttlspss">SPSS</title>
+  <desc id="descspss">Representative tool pictogram (not an official product logo)</desc>
+  <rect x="1.25" y="1.25" width="69.5" height="69.5" rx="16" fill="#102D34" stroke="#31585B" stroke-width="1.5"/>
+  <rect x="9" y="8" width="54" height="44" rx="11" fill="#56A7EE" fill-opacity=".105"/>
+  <g color="#56A7EE" transform="translate(17.2500 9.2500) scale(0.073242)"><path fill="currentColor" d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l400 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 416c-8.8 0-16-7.2-16-16L64 64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L240 221.3l57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z"/></g>
+  <path d="M13 55 H59" stroke="#365C60" stroke-width="1"/>
+  <text x="36" y="66.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#E6FBF5">SPSS</text>
+</svg>

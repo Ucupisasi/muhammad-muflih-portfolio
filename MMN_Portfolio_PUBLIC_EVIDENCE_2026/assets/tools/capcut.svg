@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 72 72" role="img" aria-labelledby="ttlcapcut desccapcut">
+  <title id="ttlcapcut">CapCut</title>
+  <desc id="desccapcut">Representative tool pictogram (not an official product logo)</desc>
+  <rect x="1.25" y="1.25" width="69.5" height="69.5" rx="16" fill="#102D34" stroke="#31585B" stroke-width="1.5"/>
+  <rect x="9" y="8" width="54" height="44" rx="11" fill="#CBD8E1" fill-opacity=".105"/>
+  <g color="#CBD8E1" transform="translate(17.2500 9.2500) scale(0.073242)"><path fill="currentColor" d="M256 192l-39.5-39.5c4.9-12.6 7.5-26.2 7.5-40.5C224 50.1 173.9 0 112 0S0 50.1 0 112s50.1 112 112 112c14.3 0 27.9-2.7 40.5-7.5L192 256l-39.5 39.5c-12.6-4.9-26.2-7.5-40.5-7.5C50.1 288 0 338.1 0 400s50.1 112 112 112s112-50.1 112-112c0-14.3-2.7-27.9-7.5-40.5L499.2 76.8c7.1-7.1 7.1-18.5 0-25.6c-28.3-28.3-74.1-28.3-102.4 0L256 192zm22.6 150.6L396.8 460.8c28.3 28.3 74.1 28.3 102.4 0c7.1-7.1 7.1-18.5 0-25.6L342.6 278.6l-64 64zM64 112a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm48 240a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></g>
+  <path d="M13 55 H59" stroke="#365C60" stroke-width="1"/>
+  <text x="36" y="66.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" letter-spacing=".9" fill="#E6FBF5">CUT</text>
+</svg>
