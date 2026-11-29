@@ -2072,6 +2072,11 @@ dialog::backdrop {
 <div class="portrait-inner">
 <span class="monogram" id="monogram">MN</span>
 <img alt="Portrait of Muhammad Muflih Nasaruddin" hidden="" id="photo" src="assets/portrait.webp"/>
+<img alt="Graduation portrait of Muhammad Muflih Nasaruddin" id="graduationPortrait" src="assets/graduation-portrait.webp" aria-hidden="true" decoding="async"/>
+<div id="portraitControls" class="mmn-portrait-controls" role="group" aria-label="Portrait slides" hidden>
+  <button type="button" data-portrait-slide="0" aria-label="Formal portrait" aria-pressed="true"></button>
+  <button type="button" data-portrait-slide="1" aria-label="Graduation portrait" aria-pressed="false"></button>
+</div>
 </div>
 </div>
 <div class="academic-carousel panel academic-unified" id="academicCarousel" aria-label="Academic credentials and evidence">
@@ -6391,6 +6396,30 @@ const selectors='.exp-card,.project,.credential,.photo-card,.award-box,.edu,.too
 const seen=new WeakSet();const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;const n=e.target;n.classList.add(n.matches('.fill')?'mmn-motion-bar':n.matches('svg,.donut,.mmn-evidence-ring')?'mmn-motion-chart':'mmn-motion-enter');observer.unobserve(n)}},{threshold:.12});
 function scan(root){if(root.nodeType!==1&&root.nodeType!==9)return;const nodes=[...(root.matches?.(selectors)?[root]:[]),...root.querySelectorAll(selectors)];for(const n of nodes){if(!seen.has(n)){seen.add(n);observer.observe(n)}}}
 scan(document);new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)scan(n)}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+<style id="mmn-portrait-slider-restore">
+#portrait .portrait-inner{isolation:isolate}
+#portrait #graduationPortrait{opacity:0;pointer-events:none;transition:opacity .65s ease;z-index:1;object-fit:cover;object-position:center center}
+#portrait.mmn-graduation-active #graduationPortrait{opacity:1}
+#portrait .mmn-portrait-controls{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:5px;padding:4px 8px;border-radius:99px;background:rgba(7,21,24,.8);border:1px solid rgba(45,212,191,.3)}
+#portrait .mmn-portrait-controls button{display:grid;place-items:center;width:30px;height:24px;padding:0;background:transparent;border:0;border-radius:99px}
+#portrait .mmn-portrait-controls button::before{content:"";width:8px;height:8px;border-radius:99px;background:#a4b8b8;transition:width .25s,background .25s}
+#portrait .mmn-portrait-controls button[aria-pressed="true"]::before{width:21px;background:var(--mint)}
+@media(prefers-reduced-motion:reduce){#portrait #graduationPortrait{transition:none!important}}
+</style>
+<script id="mmn-portrait-slider-restore-script">
+(()=>{const frame=document.getElementById('portrait'),formal=document.getElementById('photo'),graduation=document.getElementById('graduationPortrait'),controls=document.getElementById('portraitControls');if(!frame||!formal||!graduation||!controls)return;
+const buttons=[...controls.querySelectorAll('button')],reduced=matchMedia('(prefers-reduced-motion: reduce)');let active=0,timer=null,hovered=false,focused=false;
+const loaded=img=>img.complete&&img.naturalWidth>0;
+function show(index){if(!loaded(index===1?graduation:formal))return;active=index;frame.classList.toggle('mmn-graduation-active',index===1);formal.setAttribute('aria-hidden',String(index===1));graduation.setAttribute('aria-hidden',String(index!==1));buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));}
+function schedule(){clearInterval(timer);timer=null;if(reduced.matches||!loaded(formal)||!loaded(graduation))return;timer=setInterval(()=>{if(!document.hidden&&!hovered&&!focused)show(1-active)},4500);}
+function refresh(){controls.hidden=!(loaded(formal)&&loaded(graduation));if(!loaded(formal)&&loaded(graduation))show(1);else if(!loaded(graduation)&&loaded(formal))show(0);schedule();}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{show(i);schedule()}));
+frame.addEventListener('mouseenter',()=>{hovered=true});frame.addEventListener('mouseleave',()=>{hovered=false});
+frame.addEventListener('focusin',()=>{focused=true});frame.addEventListener('focusout',e=>{focused=frame.contains(e.relatedTarget)});
+[formal,graduation].forEach(img=>{img.addEventListener('load',refresh);img.addEventListener('error',refresh)});
+reduced.addEventListener?.('change',schedule);refresh();
 })();
 </script>
 </body>
