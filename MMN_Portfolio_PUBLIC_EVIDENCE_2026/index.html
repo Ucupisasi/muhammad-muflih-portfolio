@@ -3133,15 +3133,15 @@ const ROLES = [
     "rtc",
     "Events",
     "2022-11",
-    "Nov 2022 – Apr 2023",
-    "PR & Sponsorship Staff – Roadshow to Celebes 2022",
-    "Staf Humas & Sponsorship – Roadshow to Celebes 2022",
+    "Nov 2022 – Feb 2023",
+    "Public Relations Lead – Roadshow to Celebes 2022",
+    "Penanggung Jawab Hubungan Masyarakat – Roadshow to Celebes 2022",
     "KBMS",
-    "Supported school outreach and prospective partnership records.",
-    "Mendukung sosialisasi sekolah dan pencatatan calon mitra.",
-    "Maintained 145+ school records|Compiled 300+ prospective sponsor records|Supported outreach across four Sulawesi provinces",
-    "Mengelola data 145+ sekolah|Menyusun data 300+ calon sponsor|Mendukung sosialisasi di empat provinsi Sulawesi",
-    "Data Management,PR"
+    "Helped introduce Telkom University to secondary school students in Sulawesi through school outreach.",
+    "Mendukung pengenalan Telkom University kepada siswa sekolah menengah di Sulawesi melalui kegiatan sosialisasi.",
+    "Managed 145 school-list entries and coordinated school communication and permissions for Telkom University outreach|Tracked 49 schools confirmed ready for outreach (10 online and 39 offline)|Compiled records of over 330 prospective corporate sponsors and supported partnership discussions",
+    "Mengelola basis data 145 entri sekolah sasaran serta mengoordinasikan komunikasi dan perizinan untuk sosialisasi Telkom University di Sulawesi|Memantau kesiapan 49 sekolah yang terkonfirmasi siap mengikuti kegiatan (10 daring dan 39 luring)|Menghimpun data lebih dari 330 calon perusahaan sponsor serta mendukung komunikasi dan penjajakan kerja sama untuk pendanaan kegiatan",
+    "Data Management,Stakeholder Coordination,Monitoring,Business Support"
   ],
   [
     "dance",
@@ -5192,6 +5192,7 @@ roleDetails=function(id){
   <p><strong>${safe(r[6])}</strong> · ${safe(r[3])}</p>
   <ul>${bullets}</ul>
   <p><b>${tr("Related skills","Keterampilan terkait")}:</b> ${safe(r[11])}</p>
+  ${id==="rtc"?`<section style="margin:18px 0;padding:16px;border:1px solid var(--border);border-radius:14px"><h3>${tr("Telkom University school outreach · RTC 2022–2023","Sosialisasi Telkom University · RTC 2022–2023")}</h3><p>${tr("The outreach tracker lists 49 schools confirmed ready: 10 online and 39 offline.","Sebanyak 49 sekolah tercatat siap mengikuti sosialisasi: 10 daring dan 39 luring.")}</p><details style="margin:10px 0"><summary style="cursor:pointer;font-weight:700">${tr("Online · 10 schools","Daring · 10 sekolah")}</summary><ol><li>SMAN 5 PALU</li><li>SMA TERPADU MADANI PALU</li><li>SMA AL AZHAR MANDIRI PALU</li><li>SMAN 3 Palu</li><li>SMAN 5 GORONTALO</li><li>SMAN 1 LIMBOTO</li><li>SMAN 1 GORONTALO</li><li>SMAN 1 TORAJA</li><li>SMAN 3 Maros</li><li>SMA ATH BOARDING SCHOOL</li></ol></details><details style="margin:10px 0"><summary style="cursor:pointer;font-weight:700">${tr("Offline · 39 schools","Luring · 39 sekolah")}</summary><ol><li>SMK TELKOM</li><li>MAN 1 MAKASSAR</li><li>SMAN 20 MAKASSAR</li><li>MAN 2 MAKASSAR</li><li>SMAN 17 MAKASSAR</li><li>SMA ISLAM ATHIRAH BUKIT BARUGA</li><li>SMA ZION MKS</li><li>SMA 10 MAKASSAR</li><li>SMA 13 MAKASSAR</li><li>SMAN 15 MAKASSAR</li><li>SMA KRISTEN GAMALIEL MAKASSAR</li><li>SMAS CELEBES GLOBAL SCHOOL</li><li>SMAN 1 Gowa</li><li>SMAN 1 BONE</li><li>SMAN 3 BONE</li><li>SMAN 13 BONE</li><li>SMAN 1 BARRU</li><li>SMAN 3 BARRU</li><li>SMAN 5 BARRU</li><li>SMAN 6 BARRU</li><li>SMKN 1 BARRU</li><li>SMAN 1 Enrekang</li><li>SMAN 5 Enrekang</li><li>SMAN 6 Enrekang</li><li>SMAN 3 ENREKANG</li><li>SMAN 2 Enrekang</li><li>MAN Enrekang</li><li>SMAN 4 PANGKEP</li><li>SMAN 11 Pangkep</li><li>SMAN 13 Pangkep</li><li>SMAN 2 pANGKEP</li><li>SMAN 1 BANTAENG</li><li>SMAN 3 BANTAENG</li><li>SMAN 8 BULUKUMBA</li><li>SMAN 1 BULUKUMBA</li><li>SMKN 1 Maros</li><li>SMAN 1 MAROS</li><li>LABSCHOOL UNTAD PALU</li><li>SMAN 4 Gorontalo</li></ol></details><p class="note-privacy">${tr("Source: historical RTC school tracker (List Sekolah RTC 23, Sheet1, FIX columns N and X). The master list contains 145 entries; the separate online and offline trackers contain 75 and 76 entries. FIX indicates readiness, not completed visits. Personal contacts and internal notes are not published.","Sumber: daftar historis List Sekolah RTC 23, Sheet1, kolom FIX N dan X. Daftar induk berisi 145 entri; tabel pemantauan daring dan luring masing-masing berisi 75 dan 76 entri. FIX menunjukkan kesiapan, bukan kunjungan yang sudah terlaksana. Kontak pribadi dan catatan internal tidak ditampilkan.")}</p></section>`:""}
   ${related.length?`
     <h3>${tr("Photos and supporting documents","Foto dan dokumen pendukung")}</h3>
     <div class="modal-evidence">${related.map(x=>`
