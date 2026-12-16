@@ -5281,13 +5281,13 @@ function mmnYecProjectArtwork2026(){
   <div class="mmn-yec-squares" aria-hidden="true"></div>
  </div>`;
 }
-const MMN_PROJECT_COVERS={"ieee_paper":"assets/ChatGPT Image Dec 16, 2026, 05_05_16 PM-1.png","pkm":"assets/ChatGPT Image Dec 16, 2026, 05_05_19 PM-2.png","ppko":"assets/ChatGPT Image Dec 16, 2026, 05_05_21 PM-3.png","talentiv_project":"assets/ChatGPT Image Dec 16, 2026, 05_05_22 PM-4.png","yec_project":"assets/ChatGPT Image Dec 16, 2026, 05_05_24 PM-5.png","digitalmarketing":"assets/ChatGPT Image Dec 16, 2026, 05_05_26 PM-6.png","shanti":"assets/ChatGPT Image Dec 16, 2026, 05_05_27 PM-7.png","sidebites":"assets/ChatGPT Image Dec 16, 2026, 05_05_29 PM-8.png"};
+const MMN_PROJECT_COVERS={"ieee_paper":"assets/ChatGPT Image Dec 16, 2026, 05_05_16 PM-1.png","pkm":"assets/ChatGPT Image Dec 16, 2026, 05_05_19 PM-2.png","ppko":"assets/ChatGPT Image Dec 16, 2026, 05_05_21 PM-3.png","talentiv_project":"assets/ChatGPT Image Dec 16, 2026, 05_05_22 PM-4.png","yec_project":"assets/ChatGPT Image Dec 16, 2026, 05_05_24 PM-5.png","digitalmarketing":"assets/ChatGPT Image Dec 16, 2026, 05_47_28 PM-1.png","shanti":"assets/ChatGPT Image Dec 16, 2026, 05_05_27 PM-7.png","sidebites":"assets/ChatGPT Image Dec 16, 2026, 05_05_29 PM-8.png","soklik_aps":"assets/ChatGPT Image Dec 16, 2026, 05_47_30 PM-2.png","hisana_service":"assets/ChatGPT Image Dec 16, 2026, 05_47_31 PM-3.png","bni_reviews":"assets/ChatGPT Image Dec 16, 2026, 05_47_33 PM-4.png","majoring_lab":"assets/ChatGPT Image Dec 16, 2026, 05_47_35 PM-5.png","financial_charter":"assets/ChatGPT Image Dec 16, 2026, 05_47_42 PM-6.png","sql_practice":"assets/ChatGPT Image Dec 16, 2026, 05_47_44 PM-7.png"};
 function renderProjectCards2026(){
  $("#projectGrid").innerHTML=UPDATED_PROJECTS.map((x,i)=>{
   const image=x.image||`assets/project_${x.key}.webp`;
   const downloadable=projectDownloadActions2026(x.key);
   return `<article class="project mmn-project-revised" data-project-key="${safe(x.key)}">
-   <div class="project-image mmn-project-cover">${x.key==="digitalmarketing"?`<div class="mmn-safe-marketing-cover"><span>DIGITAL MARKETING</span><strong>Soloni Motor</strong><small>${tr("Training portfolio · Campaign planning","Portofolio pelatihan · Perencanaan kampanye")}</small><div class="mmn-marketing-lines" aria-hidden="true"><i></i><i></i><i></i></div></div>`:`<img loading="lazy" src="${safe(encodeURI(MMN_PROJECT_COVERS[x.key]||image))}" data-project-img="${i}" alt="${safe(x.title)}">`}
+   <div class="project-image mmn-project-cover"><img loading="lazy" decoding="async" width="1672" height="941" src="${safe(encodeURI(MMN_PROJECT_COVERS[x.key]||image))}" data-project-img="${i}" alt="${safe(x.title)} · ${safe(tr("Illustrative project cover","Sampul ilustratif proyek"))}">
     <span class="project-status">${safe(tr(x.statusEN,x.statusID))}</span></div>
    <span class="eyebrow">${safe(x.tag)}</span>
    <h3>${safe(x.title)}</h3>
@@ -5319,7 +5319,7 @@ function showProject2026(i){
  if(x.academicCover){
   const evidence=x.files.map((doc,j)=>`<a href="${safe(doc.path)}" target="_blank" rel="noopener noreferrer" class="mmn-academic-doc">${safe(tr(j===0?'Open project file':'Open supporting file',j===0?'Buka dokumen proyek':'Buka dokumen pendukung'))} ${j+1} · PDF ↗</a>`).join('');
   modal(tr('Project evidence','Bukti proyek'),x.title,`
-   <img class="mmn-academic-modal-cover" src="${safe(x.image)}" alt="${safe(x.title)}" loading="lazy"><p class="mmn-academic-image-caption">${tr("Illustrative cover. The linked project documents show the original academic work.","Sampul ilustratif. Dokumen proyek pada tautan berikut menunjukkan hasil akademik aslinya.")}</p>
+   <img class="mmn-academic-modal-cover" src="${safe(encodeURI(MMN_PROJECT_COVERS[x.key]||x.image))}" alt="${safe(x.title)}" loading="lazy"><p class="mmn-academic-image-caption">${tr("Illustrative cover, not a screenshot or actual project findings. The linked documents show the original academic work.","Sampul ilustratif, bukan tangkapan layar atau hasil analisis aktual. Dokumen pada tautan berikut menunjukkan hasil akademik aslinya.")}</p>
    <p><b>${safe(tr(x.statusEN,x.statusID))}</b></p>
    <h3>${tr('Project overview','Ringkasan proyek')}</h3><p>${safe(tr(x.overviewEN,x.overviewID))}</p>
    <h3>${tr('My contributions','Kontribusi saya')}</h3><p>${safe(tr(x.contributionEN,x.contributionID))}</p>
@@ -6463,8 +6463,10 @@ scan(document);new MutationObserver(rs=>{for(const r of rs)for(const n of r.adde
 .mmn-data-topics span{padding:7px 10px;background:#14383e;border:1px solid var(--border);border-radius:9px;font-size:11px}
 .mmn-competency-card p{margin:8px 0;font-size:12px}
 .mmn-competency-card .btn{font-size:10px;padding:7px 9px;min-height:30px}
-#projectGrid .mmn-project-cover{height:auto;aspect-ratio:16/9}
-#projectGrid .mmn-project-cover img{width:100%;height:100%;object-fit:contain}
+#projectGrid .mmn-project-cover{height:auto;min-height:0;aspect-ratio:16/9;position:relative;overflow:hidden;padding:0}
+#projectGrid .mmn-project-cover img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;transition:transform .35s ease,filter .35s ease}
+@media(hover:hover) and (pointer:fine){#projectGrid .project:hover .mmn-project-cover img{transform:scale(1.025);filter:brightness(1.05)}}
+@media(prefers-reduced-motion:reduce){#projectGrid .mmn-project-cover img{transition:none!important;transform:none!important}}
 #projectGrid .mmn-project-cover .project-status{display:none}
 .mmn-safe-marketing-cover{height:100%;display:flex;flex-direction:column;justify-content:center;padding:7%;background:radial-gradient(circle at 90% 10%,#225d66,transparent 55%),linear-gradient(135deg,#07242d,#0a3941);position:relative;overflow:hidden}
 .mmn-safe-marketing-cover span{font-size:10px;color:#7be8d3;letter-spacing:.14em}.mmn-safe-marketing-cover strong{font-size:clamp(18px,2.4vw,30px);line-height:1.2;margin:9px 0;color:white}.mmn-safe-marketing-cover small{font-size:11px;color:#b3e8de;max-width:70%}.mmn-marketing-lines{position:absolute;bottom:12%;right:7%;display:flex;align-items:flex-end;gap:5px;height:36%;width:21%}.mmn-marketing-lines i{flex:1;background:#2dd4bf;border-radius:3px;height:65%;opacity:.35}.mmn-marketing-lines i:nth-child(2){height:90%;opacity:.6}.mmn-marketing-lines i:nth-child(3){height:75%;opacity:.85}
